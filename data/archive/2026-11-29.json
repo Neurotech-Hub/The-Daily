@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-11-29T05:16:55-06:00",
+ "generated_at": "2026-11-29T05:25:16-06:00",
  "timezone": "America/Chicago",
  "edition_date": "2026-11-29",
  "visibility": "internal",
@@ -1111,11 +1111,11 @@
    "title": "Funded Research",
    "source": "Hub - Funding Scout",
    "cadence": "Weekly Mon 3:30 AM; monthly recheck 1st",
-   "last_refreshed": "2026-11-23T04:00:00-06:00",
-   "last_run_status": "partial",
-   "last_run_note": "1 new opportunity: OPP-019 Erik Sean Carlson (VA Puget Sound, I01RX003829, mTBI balance vs exercise training; Hub Wheel/Treadmill; Sales 47, Collab 45, Medium-Low). OPP-019 cols A-X written, but the write of Disposition=New and Last Updated (Z20:AA20) did not run (approval card expired); needs Disposition New + Last Updated 2026-11-23. Atlas: Carlson unmatched, requested REQ-FUN-OPP-019 (ORCID 0000-0002-6662-7856, OpenAlex A5046075791); no previously filed requests pending. 10 evaluated awards for Grants. Source: NIH RePORTER award_notice_date 2026-11-14..23 (166 notices: 112 continuations, 36 new, 10 renewals, 1 supplement; mostly NIAID 82 and VA 54). VA award amounts not published in RePORTER. NSF Awards API returned only 8 awards for the window (no BIO/IOS), so NSF coverage is thin. USAspending not queried. Related pubs (OpenAlex A5046075791) show cerebellar cognition work; no published balance-training paper yet, so confidence Medium-Low.",
-   "next_run": "2026-11-30 03:30 CT",
-   "rows_added_last_run": 1,
+   "last_refreshed": "2026-11-29T05:25:00-06:00",
+   "last_run_status": "ok",
+   "last_run_note": "Resolves the 2026-11-23 partial run. OPP-019 (row 20) Disposition = New and Last Updated = 2026-11-23 were written on 2026-11-23 ~10:40 CT (verified today). Also filled Atlas ID ATL-000661 (Atlas resolved REQ-FUN-OPP-019 on 11-24) and atlas_status. Matt Feedback untouched. Routines now run at 2:00 AM CT.",
+   "next_run": "2026-11-30 02:00 CT",
+   "rows_added_last_run": 0,
    "new_items_count": 0,
    "no_new_items": true,
    "visible_count": 8,
@@ -1200,7 +1200,7 @@
       "hub_match_raw": "Hub Wheel with Hublink (voluntary exercise arm with logged wheel turns); Motorized Rodent Treadmill (forced exercise arm, mouse 2in version); BEAM3 optional in-cage activity readout. No product capability claimed beyond store listings.",
       "recommended_action": "No prior contact in Outreach Log. Low-priority external lead: award is year 4 of 4 (ends 2027-09-30), so exercise equipment is likely already in place; confirm from the next paper or a renewal whether they use wheel vs treadmill exercise before any outreach (outreach only if Matt authorizes). Watch for an RX renewal in 2027.",
       "bot_review_status": "pending human review",
-      "atlas_status": "PENDING REQUEST"
+      "atlas_status": "RESOLVED ATL-000661"
      },
      "source_record": {
       "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
