@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-06T03:20:24-06:00",
+ "generated_at": "2026-12-07T03:24:59-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-06",
+ "edition_date": "2026-12-07",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -51,17 +51,63 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-06T02:22:00-06:00",
+   "last_refreshed": "2026-12-07T02:13:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Dec 3-6 window: 49 candidates reviewed, 24 duplicates skipped. Added NN-20261206-001 (NWPU XiaoYao-1 wireless rodent BCI in orbit, 50), -002 (CNIPA BCI patent guidelines, 34), -003 (Helsana covers Bottneuro Miamind, 28), -004 (Montana SB 23 neural privacy, 30). No item scored 90 or higher. Web search provider errored all run; used Google News RSS and X news search instead. No sheet failures; Sources unchanged.",
-   "next_run": "2026-12-07 2:00 AM CT",
-   "rows_added_last_run": 4,
-   "new_items_count": 4,
+   "last_run_note": "Quiet Dec 4-7 window: 50 candidates reviewed, 1 inserted (NN-20261207-001 Pujiang BCI conference 1,024-channel BCI chip launches, score 46), 17 duplicates skipped, rest rejected as stale/papers/minor. No sheet sync failures; one non-blocking WebFetch timeout. No scores >= 90.",
+   "next_run": "2026-12-08 02:00 CT",
+   "rows_added_last_run": 1,
+   "new_items_count": 1,
    "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261207-001",
+     "visibility": "internal",
+     "title": "Chinese chipmakers Shenxin Technology and Shanghai Juzhi launch 1,024-channel neural-recording chips for implanted BCIs at the Pujiang 2026 BCI Conference",
+     "summary": "At the Pujiang Innovation Forum 2026 BCI Conference in Shanghai (Dec 3-6), Shenxin Technology (神芯科技) launched its fingernail-sized SX-R1024, a 1,024-channel acquisition-and-wireless-transmission chip for implanted BCIs, plus a 64-channel closed-loop recording/stimulation chip, and Shanghai Juzhi (上海矩智) launched 288-channel electrophysiology and 1,024-channel spike-acquisition chips. Zhiran Medical (智冉医疗) also unveiled a high-throughput implanted BCI system with a dedicated implantation robot.",
+     "category": "Engineering & Components",
+     "subcategory": null,
+     "date_published": "2026-12-07",
+     "date_discovered": "2026-12-07T02:08-06:00",
+     "date_updated": "2026-12-07T02:08-06:00",
+     "is_new": true,
+     "link": "https://field.10jqka.com.cn/20261207/c682583210.shtml",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 46,
+     "score_original": {
+      "value": "46",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Shanghai Securities News (cnstock) via 10jqka",
+      "hub_relevance": "Shows dedicated low-power, high-channel-count recording ASICs becoming off-the-shelf components in China's BCI supply chain, a useful benchmark for the Hub's own low-power wireless electrophysiology and data-logging hardware choices.",
+      "related_assets_raw": null,
+      "evidence_type": "News report (product launch)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 181,
+      "record_id": "NN-20261207-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261206-001",
@@ -73,7 +119,7 @@
      "date_published": "2026-12-06",
      "date_discovered": "2026-12-06T02:20-06:00",
      "date_updated": "2026-12-06T02:20-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743601.shtml",
      "secondary_links": [],
      "confidence": null,
@@ -132,7 +178,7 @@
      "date_published": "2026-12-06",
      "date_discovered": "2026-12-06T02:20-06:00",
      "date_updated": "2026-12-06T02:20-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml",
      "secondary_links": [],
      "confidence": null,
@@ -178,7 +224,7 @@
      "date_published": "2026-12-03",
      "date_discovered": "2026-12-06T02:20-06:00",
      "date_updated": "2026-12-06T02:20-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.jdsupra.com/legalnews/montana-on-the-brain-again-proposed-7928380/",
      "secondary_links": [],
      "confidence": null,
@@ -224,7 +270,7 @@
      "date_published": "2026-12-03",
      "date_discovered": "2026-12-06T02:20-06:00",
      "date_updated": "2026-12-06T02:20-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.startupticker.ch/en/news/helsana-to-reimburse-miamind-treatment-for-depression",
      "secondary_links": [],
      "confidence": null,
@@ -396,52 +442,6 @@
       "record_id": "NN-20261205-003"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261205-004",
-     "visibility": "internal",
-     "title": "Medtronic names company veteran Andrea Swain president of its Neuromodulation business, filling the role vacated by Paolo Di Vincenzo in May",
-     "summary": "Swain, most recently VP and GM of Medtronic's cardiovascular diagnostics and services business, will lead strategy and operations for the unit that sells DBS, spinal cord stimulation and tibial neuromodulation systems. Her predecessor left to lead DePuy Synthes' Trauma and Extremities business.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-04",
-     "date_discovered": "2026-12-05T02:12-06:00",
-     "date_updated": "2026-12-05T02:12-06:00",
-     "is_new": false,
-     "link": "https://www.massdevice.com/medtronic-names-new-neuromodulation-president-andrea-swain/",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 20,
-     "score_original": {
-      "value": "20",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "MassDevice",
-      "hub_relevance": "Leadership change at the largest neuromodulation vendor, background industry context only; no direct Hub product tie.",
-      "related_assets_raw": null,
-      "evidence_type": "Trade press (executive appointment)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 176,
-      "record_id": "NN-20261205-004"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -450,10 +450,10 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-06T01:59:00-06:00",
+   "last_refreshed": "2026-12-07T02:10:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window 11-29..12-06; 809 screened (OpenAlex 112 Atlas + 286 topic, Crossref 284, Europe PMC 178, all ok); 149 new, 12 analyzed, 0 qualified; no pending evaluations; no Atlas resolutions; no existing-relationship hits; no Outreach overlaps; none >=70",
-   "next_run": "2026-12-07 02:00 CT",
+   "last_run_note": "Window 11-30..12-07; 797 screened (OpenAlex/Crossref/Europe PMC ok), 38 new after dedupe, 6 analyzed, 0 qualified. No pending evals, no resolved Atlas requests, no existing-relationship or outreach overlaps.",
+   "next_run": "2026-12-08 ~02:00 CT",
    "rows_added_last_run": 0,
    "new_items_count": 0,
    "no_new_items": true,
@@ -1107,17 +1107,173 @@
    "title": "Funded Research",
    "source": "Hub - Funding Scout",
    "cadence": "Weekly Mon 3:30 AM; monthly recheck 1st",
-   "last_refreshed": "2026-12-01T03:29:00-06:00",
+   "last_refreshed": "2026-12-07T02:03:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Completes the 2026-12-01 partial monthly high-value recheck (the site/store/Products and publications/related-awards steps that were skipped). Same 9 rows rechecked (OPP-001,003,004,006,007,012,013,014,017; OPP-002 Closed skipped). Step A: live Hub site and store (all 9 catalog items) vs Products sheet (Last Verified 2026-11-30). Prices/status match the sheet for ACORN (Pre-order from $799), BEAM3 (Available, starting at $249), Hub Wheel (Available, $229; store still says two months per charge), Motorized Rodent Treadmill (Available, $599), FlightCap (Pre-order, $99), ToneTTL (Available, $89), Sipper Hub (Available, $29), and TRUSS (Contact for pricing). Material change: the Juxta product page now has a callout that 'Juxta device sales are on hold' (6th-gen in development; interest/request form only). The store listing still shows Starting at $249, and the Products sheet still lists Status Available (sheet is read-only and was not edited). Noted on OPP-007 and OPP-013; no re-score (ACORN remains the primary still-listed OPP-007 match; Juxta bird use was already unverified; BEAM3 remains available on OPP-013). Step B: RePORTER publications for the 8 NIH awards had 0 items dated on or after 2026-11-01 (P30DK056341 returns a large historical center-linked list; none recent). OpenAlex by ORCID/OpenAlex ID since Nov 1 — relevant: Radke last-author Frontiers in Psychiatry 2026-11-11 PMID 43094591 (4-h two-bottle DiD on R01AA031463; volumetric dummy-bottle intake, no lick sensors stated); Lloyd last-author Mammalian Genome review 2026-11-20 PMID 43062726 (MMRRC 'supporting in vivo phenotyping,' no automated HCM). Not relevant to the Hub match: Brestoff 4 works (quantum sensing / immunology), Shizuka Evolution 2026-11-03 PMID 42975001 (plumage modularity), Carcea J Neurosci review 2026-11-11 PMID 43015099 (neural correlates of sickness), Mar Cell 2026-11-01 PMID 43057229 (XDP myelin). Creed, McCall, and Siciliano had 0 OpenAlex works since Nov 1. Related awards: 0 new NIH awards (pi_profile_id, award_notice_date since 2026-11-01) and 0 new NSF awards for these PIs (Shizuka 2608132 unchanged; other last-name hits were collisions). Outreach Log: Brestoff (OPP-001) and Lloyd (OPP-017) still Contacted 2026-10-26 awaiting reply; Shizuka was also contacted 2026-10-26 about ACORN (ACN-019); no new outreach recommended or sent. Updated next_action on OPP-007, 013, 014, and 017 and set Last Updated 2026-12-01 on those four rows only. Matt Feedback and Disposition were not written. No scores changed.",
-   "next_run": "2027-01-01 02:00 CT",
-   "rows_added_last_run": 0,
+   "last_run_note": "Window Nov 28-Dec 7: 711 NIH notices (436 non-competing continuations; 17 WashU awards, none with a Hub technical match) and 81 NSF awards (mostly CISE). 2 new opps: OPP-020 Kareken IARC P60AA007611 (Indiana; front-loading drinking -> FlightCap/Sipper Hub) and OPP-021 Yamazaki R21NS152714 (UTSW; circadian -> Hub Wheel/BEAM3). Atlas: no matches; requested REQ-FUN-OPP-020 and REQ-FUN-OPP-021 (PENDING REQUEST); no previously filed requests awaiting fill. 7 evaluated awards added to Grants (rows 171-177). No new notices on active Opportunities rows. Europe PMC timed out, so publication corroboration was skipped. Atlas append first landed in cols J-V and was immediately corrected to A1132:M1133. No outreach.",
+   "next_run": "Mon Dec 14, 2026 02:00 CT",
+   "rows_added_last_run": 9,
    "new_items_count": 0,
    "no_new_items": true,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "funding",
+     "item_id": "funding:OPP-020",
+     "visibility": "internal",
+     "title": "Center on Genetic Determinants of Alcohol Ingestion and Responses to Alcohol (IARC P60)",
+     "summary": "Explicit: the center cycle centers on binge/high-intensity drinking and 'front-loading' (strong initial intake rate) in rodents; components use Drinking in the Dark and 2-bottle choice (10% alcohol vs water) in C57BL/6J and cHAP mice (Logrip), P/HAD/Wistar rat lines with intake-pattern phenotypes (Czachowski, Hopf), plus operant self-administration; an Animal Production Core supplies the selected lines. Inferred: quantifying front-loading needs time-resolved intake (lick or bout-level) rather than end-of-session bottle weights; whether they already run lickometer/drinkometer systems is not stated in the abstracts.",
+     "category": "Funded Research",
+     "subcategory": "External",
+     "date_published": "2026-12-03",
+     "date_discovered": null,
+     "date_updated": "2026-12-07",
+     "is_new": false,
+     "link": "https://reporter.nih.gov/project-details/11472640",
+     "secondary_links": [],
+     "confidence": "medium-low",
+     "score": 55,
+     "score_original": {
+      "sales": "55",
+      "collab": "50",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)",
+      "sales_components": "22/14/8/0/11",
+      "collab_components": "18/13/4/0/15"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000672"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-007",
+       "name": "FlightCap Lick and Liquid Sensor",
+       "store_url": "https://neurotechhub.wustl.edu/items/flightcap-lick-and-liquid-sensor/",
+       "github_url": "https://github.com/Neurotech-Hub/FlightCap"
+      },
+      {
+       "product_id": "PRD-009",
+       "name": "Two-bottle Sipper Hub",
+       "store_url": "https://neurotechhub.wustl.edu/items/two-bottle-sipper-hub/",
+       "github_url": null
+      }
+     ],
+     "people": [
+      {
+       "name": "David A. Kareken (contact PI, Indiana Alcohol Research Center); rodent component leads Frederic W. Hopf, Cristine L. Czachowski, Marian L. Logrip",
+       "institution": "INDIANA UNIVERSITY INDIANAPOLIS",
+       "atlas_id": "ATL-000672",
+       "role_note": "PI"
+      }
+     ],
+     "details": {
+      "award_id": "P60AA007611",
+      "agency": "NIH (NIAAA)",
+      "award_type": "non-competing continuation (5P60AA007611-40)",
+      "award_amount_usd": 1677982,
+      "amount_basis": "fiscal-year award amount",
+      "notice_date": "2026-12-03",
+      "project_end": "2027-11-30",
+      "is_deadline": false,
+      "need_basis": "explicit (front-loading intake-rate phenotype, DID and 2-bottle choice paradigms); inferred (time-resolved lick/intake hardware need)",
+      "hub_match_raw": "FlightCap Lick and Liquid Sensor (Pre-order) for lick- and volume-resolved front-loading measures; Two-bottle Sipper Hub (Available) for home-cage 2-bottle choice. No product capability claimed beyond store listings.",
+      "recommended_action": "No prior contact in Outreach Log. Check recent IARC rodent papers (Hopf, Czachowski, Logrip, Grahame) for the intake-measurement method before any outreach; front-loading microstructure would be a strong FlightCap validation use case. Outreach only if Matt authorizes. Current project period ends 2027-11-30, so watch for the competing renewal.",
+      "bot_review_status": "pending human review",
+      "atlas_status": "PENDING REQUEST"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
+      "tab": "Opportunities",
+      "row": 21,
+      "record_id": "OPP-020"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "funding",
+     "item_id": "funding:OPP-021",
+     "visibility": "internal",
+     "title": "Dissecting the Brain Networks Controlled by the SCN and Extra-SCN Circadian Pacemakers",
+     "summary": "Explicit: maps brain networks controlled by the SCN and the methamphetamine-sensitive circadian oscillator (MASCO) in mice, where chronic low-dose methamphetamine reveals a separate free-running behavioral rhythm; links to altered circadian behavior in Huntington's disease model mice; uses molecular and imaging toolsets. Inferred: reading free-running circadian behavior rhythms needs long-duration home-cage activity recording (typically running wheels); the abstract does not name the behavioral apparatus.",
+     "category": "Funded Research",
+     "subcategory": "External",
+     "date_published": "2026-12-03",
+     "date_discovered": null,
+     "date_updated": "2026-12-07",
+     "is_new": false,
+     "link": "https://reporter.nih.gov/project-details/11499221",
+     "secondary_links": [],
+     "confidence": "low-medium",
+     "score": 52,
+     "score_original": {
+      "sales": "52",
+      "collab": "43",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)",
+      "sales_components": "18/12/16/0/6",
+      "collab_components": "15/10/8/0/10"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-003",
+       "name": "Hub Wheel with Hublink",
+       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      }
+     ],
+     "people": [
+      {
+       "name": "Shin Yamazaki",
+       "institution": "UT SOUTHWESTERN MEDICAL CENTER",
+       "atlas_id": null,
+       "role_note": "PI"
+      }
+     ],
+     "details": {
+      "award_id": "R21NS152714",
+      "agency": "NIH (NINDS)",
+      "award_type": "new (1R21NS152714-01)",
+      "award_amount_usd": 249000,
+      "amount_basis": "fiscal-year award amount",
+      "notice_date": "2026-12-03",
+      "project_end": "2028-11-30",
+      "is_deadline": false,
+      "need_basis": "explicit (circadian behavioral rhythm readout in mice); inferred (wheel/activity logging hardware need)",
+      "hub_match_raw": "Hub Wheel with Hublink (Available) for multi-week wheel-turn logging with light/temperature; BEAM3 (Available) as in-cage activity logger. No product capability claimed beyond store listings.",
+      "recommended_action": "No prior contact in Outreach Log. Confirm from the lab's recent publications whether circadian rhythms are recorded with running wheels or other activity monitoring and what system they use before considering outreach (only if Matt authorizes). New 2-year R21 starting 2026-12-03, so timing is good but scope is small.",
+      "bot_review_status": "pending human review",
+      "atlas_status": "PENDING REQUEST"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
+      "tab": "Opportunities",
+      "row": 22,
+      "record_id": "OPP-021"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "funding",
      "item_id": "funding:OPP-019",
@@ -1615,158 +1771,6 @@
       "record_id": "OPP-017"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "funding",
-     "item_id": "funding:OPP-009",
-     "visibility": "internal",
-     "title": "Limb coordination during locomotion before and after spinal cord injury",
-     "summary": "Animal-model locomotion (species not in excerpt) after cervical SCI incl. treadmill & complex tasks",
-     "category": "Funded Research",
-     "subcategory": "External",
-     "date_published": "2026-08-05",
-     "date_discovered": null,
-     "date_updated": "2026-10-26",
-     "is_new": false,
-     "link": "https://reporter.nih.gov/project-details/11378663",
-     "secondary_links": [],
-     "confidence": "low-medium",
-     "score": 58,
-     "score_original": {
-      "sales": "58",
-      "collab": "57",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)",
-      "sales_components": "18/14/13/3/10",
-      "collab_components": "17/14/6/4/16"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000161"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-004",
-       "name": "Motorized Rodent Treadmill",
-       "store_url": "https://neurotechhub.wustl.edu/items/rodent-treadmill/",
-       "github_url": "https://github.com/Neurotech-Hub/StepScreen-Arduino"
-      },
-      {
-       "product_id": "PRD-005",
-       "name": "Tensioned Rodent Unloading Support System (TRUSS)",
-       "store_url": "https://neurotechhub.wustl.edu/items/tensioned-rodent-unloading-support-system-truss/",
-       "github_url": "https://github.com/Neurotech-Hub/StepScreen-Arduino/tree/main/examples/Truss"
-      }
-     ],
-     "people": [
-      {
-       "name": "BORIS I PRILUTSKY",
-       "institution": "GEORGIA INSTITUTE OF TECHNOLOGY",
-       "atlas_id": "ATL-000161",
-       "role_note": "PI"
-      }
-     ],
-     "details": {
-      "award_id": "R01NS110550",
-      "agency": "NINDS",
-      "award_type": "non-competing continuation",
-      "award_amount_usd": 542369,
-      "amount_basis": "fiscal-year award amount",
-      "notice_date": "2026-08-05",
-      "project_end": "2030-07-31",
-      "is_deadline": false,
-      "need_basis": "explicit (treadmill locomotion); inferred (unloading support)",
-      "hub_match_raw": "Motorized Rodent Treadmill; TRUSS unloading system (species must be confirmed)",
-      "recommended_action": "Check species (RePORTER suggests animal models) before outreach; TRUSS collab angle",
-      "bot_review_status": "pending human review",
-      "atlas_status": "RESOLVED ATL-000161"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
-      "tab": "Opportunities",
-      "row": 10,
-      "record_id": "OPP-009"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "funding",
-     "item_id": "funding:OPP-013",
-     "visibility": "internal",
-     "title": "Behavior Core (Oxytocin BRAIN Initiative U19)",
-     "summary": "24/7 multi-animal socio-spatial monitoring in home cages and complex environments, combined with neural recordings/optogenetics",
-     "category": "Funded Research",
-     "subcategory": "External",
-     "date_published": "2026-08-04",
-     "date_discovered": null,
-     "date_updated": "2026-12-01",
-     "is_new": false,
-     "link": "https://reporter.nih.gov/project-details/11416830",
-     "secondary_links": [],
-     "confidence": "medium-low",
-     "score": 70,
-     "score_original": {
-      "sales": "64",
-      "collab": "70",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)",
-      "sales_components": "20/15/14/3/12",
-      "collab_components": "20/18/7/5/20"
-     },
-     "disposition": "New",
-     "matt_feedback": "2026-10-26: Matt's read is that this core (ATL-000573) likely already has the tooling it needs.",
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000573"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-006",
-       "name": "Juxta Social Proximity Loggers (Gen5)",
-       "store_url": "https://neurotechhub.wustl.edu/items/juxta-social-proximity-loggers/",
-       "github_url": "https://github.com/Neurotech-Hub/Juxta5-nRF"
-      }
-     ],
-     "people": [
-      {
-       "name": "Adam Christopher Mar",
-       "institution": "NEW YORK UNIVERSITY SCHOOL OF MEDICINE",
-       "atlas_id": "ATL-000573",
-       "role_note": "PI"
-      }
-     ],
-     "details": {
-      "award_id": "U19NS107616",
-      "agency": "NINDS",
-      "award_type": "non-competing continuation",
-      "award_amount_usd": 501673,
-      "amount_basis": "fiscal-year award amount",
-      "notice_date": "2026-08-04",
-      "project_end": "2028-07-31",
-      "is_deadline": false,
-      "need_basis": "explicit (continuous multi-animal monitoring); inferred (proximity logging complement to video); core already built its own hardware",
-      "hub_match_raw": "Juxta Social Proximity Loggers (Gen5); Body Event Analysis Module 3 (BEAM3)",
-      "recommended_action": "Collaboration angle (Juxta proximity data vs video tracking validation) more than a sale; same institution as OPP-010 (Sanes). Not in Outreach Log. | 2026-11-01 recheck: parent U19 got an administrative supplement 3U19NS107616-09S1 ($34,470, notice 2026-09-02, contact PI Tsien), not specific to the Behavior Core; core amount and end date (2028-07-31) unchanged. No re-score; Matt's read that the core already has its tooling stands. | 2026-12-01 follow-up: the Juxta product page states device sales are on hold (6th-gen in development; interest form only), while BEAM3 remains Available (starting at $249). No re-score: BEAM3 is still listed, and Matt's 2026-10-26 read that the core already has its tooling still stands. No new NIH or NSF awards since Nov 1. Still not in Outreach Log.",
-      "bot_review_status": "pending human review",
-      "atlas_status": "RESOLVED ATL-000573"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
-      "tab": "Opportunities",
-      "row": 14,
-      "record_id": "OPP-013"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -1775,17 +1779,125 @@
    "title": "Innovation Opportunities",
    "source": "Hub - Innovation Scout",
    "cadence": "Weekly Mon 3:30 AM",
-   "last_refreshed": "2026-11-30T01:57:00-06:00",
+   "last_refreshed": "2026-12-07T01:57:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Tracker: added INN-023 (NIH NextTech R18, RFA-EB-28-004); updated INN-005 (reported DOME price), INN-020 (TageLabs 404 dropped; LabMaker FED3 $499 + Tumbly PMC BOM), INN-021 (Jan window tight under lead-time rule), Last Updated. NIH watch list (001/006/010/019/022) rechecked, no changes. Products sheet: Last Verified refreshed on 37 rows; PRD-017 alias/description/notes updated (StepScreen-Hardware). Store unchanged. Digest Page updated. Teammate bots not consulted this run. Writes finished before 3 AM.",
-   "next_run": "Mon Dec 7, 2026 ~1:53 AM CT",
-   "rows_added_last_run": 1,
-   "new_items_count": 0,
-   "no_new_items": true,
+   "last_run_note": "Tracker: added INN-024 (NIH open-software R21 concept) and INN-025 (NIH Parent SBIR PA-27-100, Apr 5 tight); updated INN-006 (R50 closed, reissue concept cleared) and INN-013 (RPi-FED3). NIH watch list INN-001/010/019/022 unchanged. Products: Last Verified refreshed on 37 rows; aliases added to PRD-024 (SOLAR_V4) and PRD-035 (RPi-FED3). Store 9 items unchanged. GitHub org REST API returned 403 (used the GitHub connector instead). Digest page updated.",
+   "next_run": "2026-12-14 ~01:45 CT",
+   "rows_added_last_run": 2,
+   "new_items_count": 2,
+   "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "innovation",
+     "item_id": "innovation:INN-024",
+     "visibility": "internal",
+     "title": "NIH 'Development of Novel Research Software for Health Research' (new R21, concept cleared Sep 11, 2026; NOFO not yet posted)",
+     "summary": "NIH's Council of Councils cleared a new R21 alongside the R50 reissue (Research Software Excellence Initiative). It funds development of novel open research software tools, methods and algorithms, with the emphasis on innovation: 2 years, $275K direct costs per award, ~$3M set-aside for ~8-10 awards, two receipt dates per year (June and October) for three years. A faculty-led Hub software project (e.g., Hublink data pipeline or analysis tools) could fit. It's a concept, not a NOFO: scope, eligibility and dates may change.",
+     "category": "Innovation",
+     "subcategory": "Funding",
+     "date_published": null,
+     "date_discovered": "2026-12-07",
+     "date_updated": "2026-12-07",
+     "is_new": true,
+     "link": "https://dpcpsi.nih.gov/sites/dpcpsi/files/2026-09/2-10AM-ODSS-Concept-Clearance-Open-Software-508.pdf",
+     "secondary_links": [],
+     "confidence": "low",
+     "score": null,
+     "score_original": null,
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      },
+      {
+       "product_id": "PRD-016",
+       "name": "pyBEAM",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/pyBEAM"
+      },
+      {
+       "product_id": "PRD-029",
+       "name": "HubTracker",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubTracker"
+      }
+     ],
+     "people": [],
+     "details": {
+      "hub_asset": "Hublink cloud/firmware, pyBEAM, HubTracker (Hub open software)",
+      "potential_value": "$275K direct costs over 2 years per award (per concept)",
+      "effort": "Medium",
+      "priority": "Medium",
+      "recommended_action": "Watch the NIH Guide for the posted NOFO, likely early 2027. Meanwhile pick the software asset and faculty PI so a June 2027 receipt date stays feasible (6+ weeks admin, 3-6 months development)",
+      "bot_status": "Concept cleared (NOFO not posted; expected June/Oct receipt dates)"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
+      "tab": "Opportunities",
+      "row": 25,
+      "record_id": "INN-024"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "innovation",
+     "item_id": "innovation:INN-025",
+     "visibility": "internal",
+     "title": "NIH/CDC/FDA Parent SBIR (PA-27-100, R43/R44): last due date under this NOFO is Apr 5, 2027",
+     "summary": "PA-27-100 (posted May 28, 2026) is the omnibus SBIR NOFO. Its standard due dates were Sep 5, 2026, Jan 5, 2027 and Apr 5, 2027, and it expires Apr 6, 2027. Only US for-profit small business concerns are eligible, so the Hub/WashU can't apply. Hublink-the-company might, but its SBC eligibility (ownership, size, SAM/UEI, SBA and eRA registrations) is NOT verified. Jan 5, 2027 is inside the 6-week rule and missed. Apr 5 is ~17 weeks away: that clears 6 weeks of admin and allows ~4 months of development, which is TIGHT. Registrations alone can take weeks. The NOFO after PA-27-100 is not yet posted, so dates after April are unconfirmed.",
+     "category": "Innovation",
+     "subcategory": "Funding",
+     "date_published": null,
+     "date_discovered": "2026-12-07",
+     "date_updated": "2026-12-07",
+     "is_new": true,
+     "link": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352561",
+     "secondary_links": [
+      "https://seed.nih.gov/small-business-funding/find-funding/sbir-sttr-funding-opportunities"
+     ],
+     "confidence": "medium",
+     "score": null,
+     "score_original": null,
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      }
+     ],
+     "people": [],
+     "details": {
+      "hub_asset": "Hublink (startup company) - Hublink platform",
+      "potential_value": "SBIR Phase I award to the company (amount per NOFO/IC); non-dilutive",
+      "effort": "High",
+      "priority": "Medium",
+      "recommended_action": "Internal go/no-go by early January: confirm Hublink's SBC eligibility and registrations (SAM/UEI, SBA registry, eRA Commons, Grants.gov), the WashU conflict-of-interest/OTM license position, and a target IC. If any piece is missing, aim for the successor NOFO's Sep 2027 date",
+      "bot_status": "Open (next/last due Apr 5, 2027 (tight); NOFO expires Apr 6, 2027)"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
+      "tab": "Opportunities",
+      "row": 26,
+      "record_id": "INN-025"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "innovation",
      "item_id": "innovation:INN-023",
@@ -2094,18 +2206,19 @@
      "item_id": "innovation:INN-013",
      "visibility": "internal",
      "title": "Wireless fleet data retrieval for the FED3 installed base",
-     "summary": "FED3 logs to an on-board microSD card, so labs running many cages collect data by hand. The Hub's own Nov 2024 post estimates 100+ labs and 3,000+ FED3 devices. On FEDforum, users have built one-off Wi-Fi workarounds, and FED's developer called multi-device wireless harvesting 'not trivial'. Users also report university IT network restrictions that block ESP32 Wi-Fi devices. Hublink's BLE gateway sidesteps campus Wi-Fi, already has a FED3 integration path (ESP32-S3 Feather + SD backpack + multi-architecture FED3 library), and FED4 v1.7 lists optional Hublink BLE sync. Need is documented; willingness to pay for a retrofit or subscription is untested.",
+     "summary": "FED3 logs to an on-board microSD card, so labs running many cages collect data by hand. The Hub's own Nov 2024 post estimates 100+ labs and 3,000+ FED3 devices. On FEDforum, users have built one-off Wi-Fi workarounds, and FED's developer called multi-device wireless harvesting 'not trivial'. Users also report university IT network restrictions that block ESP32 Wi-Fi devices. Hublink's BLE gateway sidesteps campus Wi-Fi, already has a FED3 integration path (ESP32-S3 Feather + SD backpack + multi-architecture FED3 library), and FED4 v1.7 lists optional Hublink BLE sync. Need is documented; willingness to pay for a retrofit or subscription is untested. 2026-12-07: the Hub created a public RPi-FED3 repo (Dec 1, 2026): a Raspberry Pi 4 coordinates two FED3s over USB serial (Bandit task, a web UI, YAML rules, setting the RTC from the Pi; the FED's SD card stays the scientific record). It is wired and covers two devices, so it is a prototype, not a fleet product, but it shows Hub-side host control of stock FED3s without changing the library.",
      "category": "Innovation",
      "subcategory": "Market Gap",
      "date_published": null,
      "date_discovered": "2026-11-02",
-     "date_updated": "2026-11-02",
+     "date_updated": "2026-12-07",
      "is_new": false,
      "link": "https://neurotechhub.wustl.edu/using-hublink-cloud-to-wirelessly-transfer-fed3-data/",
      "secondary_links": [
       "https://groups.google.com/g/fedforum/c/5JuGmoBWiMY",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC8075584/",
-      "https://github.com/KravitzLabDevices/FED4"
+      "https://github.com/KravitzLabDevices/FED4",
+      "https://github.com/Neurotech-Hub/RPi-FED3"
      ],
      "confidence": "medium",
      "score": null,
@@ -2149,100 +2262,6 @@
       "tab": "Opportunities",
       "row": 14,
       "record_id": "INN-013"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "innovation",
-     "item_id": "innovation:INN-014",
-     "visibility": "internal",
-     "title": "Cage-scale programmable spatial foraging compatible with chronic neural recording",
-     "summary": "Open naturalistic-foraging platforms are either room-scale or head-fixed. SWC's Aeon habitat is about 2.7 x 2.4 m with wheel-based foraging patches. Dynamic-foraging tasks such as Allen's are rig-based. FED3 offers single-location operant feeding in the home cage. No widely adopted tool appears to turn a standard home-cage floor into a distributed, programmable reward and cue field that works with chronic recordings, which is SFP's design. This is a hypothesis from a desk scan, not a validated gap: no user survey or demand data yet, and SFP is alpha stage and not for sale.",
-     "category": "Innovation",
-     "subcategory": "Market Gap",
-     "date_published": null,
-     "date_discovered": "2026-11-02",
-     "date_updated": "2026-11-02",
-     "is_new": false,
-     "link": "https://aeon.swc.ucl.ac.uk/user/aeon_modules/hardware/habitat/",
-     "secondary_links": [
-      "https://doi.org/10.1101/2025.07.31.664513",
-      "https://github.com/AllenNeuralDynamics/dynamic-foraging-task",
-      "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
-     ],
-     "confidence": "medium",
-     "score": null,
-     "score_original": null,
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-014",
-       "name": "Spatial Foraging Platform (SFP)",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
-      }
-     ],
-     "people": [],
-     "details": {
-      "hub_asset": "Spatial Foraging Platform (SFP; McDonnell-funded, in development)",
-      "potential_value": "Strategic: positions SFP for dissemination (e.g., future BRAIN U24 or BBQS fit) and early-adopter pilots; revenue unknown",
-      "effort": "Low",
-      "priority": "Low",
-      "recommended_action": "Write an internal one-page comparison (SFP vs Aeon vs FED3 vs head-fixed foraging rigs) with Jemin to set the dissemination pitch; revisit when SFP reaches beta",
-      "bot_status": "Hypothesis"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
-      "tab": "Opportunities",
-      "row": 15,
-      "record_id": "INN-014"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "innovation",
-     "item_id": "innovation:INN-015",
-     "visibility": "internal",
-     "title": "Mokalled lab (Atlas ATL-000399): adult zebrafish swim-tunnel assay + open-source SwimFunction software",
-     "summary": "Spinal-cord-injury swim assay with a filmed 15-min protocol and open-source analysis. The hardware is the Hub's kind of work and carries over to other neurobehavior/regeneration labs.",
-     "category": "Innovation",
-     "subcategory": "Market Gap",
-     "date_published": null,
-     "date_discovered": "2026-11-02",
-     "date_updated": "2026-11-02",
-     "is_new": false,
-     "link": "https://github.com/MokalledLab/SwimFunction",
-     "secondary_links": [
-      "https://doi.org/10.3791/63240",
-      "https://doi.org/10.1101/2023.01.31.526502"
-     ],
-     "confidence": "high",
-     "score": null,
-     "score_original": null,
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "hub_asset": "Instrumentation / behavior rig engineering (flow control, camera, sync, automation)",
-      "potential_value": "Engineering collaboration or a standard rig other labs could adopt (qualitative; no revenue estimate)",
-      "effort": "Medium",
-      "priority": "High",
-      "recommended_action": "Matt to consider raising a collaboration conversation during the DevBio talk (no outreach by the bot)",
-      "bot_status": "Lead (DevBio scan)"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
-      "tab": "Opportunities",
-      "row": 16,
-      "record_id": "INN-015"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
@@ -3820,7 +3839,8 @@
     "ACORN - Leads ACN-067 (Sara Marschhauser): not_found",
     "ACORN - Leads ACN-080 (Cody Baciuska): not_found",
     "ACORN - Leads ACN-081 (Jack Gradidge): not_found",
-    "Hub - Opportunity Scout OPP-069 (Tiffany Chien): not_found"
+    "Hub - Opportunity Scout OPP-069 (Tiffany Chien): not_found",
+    "Hub - Funding Scout OPP-021 (Shin Yamazaki): not_found"
    ]
   },
   {
