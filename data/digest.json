@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-13T03:19:28-06:00",
+ "generated_at": "2026-12-14T03:20:51-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-13",
+ "edition_date": "2026-12-14",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -17,7 +17,7 @@
   {
    "key": "news",
    "title": "News",
-   "count": 7
+   "count": 8
   },
   {
    "key": "opportunity",
@@ -51,17 +51,203 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-13T02:25:00-06:00",
+   "last_refreshed": "2026-12-14T02:52:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "16 candidates reviewed, 1 inserted (NN-20261213-001), 11 duplicates skipped, 4 excluded as out of scope. Quiet 72h window; no Sources changes; no scores >= 90. Feedback Log read; Products sheet read-only.",
-   "next_run": "2026-12-14 02:00 CT",
-   "rows_added_last_run": 1,
-   "new_items_count": 1,
+   "last_run_note": "4 added (NN-20261214-001..004), 12 duplicates/off-scope skipped, 0 failures; 3 sources added. Top score 68.",
+   "next_run": "2026-12-15 02:00 CT",
+   "rows_added_last_run": 4,
+   "new_items_count": 4,
    "no_new_items": false,
-   "visible_count": 7,
+   "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261214-001",
+     "visibility": "internal",
+     "title": "Meta FAIR releases Universal Brain Model, one open encoder for EEG, MEG, intracranial EEG, fMRI and fNIRS, and a follow-on fMRI Brain Perception Decoder",
+     "summary": "Meta's FAIR lab released the Universal Brain Model on Dec 9, a transformer pretrained on about 113,000 hours of public recordings across five modalities, with four small checkpoints (46M-130M parameters) on Hugging Face under a non-commercial CC BY-NC 4.0 license; the largest model behind its headline benchmark results is not yet released. A fMRI-based Brain Perception Decoder followed on Dec 10.",
+     "category": "Software & AI",
+     "subcategory": null,
+     "date_published": "2026-12-11",
+     "date_discovered": "2026-12-14T02:40-06:00",
+     "date_updated": "2026-12-14T02:40-06:00",
+     "is_new": true,
+     "link": "https://www.neurofounders.co/articles/meta-releases-universal-brain-foundation-model",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 68,
+     "score_original": {
+      "value": "68",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Neurofounders (citing Meta FAIR; also Technology.org)",
+      "hub_relevance": "An openly downloadable cross-device EEG/MEG/fNIRS model with sleep-staging and seizure-detection tutorials could be tested on Hub-collected wearable EEG data, though the non-commercial license limits product use.",
+      "related_assets_raw": null,
+      "evidence_type": "Trade press (company-reported benchmarks)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "new",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 197,
+      "record_id": "NN-20261214-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261214-002",
+     "visibility": "internal",
+     "title": "First national neurocritical-care BCI conference in Tianjin unveils eight 'Shengong' brain-computer interface products for severe brain injury and disorders of consciousness",
+     "summary": "At China's first national neurocritical-care BCI conference on Dec 12, Tianjin University's lab presented eight products including a noninvasive EEG system with millimeter and millisecond resolution, a TCD ultrasound/AR stroke-screening system, a closed-loop acoustic-magnetic neuromodulation platform and a miniature long-term EEG device. The report gives no regulatory status or sales data for the products.",
+     "category": "Neurotechnology Products",
+     "subcategory": null,
+     "date_published": "2026-12-12",
+     "date_discovered": "2026-12-14T02:40-06:00",
+     "date_updated": "2026-12-14T02:40-06:00",
+     "is_new": true,
+     "link": "https://tj.sina.cn/news/2026-12-13/detail-inkcxniu4931612.d.html",
+     "secondary_links": [
+      "https://tj.sina.cn/news/2026-12-13/detail-inkcxniu4931612.d.html?vt=4&wm=28110978mpltbr&cid=56326&node_id=56326"
+     ],
+     "confidence": "medium",
+     "score": 40,
+     "score_original": {
+      "value": "40",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Tianjin Daily (via Sina)",
+      "hub_relevance": "Shows the push toward compact long-duration noninvasive EEG and closed-loop sensing/stimulation hardware, a space adjacent to the Hub's low-power wearable recording work.",
+      "related_assets_raw": null,
+      "evidence_type": "State/regional media (product claims unverified)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "new",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 198,
+      "record_id": "NN-20261214-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261214-003",
+     "visibility": "internal",
+     "title": "Hainan Provincial People's Hospital completes the province's first two 100+-channel fully invasive BCI implants in tetraplegic patients and opens a BCI clinical demonstration center",
+     "summary": "On Dec 12 the hospital implanted two patients with cervical spinal cord injury with 100+-channel fully invasive BCIs in a clinical research setting, with support from Beijing Tiantan Hospital, and unveiled a BCI ward, rehabilitation center and research institute. The report does not name the device maker.",
+     "category": "Other",
+     "subcategory": null,
+     "date_published": "2026-12-12",
+     "date_discovered": "2026-12-14T02:40-06:00",
+     "date_updated": "2026-12-14T02:40-06:00",
+     "is_new": true,
+     "link": "https://www.jinguxun.com/article/news/11235657",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 28,
+     "score_original": {
+      "value": "28",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Hainan Daily (via Jinguxun / Sina)",
+      "hub_relevance": "Illustrates how Chinese hospitals are scaling invasive BCI clinical research, context for competitive and collaboration landscape rather than a direct Hub tool.",
+      "related_assets_raw": null,
+      "evidence_type": "Regional media (hospital-reported)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "new",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 199,
+      "record_id": "NN-20261214-003"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261214-004",
+     "visibility": "internal",
+     "title": "Subsense adds DBS pioneers Andres Lozano and Jerrold Vitek and others to advisory board for its nanoparticle-based non-surgical BCI",
+     "summary": "San Francisco's Subsense expanded its clinical and scientific advisory group with neurosurgeons, ALS clinicians and neural-interface researchers, joining previously announced advisors Ray Kurzweil and John Donoghue. Its nanoBCI platform for Parkinson's and ALS remains preclinical, with no human safety or efficacy established.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-12",
+     "date_discovered": "2026-12-14T02:40-06:00",
+     "date_updated": "2026-12-14T02:40-06:00",
+     "is_new": true,
+     "link": "https://pulse2.com/subsense-appoints-leading-neuroscientists-to-advance-non-surgical-brain-computer-interface-development/",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 25,
+     "score_original": {
+      "value": "25",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Pulse 2.0",
+      "hub_relevance": "Low direct relevance; a signal of investor and advisor interest in non-implanted neural interface approaches.",
+      "related_assets_raw": null,
+      "evidence_type": "Trade press (company-sourced)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "new",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 200,
+      "record_id": "NN-20261214-004"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261213-001",
@@ -73,7 +259,7 @@
      "date_published": "2026-12-11",
      "date_discovered": "2026-12-13T02:10-06:00",
      "date_updated": "2026-12-13T02:10-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.foxnews.com/health/michigan-grandmother-speaks-again-using-her-own-cloned-voice-groundbreaking-brain-implant-trial",
      "secondary_links": [],
      "confidence": null,
@@ -245,144 +431,6 @@
       "record_id": "NN-20261212-003"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261211-003",
-     "visibility": "internal",
-     "title": "PiEEG XR open-source VR-headset EEG/EMG/EOG interface reaches its Kickstarter goal within five days",
-     "summary": "PiEEG says its open-source PiEEG XR, a dry-electrode face cushion plus head-strap unit that streams brain, facial-muscle and eye signals over BLE for Quest headsets, met its Kickstarter funding target in five days. The kit is priced at £499 for early backers, with an academic version for research labs.",
-     "category": "Open Source",
-     "subcategory": null,
-     "date_published": "2026-12-09",
-     "date_discovered": "2026-12-11T02:35-06:00",
-     "date_updated": "2026-12-11T02:35-06:00",
-     "is_new": false,
-     "link": "https://itbrief.co.uk/story/pieeg-xr-kickstarter-hits-funding-target-in-five-days",
-     "secondary_links": [],
-     "confidence": "high",
-     "score": 64,
-     "score_original": {
-      "value": "64",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "IT Brief UK",
-      "hub_relevance": "Open-hardware BLE physiological sensing aimed at labs and developers is adjacent to the Hub's low-cost open-source logger and Hublink-style wireless data work.",
-      "related_assets_raw": null,
-      "evidence_type": "Trade press",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "new",
-      "review_notes": "Follow-up to NN-20261124-003 (PiEEG XR Kickstarter launch); new milestone, not a duplicate."
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 192,
-      "record_id": "NN-20261211-003"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261211-001",
-     "visibility": "internal",
-     "title": "Texas awards Neuralink a $5.84M Semiconductor Innovation Fund grant for a Del Valle chip R&D and manufacturing facility",
-     "summary": "Governor Abbott announced a $5,842,037 Texas Semiconductor Innovation Fund grant to Neuralink for a new advanced manufacturing and semiconductor R&D facility in Del Valle, expected to create 50 jobs and represent more than $100M in capital investment. The implant remains investigational.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-10",
-     "date_discovered": "2026-12-11T02:35-06:00",
-     "date_updated": "2026-12-11T02:35-06:00",
-     "is_new": false,
-     "link": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-neuralink",
-     "secondary_links": [],
-     "confidence": "high",
-     "score": 52,
-     "score_original": {
-      "value": "52",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Office of the Texas Governor (press release)",
-      "hub_relevance": "Signals BCI companies are scaling in-house chip and implant manufacturing with state support, context for the Hub's view of the neurotech supply chain and component sourcing.",
-      "related_assets_raw": null,
-      "evidence_type": "Government press release",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "new",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 190,
-      "record_id": "NN-20261211-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261211-002",
-     "visibility": "internal",
-     "title": "NeuroXess starts a GCP registration trial of its fully implanted wireless speech BCI at Huashan Hospital",
-     "summary": "NeuroXess said on Dec 8 that its fully implanted, fully wireless speech brain-computer interface began a registration trial at Huashan Hospital with several other Chinese hospitals, with data intended for a Class III approval application to China's NMPA. Enrolment, endpoints and a trial registration number were not disclosed.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-08",
-     "date_discovered": "2026-12-11T02:35-06:00",
-     "date_updated": "2026-12-11T02:35-06:00",
-     "is_new": false,
-     "link": "https://insidebci.com/news/2026-12-09-neuroxess-speech-bci-registration-trial-huashan-mao-ying-stroke-fully-implanted/",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 50,
-     "score_original": {
-      "value": "50",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Inside BCI",
-      "hub_relevance": "Tracks the clinical-to-regulatory progression of implantable BCIs, background for the Hub's neurotech market awareness rather than a direct product overlap.",
-      "related_assets_raw": null,
-      "evidence_type": "Trade press",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "new",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 191,
-      "record_id": "NN-20261211-002"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -391,10 +439,10 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-13T02:25:00-06:00",
-   "last_run_status": "partial",
-   "last_run_note": "Window 2026-12-06..13; OpenAlex (622 Atlas IDs + 8 topics), Europe PMC and Crossref all ok, no errors. 718 screened, 269 DOI dupes, 25 title dupes, ~160 keyword-screened; none reached 50 w/ medium confidence (closest: Pick/Bikovski mTBI strain study, already uses continuous home-cage monitoring, no equipment gap; ~Sales 35/Collab 40). No Brestoff/Dougherty overlaps; Outreach Log names appear only on non-equipment papers (logged only). No resolved/open Atlas requests; no Atlas writes. Marked partial because pilot store files (pending_evaluations, existing_relationships, sheet_info) are still not accessible; sheet IDs from memory, existing relationships taken from Atlas snapshot (ATL-000142, ATL-000151); pending evaluations unverified.",
-   "next_run": "2026-12-14 ~03:30 CT",
+   "last_refreshed": "2026-12-14T02:20:00-06:00",
+   "last_run_status": "ok",
+   "last_run_note": "Window 12-07..12-14; 727 records screened, 108 after dedupe, ~15 analyzed, none met bar (<50 or low confidence). EPMC transient 5xx retried OK. No pending evaluations; no resolved Atlas requests to fill; no existing-relationship hits.",
+   "next_run": "Tue Dec 15, 2026 ~2:00 AM CT",
    "rows_added_last_run": 0,
    "new_items_count": 0,
    "no_new_items": true,
@@ -1048,11 +1096,11 @@
    "title": "Funded Research",
    "source": "Hub - Funding Scout",
    "cadence": "Weekly Mon 3:30 AM; monthly recheck 1st",
-   "last_refreshed": "2026-12-07T02:03:00-06:00",
-   "last_run_status": "ok",
-   "last_run_note": "Window Nov 28-Dec 7: 711 NIH notices (436 non-competing continuations; 17 WashU awards, none with a Hub technical match) and 81 NSF awards (mostly CISE). 2 new opps: OPP-020 Kareken IARC P60AA007611 (Indiana; front-loading drinking -> FlightCap/Sipper Hub) and OPP-021 Yamazaki R21NS152714 (UTSW; circadian -> Hub Wheel/BEAM3). Atlas: no matches; requested REQ-FUN-OPP-020 and REQ-FUN-OPP-021 (PENDING REQUEST); no previously filed requests awaiting fill. 7 evaluated awards added to Grants (rows 171-177). No new notices on active Opportunities rows. Europe PMC timed out, so publication corroboration was skipped. Atlas append first landed in cols J-V and was immediately corrected to A1132:M1133. No outreach.",
-   "next_run": "Mon Dec 14, 2026 02:00 CT",
-   "rows_added_last_run": 9,
+   "last_refreshed": "2026-12-14T01:52:00-06:00",
+   "last_run_status": "partial",
+   "last_run_note": "Window Dec 4-14: 609 NIH notices (356 continuations) and 140 NSF awards screened (collisions fixed: word-boundary keywords; NIH award type inferred from project number prefix; full-window pull, not capped per keyword). 0 credible new opportunities; 8 evaluated awards added to Grants (rows 178-185; Shipman F31AA033257, Stringfield R00DA054205, Foutz K08NS126730, Brugarolas R01NS148233, Copits R01NS130046, Jasanoff R01DA062195, Armstrong R01HL171295, Schultz R01AG105208). Updated OPP-020: Atlas resolved ATL-000672 (Relationships row already existed). Atlas: 0 new requests; REQ-FUN-OPP-021 still not_found (no persistent IDs to retry). No Decline/Closed rows re-surfaced; no active-row changes in window. No source failures; Products sheet read; site/store not re-fetched this run (relied on Products tab verified 2026-12-07). Next opp id OPP-022.",
+   "next_run": "2026-12-21 2:00 AM CT",
+   "rows_added_last_run": 0,
    "new_items_count": 0,
    "no_new_items": true,
    "visible_count": 8,
@@ -1069,7 +1117,7 @@
      "subcategory": "External",
      "date_published": "2026-12-03",
      "date_discovered": null,
-     "date_updated": "2026-12-07",
+     "date_updated": "2026-12-14",
      "is_new": false,
      "link": "https://reporter.nih.gov/project-details/11472640",
      "secondary_links": [],
@@ -1125,7 +1173,7 @@
       "hub_match_raw": "FlightCap Lick and Liquid Sensor (Pre-order) for lick- and volume-resolved front-loading measures; Two-bottle Sipper Hub (Available) for home-cage 2-bottle choice. No product capability claimed beyond store listings.",
       "recommended_action": "No prior contact in Outreach Log. Check recent IARC rodent papers (Hopf, Czachowski, Logrip, Grahame) for the intake-measurement method before any outreach; front-loading microstructure would be a strong FlightCap validation use case. Outreach only if Matt authorizes. Current project period ends 2027-11-30, so watch for the competing renewal.",
       "bot_review_status": "pending human review",
-      "atlas_status": "PENDING REQUEST"
+      "atlas_status": "RESOLVED ATL-000672"
      },
      "source_record": {
       "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
@@ -1720,17 +1768,153 @@
    "title": "Innovation Opportunities",
    "source": "Hub - Innovation Scout",
    "cadence": "Weekly Mon 3:30 AM",
-   "last_refreshed": "2026-12-07T01:57:00-06:00",
+   "last_refreshed": "2026-12-14T02:00:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Tracker: added INN-024 (NIH open-software R21 concept) and INN-025 (NIH Parent SBIR PA-27-100, Apr 5 tight); updated INN-006 (R50 closed, reissue concept cleared) and INN-013 (RPi-FED3). NIH watch list INN-001/010/019/022 unchanged. Products: Last Verified refreshed on 37 rows; aliases added to PRD-024 (SOLAR_V4) and PRD-035 (RPi-FED3). Store 9 items unchanged. GitHub org REST API returned 403 (used the GitHub connector instead). Digest page updated.",
-   "next_run": "2026-12-14 ~01:45 CT",
+   "last_run_note": "Tracker: added INN-026 (NIH BBQS organismal U01, RFA-DA-28-014) and INN-027 (Droplet reward-delivery hypothesis); updated 13 rows (INN-001,003,004,005,007,009,010,011,012,013,014,021,023): hardware-priority re-scoring (INN-011 and INN-013 to High, INN-014 to Medium), lead-time flags, dead source link removed (INN-005). Products sheet: added PRD-038..041 (4 rows), refreshed Last Verified on 37 rows, notes on PRD-003/006/010. Dec 14 notes: PRD-006 Juxta Gen5 was set to Not for sale on Dec 7 (product page says sales on hold during 6th-gen development) and the behavioral-hardware scoring priority took effect. NIH watch list checked (INN-001, 006, 010, 019, 022): no changes. Digest Page updated in place after the run (executor could not write it). Errors/gaps: grants.nih.gov returned 404 for RFA-NS-27-001 and RFA-DA-28-014 pages (dates for INN-026 verified via GovTribe mirror + Simpler.Grants.gov); par.nsf.gov BoomBox paper link timed out; measuringbehavior.org DOME page 404 (removed). Teammate agents not consulted.",
+   "next_run": "Mon Dec 21, 2026 ~3:30 AM CT",
    "rows_added_last_run": 2,
-   "new_items_count": 0,
-   "no_new_items": true,
+   "new_items_count": 2,
+   "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "innovation",
+     "item_id": "innovation:INN-026",
+     "visibility": "internal",
+     "title": "NIH BRAIN BBQS 'Transformative Research on Behavior at the Organismal Level' U01 (RFA-DA-28-014): posted Dec 7, 2026; due Feb 9, 2027, Oct 13, 2027, Feb 9, 2028, Oct 13, 2028",
+     "summary": "Posted Dec 7, 2026 (v1) and open. The NOFO funds the development AND validation of new approaches for synchronized, real-time collection of high-resolution behavioral, physiological (including brain activity) and environmental data from freely behaving subjects in naturalistic settings, in human and/or non-human animals. It is a cooperative agreement; awardees join the BBQS Consortium and use the EMBER repository. Not responsive: applications aimed mainly at modeling a disease, lacking synchronized multimodal measurement, or relying only on restrictive lab settings. It complements INN-010 (sensor development U01, final round Jun 15, 2027). Hub fit: Hublink, Juxta, BEAM3/Hub Wheel and SFP could supply the behavior and environment channels and the synchronization, but a neuroscience PI who records neural/physiological data in freely moving animals is needed and the Hub would be the engineering partner. Universities are eligible. Timing: Feb 9, 2027 is ~8 weeks out, which clears 6 weeks of admin but not 3-6 months of development, so it is not realistic; Oct 13, 2027 (~43 weeks) is the target. Boosted on the behavioral-hardware scoring priority because it pays for validation of new behavior-measurement tools. Verification note: dates were read from the full announcement text as mirrored by GovTribe (Dec 7, 2026); simpler.grants.gov confirms posted Dec 7, 2026, closing Oct 13, 2028, $10M and 10 awards, and grants.nih.gov returned 404 from this box, so re-confirm dates on the NIH Guide before committing.",
+     "category": "Innovation",
+     "subcategory": "Funding",
+     "date_published": null,
+     "date_discovered": "2026-12-14",
+     "date_updated": "2026-12-14",
+     "is_new": true,
+     "link": "https://simpler.grants.gov/opportunity/361205",
+     "secondary_links": [
+      "https://www.ninds.nih.gov/node/10979",
+      "https://govtribe.com/file/government-file/rfa-da-28-014-full-announcement-dot-html"
+     ],
+     "confidence": "medium",
+     "score": null,
+     "score_original": null,
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-003",
+       "name": "Hub Wheel with Hublink",
+       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-006",
+       "name": "Juxta Social Proximity Loggers (Gen5)",
+       "store_url": "https://neurotechhub.wustl.edu/items/juxta-social-proximity-loggers/",
+       "github_url": "https://github.com/Neurotech-Hub/Juxta5-nRF"
+      },
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      },
+      {
+       "product_id": "PRD-014",
+       "name": "Spatial Foraging Platform (SFP)",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
+      }
+     ],
+     "people": [],
+     "details": {
+      "hub_asset": "Juxta (Gen5/Gen6), Spatial Foraging Platform, Hublink, Hub Wheel/BEAM3 home-cage and environment logging; Hub engineering as validation/synchronization partner",
+      "potential_value": "~$10M per year for up to 10 U01 awards, up to 5 years (per NOFO)",
+      "effort": "High",
+      "priority": "High",
+      "recommended_action": "Add to the NIH watch list. By spring 2027 identify a WashU behavioral-neuroscience PI who records neural/physiological data in freely moving animals, then choose between this (Oct 13, 2027) and INN-010 (Jun 15, 2027) for the same asset. Skip Feb 9, 2027. No outreach yet.",
+      "bot_status": "Open (posted Dec 7, 2026; Feb 9, 2027 not realistic (~8 weeks); target Oct 13, 2027; last due Oct 13, 2028)"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
+      "tab": "Opportunities",
+      "row": 27,
+      "record_id": "INN-026"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "innovation",
+     "item_id": "innovation:INN-027",
+     "visibility": "internal",
+     "title": "Trial-resolved, well-characterized water-reward delivery for rodent behavior (Droplet vs gravity-fed solenoid)",
+     "summary": "Solenoid valves are the default reward hardware, but delivered volume depends on reservoir pressure and line resistance. The Hub's Droplet technical note (GitHub Pages and repo, Dec 10-11, 2026, single author) reports a bench comparison: Droplet 4.52 uL mean, CV 14.3%, 40 trials, no drift; solenoid (20 ms) 6.12 uL mean, CV 46.0%, 53 trials, drifting -0.34 uL/trial in the first fill. A published benchmark exists (Cruz et al. 2025, eNeuro: stepper pump stable for a month while gravity-fed Lee valves drifted); per the Droplet note, its mechanical package is large (~81 BOM lines) and Droplet uses a short off-the-shelf BOM. This is a hypothesis, not a validated gap: one bench, one device, exploratory, not peer reviewed; the 10 mL-barrel improvement is a projection, not a measurement; demand and willingness to pay are untested. Priority raised one level (Low to Medium) on the behavioral-hardware scoring priority because a documented benchmark against the existing method is what drives adoption.",
+     "category": "Innovation",
+     "subcategory": "Market Gap",
+     "date_published": null,
+     "date_discovered": "2026-12-14",
+     "date_updated": "2026-12-14",
+     "is_new": true,
+     "link": "https://neurotech-hub.github.io/Droplet/",
+     "secondary_links": [
+      "https://github.com/Neurotech-Hub/Droplet",
+      "https://github.com/Neurotech-Hub/StepScreen-Arduino"
+     ],
+     "confidence": "low",
+     "score": null,
+     "score_original": null,
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-015",
+       "name": "FED4 (Feeding Experimentation Device 4)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED4"
+      },
+      {
+       "product_id": "PRD-017",
+       "name": "StepScreen",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/StepScreen-Arduino"
+      },
+      {
+       "product_id": "PRD-038",
+       "name": "Droplet",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/Droplet"
+      }
+     ],
+     "people": [],
+     "details": {
+      "hub_asset": "Droplet (stepper-driven glass-syringe reward pump; GitHub project, not a store product) + StepScreen SyringePump firmware; relevant to SFP, FED4 and operant rigs",
+      "potential_value": "Strategic: a benchmarked, documented reward module could be a component for SFP/FED4/operant devices or a store add-on; revenue unknown",
+      "effort": "Low",
+      "priority": "Medium",
+      "recommended_action": "Replicate on at least 3 builds and on the 10 mL barrel, add a multi-week calibration/drift test, publish the BOM and docs, and compare head-to-head against the Cruz et al. design before any SKU decision. No external outreach.",
+      "bot_status": "Hypothesis"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
+      "tab": "Opportunities",
+      "row": 28,
+      "record_id": "INN-027"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "innovation",
      "item_id": "innovation:INN-024",
@@ -1844,12 +2028,12 @@
      "item_id": "innovation:INN-023",
      "visibility": "internal",
      "title": "NIH NextTech: Translational Development of Next-Generation Diagnostic and Therapeutic Devices (RFA-EB-28-004, R18; BRAIN + HEAL)",
-     "summary": "New NIH NOFO (posted Oct 23, 2026; opens Jan 1, 2027; expires Feb 2, 2030) for design-directed development of diagnostic/therapeutic devices (any modality: electrical, optical, magnetic, acoustic) from proof of concept through preclinical testing to readiness for an FDA pre-submission. Due dates: Feb 1, 2027; Sep 17, 2027; May 26, 2028; then 2029-2030. Universities are eligible; small businesses and for-profits are not responsive (so Hublink-the-company cannot apply). Fit is for a faculty-led clinical device project where the Hub is the engineering partner; behavior/research-only tools don't fit. Feb 1, 2027 is ~9 weeks out (too tight for 3-6 months of development); Sep 17, 2027 gives real lead time.",
+     "summary": "New NIH NOFO (posted Oct 23, 2026; opens Jan 1, 2027; expires Feb 2, 2030) for design-directed development of diagnostic/therapeutic devices (any modality: electrical, optical, magnetic, acoustic) from proof of concept through preclinical testing to readiness for an FDA pre-submission. Due dates: Feb 1, 2027; Sep 17, 2027; May 26, 2028; then 2029-2030. Universities are eligible; small businesses and for-profits are not responsive (so Hublink-the-company cannot apply). Fit is for a faculty-led clinical device project where the Hub is the engineering partner; behavior/research-only tools don't fit. Feb 1, 2027 was ~9 weeks out on Nov 30 and is now ~7 weeks out (too tight for 3-6 months of development); Sep 17, 2027 gives real lead time. (2026-12-14 timing re-check.)",
      "category": "Innovation",
      "subcategory": "Funding",
      "date_published": null,
      "date_discovered": "2026-11-30",
-     "date_updated": "2026-11-30",
+     "date_updated": "2026-12-14",
      "is_new": false,
      "link": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355351",
      "secondary_links": [],
@@ -1888,7 +2072,7 @@
       "effort": "High",
       "priority": "Medium",
       "recommended_action": "Skip Feb 1, 2027. By spring 2027, identify a WashU clinician/faculty PI with a device concept the Hub could build toward FDA pre-sub readiness, targeting Sep 17, 2027",
-      "bot_status": "Open (posted Oct 23, 2026; next due Feb 1, 2027 (tight), then Sep 17, 2027)"
+      "bot_status": "Open (posted Oct 23, 2026; Feb 1, 2027 not actionable (~7 weeks); next due Sep 17, 2027)"
      },
      "source_record": {
       "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
@@ -1903,12 +2087,12 @@
      "item_id": "innovation:INN-021",
      "visibility": "internal",
      "title": "NSF Major Research Instrumentation (MRI, NSF 27-500), instrument development: first window Jan 4-29, 2027",
-     "summary": "NSF posted a new MRI solicitation on Nov 6, 2026 (replaces NSF 23-519). It is no longer a limited submission (no per-institution or per-PI caps, so no WashU internal competition), tracks are gone, and voluntary cost sharing is prohibited. Development proposals fund parts, commissioning, and personnel engaged strictly in building a new or extensively upgraded multi-user instrument, for up to 5 years. That matches how the Hub builds instruments. Constraints: MRI won't fund instruments for disease-related research or animal models of disease, so the case has to be basic behavior/neuroscience with a multi-user community and an operations and maintenance plan. Which asset to propose (SFP vs a shared home-cage fleet) and who serves as PI are open questions. 2026-11-30 timing check: the Jan 4-29, 2027 window is ~8.5 weeks out, which clears the 6-week admin minimum but not the 3-6 months of development Matt needs; realistic only if an instrument, PI, and draft are already underway. Otherwise target the Oct 18-Nov 19, 2027 window (reverified on NSF 27-500 today).",
+     "summary": "NSF posted a new MRI solicitation on Nov 6, 2026 (replaces NSF 23-519). It is no longer a limited submission (no per-institution or per-PI caps, so no WashU internal competition), tracks are gone, and voluntary cost sharing is prohibited. Development proposals fund parts, commissioning, and personnel engaged strictly in building a new or extensively upgraded multi-user instrument, for up to 5 years. That matches how the Hub builds instruments. Constraints: MRI won't fund instruments for disease-related research or animal models of disease, so the case has to be basic behavior/neuroscience with a multi-user community and an operations and maintenance plan. Which asset to propose (SFP vs a shared home-cage fleet) and who serves as PI are open questions. 2026-11-30 timing check: the Jan 4-29, 2027 window is ~8.5 weeks out, which clears the 6-week admin minimum but not the 3-6 months of development Matt needs; realistic only if an instrument, PI, and draft are already underway. Otherwise target the Oct 18-Nov 19, 2027 window (reverified on NSF 27-500 today). 2026-12-14 timing re-check: the Jan 29, 2027 close is now ~6.4 weeks out, so it is not actionable under the lead-time rule; note as missed and watch the Oct 18-Nov 19, 2027 window.",
      "category": "Innovation",
      "subcategory": "Funding",
      "date_published": null,
      "date_discovered": "2026-11-16",
-     "date_updated": "2026-11-30",
+     "date_updated": "2026-12-14",
      "is_new": false,
      "link": "https://www.nsf.gov/funding/opportunities/mri-major-research-instrumentation-program/nsf27-500/solicitation",
      "secondary_links": [
@@ -1942,8 +2126,8 @@
       "potential_value": "$100K-$4M per award; ~60 awards; ~$50M program total (per solicitation and simpler.grants.gov)",
       "effort": "High",
       "priority": "Medium",
-      "recommended_action": "Default to the Oct 18-Nov 19, 2027 window: by spring 2027 pick the instrument (SFP vs shared home-cage fleet) and a faculty PI with a multi-user basic-science community, and check with the WashU research office. Pursue Jan 29, 2027 only if a draft already exists (tight timing).",
-      "bot_status": "Open (window Jan 4-29, 2027; next Oct 18-Nov 19, 2027)"
+      "recommended_action": "Treat the Jan 4-29, 2027 window as not actionable (missed). By spring 2027 pick the instrument (SFP vs shared home-cage fleet) and a faculty PI with a multi-user basic-science community, check with the WashU research office, and target the Oct 18-Nov 19, 2027 window",
+      "bot_status": "Open (window Jan 4-29, 2027 not actionable (<7 weeks); next Oct 18-Nov 19, 2027)"
      },
      "source_record": {
       "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
@@ -1958,12 +2142,12 @@
      "item_id": "innovation:INN-011",
      "visibility": "internal",
      "title": "NSF DBI Infrastructure Innovation for Biological Research (NSF 23-578), Instrumentation area: field-behavior instrumentation",
-     "summary": "The NSF BIO Innovation program funds new, significantly redesigned, or newly adapted instruments and methods with uses beyond one lab. Proposals are accepted anytime. ACORN (scheduled, logged, weatherproof playback) and Juxta (wearable social proximity logging) fit field ecology and animal-behavior research that NSF BIO supports and NIH usually doesn't. Matt's red squirrel and Kluane background gives a credible field-ecology use case. NSF BIO doesn't fund biomedical work, so the framing must be ecological and evolutionary. ACORN isn't shipping yet.",
+     "summary": "The NSF BIO Innovation program funds new, significantly redesigned, or newly adapted instruments and methods with uses beyond one lab. Proposals are accepted anytime. ACORN (scheduled, logged, weatherproof playback) and Juxta (wearable social proximity logging) fit field ecology and animal-behavior research that NSF BIO supports and NIH usually doesn't. Matt's red squirrel and Kluane background gives a credible field-ecology use case. NSF BIO doesn't fund biomedical work, so the framing must be ecological and evolutionary. ACORN isn't shipping yet. 2026-12-14: Priority raised Medium to High. Boosted on the behavioral-hardware scoring priority. NSF BIO instrumentation funds new field-behavior instruments with uses beyond one lab, which can cover characterization and documentation, but ACORN is not shipping and has no published validation yet, so the case rests on a plan, not evidence.",
      "category": "Innovation",
      "subcategory": "Funding",
      "date_published": null,
      "date_discovered": "2026-11-02",
-     "date_updated": "2026-11-02",
+     "date_updated": "2026-12-14",
      "is_new": false,
      "link": "https://www.nsf.gov/funding/opportunities/innovation-infrastructure-innovation-biological-research",
      "secondary_links": [
@@ -1996,7 +2180,7 @@
       "hub_asset": "ACORN outdoor replay node (pre-order) + Juxta proximity loggers",
       "potential_value": "Simpler.grants.gov lists $300K-$800K per award, ~40 awards, ~$16-18M program budget (subject to funds)",
       "effort": "Medium",
-      "priority": "Medium",
+      "priority": "High",
       "recommended_action": "Draft a one-page project summary (ACORN + Juxta for wild-animal behavior) and email the DBI Instrumentation program officer to check fit before writing a full proposal",
       "bot_status": "Open (rolling; accepted anytime)"
      },
@@ -2013,12 +2197,12 @@
      "item_id": "innovation:INN-012",
      "visibility": "internal",
      "title": "NSF I-Corps customer discovery: regional Great Lakes Hub course leading to National Teams (up to $50K)",
-     "summary": "Several tracker items (INN-003 bundle, INN-004 Juxta licensing, INN-005 group-housing gap) are held back by missing demand data. I-Corps pays for structured customer discovery (about 20+ interviews) and gives a defensible market read before OTM or licensing talks. WashU is a Great Lakes I-Corps Hub partner. National Teams (NSF 25-549) accepts proposals anytime, up to $50K, with Winter 2027 cohort orientations Jan 14, Feb 1, and Feb 22, 2027. Eligibility requires either an NSF research award in the last 5 years or completing a regional I-Corps course with a recommendation letter. Hub eligibility isn't verified, and a team needs an entrepreneurial lead plus an independent industry mentor.",
+     "summary": "Several tracker items (INN-003 bundle, INN-004 Juxta licensing, INN-005 group-housing gap) are held back by missing demand data. I-Corps pays for structured customer discovery (about 20+ interviews) and gives a defensible market read before OTM or licensing talks. WashU is a Great Lakes I-Corps Hub partner. National Teams (NSF 25-549) accepts proposals anytime, up to $50K, with Winter 2027 cohort orientations Jan 14, Feb 1, and Feb 22, 2027. Eligibility requires either an NSF research award in the last 5 years or completing a regional I-Corps course with a recommendation letter. Hub eligibility isn't verified, and a team needs an entrepreneurial lead plus an independent industry mentor. 2026-12-14 timing check: cohort dates re-verified on NSF (Winter #1 orientation Jan 14, #2 Feb 1, #3 Feb 22, 2027). Jan 14 and Feb 1 are inside ~7 weeks and not actionable; Feb 22 (~10 weeks) is only realistic if eligibility is already settled, otherwise plan for a later cohort whose dates NSF has not yet posted.",
      "category": "Innovation",
      "subcategory": "Commercialization",
      "date_published": null,
      "date_discovered": "2026-11-02",
-     "date_updated": "2026-11-02",
+     "date_updated": "2026-12-14",
      "is_new": false,
      "link": "https://www.nsf.gov/funding/initiatives/i-corps/national-teams-applicants",
      "secondary_links": [
@@ -2080,121 +2264,6 @@
       "tab": "Opportunities",
       "row": 13,
       "record_id": "INN-012"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "innovation",
-     "item_id": "innovation:INN-013",
-     "visibility": "internal",
-     "title": "Wireless fleet data retrieval for the FED3 installed base",
-     "summary": "FED3 logs to an on-board microSD card, so labs running many cages collect data by hand. The Hub's own Nov 2024 post estimates 100+ labs and 3,000+ FED3 devices. On FEDforum, users have built one-off Wi-Fi workarounds, and FED's developer called multi-device wireless harvesting 'not trivial'. Users also report university IT network restrictions that block ESP32 Wi-Fi devices. Hublink's BLE gateway sidesteps campus Wi-Fi, already has a FED3 integration path (ESP32-S3 Feather + SD backpack + multi-architecture FED3 library), and FED4 v1.7 lists optional Hublink BLE sync. Need is documented; willingness to pay for a retrofit or subscription is untested. 2026-12-07: the Hub created a public RPi-FED3 repo (Dec 1, 2026): a Raspberry Pi 4 coordinates two FED3s over USB serial (Bandit task, a web UI, YAML rules, setting the RTC from the Pi; the FED's SD card stays the scientific record). It is wired and covers two devices, so it is a prototype, not a fleet product, but it shows Hub-side host control of stock FED3s without changing the library.",
-     "category": "Innovation",
-     "subcategory": "Market Gap",
-     "date_published": null,
-     "date_discovered": "2026-11-02",
-     "date_updated": "2026-12-07",
-     "is_new": false,
-     "link": "https://neurotechhub.wustl.edu/using-hublink-cloud-to-wirelessly-transfer-fed3-data/",
-     "secondary_links": [
-      "https://groups.google.com/g/fedforum/c/5JuGmoBWiMY",
-      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8075584/",
-      "https://github.com/KravitzLabDevices/FED4",
-      "https://github.com/Neurotech-Hub/RPi-FED3"
-     ],
-     "confidence": "medium",
-     "score": null,
-     "score_original": null,
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-010",
-       "name": "Hublink",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
-      },
-      {
-       "product_id": "PRD-015",
-       "name": "FED4 (Feeding Experimentation Device 4)",
-       "store_url": null,
-       "github_url": "https://github.com/KravitzLabDevices/FED4"
-      },
-      {
-       "product_id": "PRD-035",
-       "name": "FED3 (Feeding Experimentation Device 3)",
-       "store_url": null,
-       "github_url": "https://github.com/KravitzLabDevices/FED3"
-      }
-     ],
-     "people": [],
-     "details": {
-      "hub_asset": "Hublink + FED3 (supported) + FED4 (in development, optional Hublink BLE sync)",
-      "potential_value": "Strategic: a large installed base reachable through existing Hub software; possible retrofit kit or Hublink subscription revenue (amount unknown)",
-      "effort": "Low",
-      "priority": "Medium",
-      "recommended_action": "Count Hublink-connected FED3 users today, then decide whether to package a FED3-Hublink retrofit kit as a store SKU or wait for FED4 release; no external outreach until decided",
-      "bot_status": "Validated gap (partly; demand untested)"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
-      "tab": "Opportunities",
-      "row": 14,
-      "record_id": "INN-013"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "innovation",
-     "item_id": "innovation:INN-014",
-     "visibility": "internal",
-     "title": "Cage-scale programmable spatial foraging compatible with chronic neural recording",
-     "summary": "Open naturalistic-foraging platforms are either room-scale or head-fixed. SWC's Aeon habitat is about 2.7 x 2.4 m with wheel-based foraging patches. Dynamic-foraging tasks such as Allen's are rig-based. FED3 offers single-location operant feeding in the home cage. No widely adopted tool appears to turn a standard home-cage floor into a distributed, programmable reward and cue field that works with chronic recordings, which is SFP's design. This is a hypothesis from a desk scan, not a validated gap: no user survey or demand data yet, and SFP is alpha stage and not for sale.",
-     "category": "Innovation",
-     "subcategory": "Market Gap",
-     "date_published": null,
-     "date_discovered": "2026-11-02",
-     "date_updated": "2026-11-02",
-     "is_new": false,
-     "link": "https://aeon.swc.ucl.ac.uk/user/aeon_modules/hardware/habitat/",
-     "secondary_links": [
-      "https://doi.org/10.1101/2025.07.31.664513",
-      "https://github.com/AllenNeuralDynamics/dynamic-foraging-task",
-      "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
-     ],
-     "confidence": "medium",
-     "score": null,
-     "score_original": null,
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-014",
-       "name": "Spatial Foraging Platform (SFP)",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
-      }
-     ],
-     "people": [],
-     "details": {
-      "hub_asset": "Spatial Foraging Platform (SFP; McDonnell-funded, in development)",
-      "potential_value": "Strategic: positions SFP for dissemination (e.g., future BRAIN U24 or BBQS fit) and early-adopter pilots; revenue unknown",
-      "effort": "Low",
-      "priority": "Low",
-      "recommended_action": "Write an internal one-page comparison (SFP vs Aeon vs FED3 vs head-fixed foraging rigs) with Jemin to set the dissemination pitch; revisit when SFP reaches beta",
-      "bot_status": "Hypothesis"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
-      "tab": "Opportunities",
-      "row": 15,
-      "record_id": "INN-014"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
@@ -3507,12 +3576,12 @@
      "item_id": "innovation:INN-001",
      "visibility": "internal",
      "title": "NIH BRAIN U24 dissemination grant (RFA-NS-27-001)",
-     "summary": "RFA-NS-27-001 funds dissemination of existing, validated neuroscience tools, including distribution, user training, and minor changes to scale up production. That matches how the Hub already builds and ships hardware. The NOFO is open: the October 6, 2026 round has passed, so the next due date is June 10, 2027, and it expires October 7, 2028.",
+     "summary": "RFA-NS-27-001 funds dissemination of existing, validated neuroscience tools, including distribution, user training, and minor changes to scale up production. That matches how the Hub already builds and ships hardware. The NOFO is open: the October 6, 2026 round has passed, so the next due date is June 10, 2027, and it expires October 7, 2028. 2026-12-14: Simpler.Grants.gov re-checked: still Open, last updated May 13, 2026, closing Oct 6, 2028, no changes found. The next due date of June 10, 2027 is ~25 weeks out, which clears the 6-week admin minimum and leaves ~5 months for development. Boosted on the behavioral-hardware scoring priority. This NOFO pays for distribution, user training, and scale-up of production of existing, validated tools.",
      "category": "Innovation",
      "subcategory": "Funding",
      "date_published": null,
      "date_discovered": "2026-10-24",
-     "date_updated": "2026-11-28",
+     "date_updated": "2026-12-14",
      "is_new": false,
      "link": "https://simpler.grants.gov/opportunity/92fe438d-91dc-4ce2-9a45-edc615c4d0b6",
      "secondary_links": [],
@@ -3554,12 +3623,12 @@
      "item_id": "innovation:INN-010",
      "visibility": "internal",
      "title": "NIH BRAIN BBQS Next-Generation Sensor Technology Development U01 (RFA-MH-26-140): final round June 15, 2027",
-     "summary": "BBQS funds new sensors and bioelectronics that measure behavior in complex physical and social environments and synchronize those data with simultaneous neural recordings, in human and animal models. The NOFO names low or zero battery use, miniaturization, and wireless setups as key goals, which describes Juxta (wearable, month-long, proximity + motion + temperature) and the SFP (cage-floor foraging built to work with chronic neural recordings). June 15, 2027 is the last listed due date; the NOFO expires June 16, 2027. Awardees join a Research Consortium, so a behavioral-science PI partner is needed. Juxta6 and SFP are still in development; this would fund development, not a finished product.",
+     "summary": "BBQS funds new sensors and bioelectronics that measure behavior in complex physical and social environments and synchronize those data with simultaneous neural recordings, in human and animal models. The NOFO names low or zero battery use, miniaturization, and wireless setups as key goals, which describes Juxta (wearable, month-long, proximity + motion + temperature) and the SFP (cage-floor foraging built to work with chronic neural recordings). June 15, 2027 is the last listed due date; the NOFO expires June 16, 2027. Awardees join a Research Consortium, so a behavioral-science PI partner is needed. Juxta6 and SFP are still in development; this would fund development, not a finished product. 2026-12-14: NIH Guide page re-checked: expiration June 16, 2027, no changes found. Related: a new companion BBQS NOFO (RFA-DA-28-014, organismal-level behavior, see INN-026) posted Dec 7, 2026. June 15, 2027 is ~26 weeks out (clears 6 weeks admin plus ~5 months development). Boosted on the behavioral-hardware scoring priority. It funds new behavioral sensors and their validation.",
      "category": "Innovation",
      "subcategory": "Funding",
      "date_published": null,
      "date_discovered": "2026-11-02",
-     "date_updated": "2026-11-28",
+     "date_updated": "2026-12-14",
      "is_new": false,
      "link": "https://grants.nih.gov/grants/guide/rfa-files/RFA-MH-26-140.html",
      "secondary_links": [
