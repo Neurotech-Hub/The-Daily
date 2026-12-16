@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-15T03:17:17-06:00",
+ "generated_at": "2026-12-16T03:25:34-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-15",
+ "edition_date": "2026-12-16",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -17,7 +17,7 @@
   {
    "key": "news",
    "title": "News",
-   "count": 6
+   "count": 8
   },
   {
    "key": "opportunity",
@@ -51,17 +51,208 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-15T02:39:00-06:00",
+   "last_refreshed": "2026-12-16T02:10:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "26 candidates reviewed, 1 inserted (NN-20261215-001 SynSense Series C backfill, score 45), 14 duplicates skipped, 11 rejected as stale/off-scope. Very quiet 72h window; no Sources changes; 0 failures; no scores >= 90. Feedback Log read; Products sheet read-only.",
-   "next_run": "2026-12-16 02:00 CT",
-   "rows_added_last_run": 1,
-   "new_items_count": 1,
+   "last_run_note": "Added NN-20261216-001..004 (Science biohybrid Parkinson's 56; Sabi-Qualcomm 40; TBC DARPA O-Circuit 40; Mindbeam Neuro 26). 33 candidates, 10 duplicates skipped, rest stale/off-scope. 1 non-blocking failure: IXICO-Neuropacs Business Wire fetch timed out (not inserted). No scores >= 90. Sources unchanged.",
+   "next_run": "2026-12-17 02:00 CT",
+   "rows_added_last_run": 4,
+   "new_items_count": 4,
    "no_new_items": false,
-   "visible_count": 6,
+   "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261216-001",
+     "visibility": "internal",
+     "title": "Science Corp. names Parkinson's disease as the first indication for its biohybrid neural interface, a thin mesh implant of engineered, optogenetically controlled dopamine neurons driven by built-in microLEDs",
+     "summary": "Science Corp. said on Dec 15 that its biohybrid BCI, living neurons in a thin mesh implant that grow into surrounding tissue and release dopamine when triggered by embedded microLEDs, will target Parkinson's disease first, aiming to time dopamine release to movement onset; it published a white paper alongside. WIRED reports the company plans to begin testing its engineered neurons in people in 2028, with the full device needing further large-animal work first.",
+     "category": "Neurotechnology Products",
+     "subcategory": null,
+     "date_published": "2026-12-15",
+     "date_discovered": "2026-12-16T02:09-06:00",
+     "date_updated": "2026-12-16T02:09-06:00",
+     "is_new": true,
+     "link": "https://science.xyz/news/biohybrid-parkinsons/",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 56,
+     "score_original": {
+      "value": "56",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-026",
+       "name": "Creed DBS",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/Creed-DBS-SiLabs"
+      }
+     ],
+     "people": [],
+     "details": {
+      "publisher": "Science Corporation newsroom (also WIRED)",
+      "hub_relevance": "A well-funded BCI company betting on optogenetic microLED cell-device hybrids as an alternative to DBS is useful context for Hub labs doing rodent optogenetics and DBS-style implant work, including the Hub's mouse DBS project.",
+      "related_assets_raw": "Creed DBS",
+      "evidence_type": "Company announcement (R&D program / clinical indication; white paper)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 202,
+      "record_id": "NN-20261216-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261216-002",
+     "visibility": "internal",
+     "title": "Sabi teams with Qualcomm, building its consumer EEG BCI cap on the Snapdragon AR1+ Gen 1 platform as the first brain-AI wearable in the Snapdragon START program",
+     "summary": "Sabi said on Dec 15 it is working with Qualcomm Technologies to combine its neural-sensing technology with the Snapdragon AR1+ Gen 1 wearable platform in a non-invasive BCI cap, and will be the first company to use the Snapdragon START hardware/software program for a brain-AI wearable. More details are promised at CES 2027; no ship date or pricing was given.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-15",
+     "date_discovered": "2026-12-16T02:09-06:00",
+     "date_updated": "2026-12-16T02:09-06:00",
+     "is_new": true,
+     "link": "https://www.globenewswire.com/news-release/2026/12/15/3422214/0/en/sabi-is-building-consumer-bci-in-a-cap-leveraging-qualcomm-s-snapdragon-start.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 40,
+     "score_original": {
+      "value": "40",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Sabi via GlobeNewswire",
+      "hub_relevance": "Sabi's second chipmaker partnership in a week (after AMD) shows major chip vendors courting consumer EEG wearables, a reference point for low-power edge-processing choices in Hub wearable and logger hardware; no direct Hub tie.",
+      "related_assets_raw": null,
+      "evidence_type": "Press release (partnership)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 203,
+      "record_id": "NN-20261216-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261216-003",
+     "visibility": "internal",
+     "title": "The Biological Computing Company wins up to $5M under DARPA's O-Circuit program to develop biological processing units built from living neural systems",
+     "summary": "San Francisco's TBC, which uses living neurons to derive algorithms for AI models, received a Phase 1 award of up to $5M from DARPA's Biological Technologies Office O-Circuit (organoid computing) program to study how biological neural systems encode, decode and can be trained to compute on minimal energy. NextGen Defense reports Phase 1 targets include about 10 mWh per day and real-time Ms. Pac-Man play.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-14",
+     "date_discovered": "2026-12-16T02:09-06:00",
+     "date_updated": "2026-12-16T02:09-06:00",
+     "is_new": true,
+     "link": "https://www.prnewswire.com/news-releases/the-biological-computing-company-awarded-up-to-5-million-under-darpas-o-circuit-program-302966849.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 40,
+     "score_original": {
+      "value": "40",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "The Biological Computing Co. via PR Newswire",
+      "hub_relevance": "Federal defense money flowing to neuron-culture computing on electrode arrays signals growing demand for culture-scale stimulation/recording rigs and DARPA BTO funding routes that Hub-affiliated electrophysiology labs could pursue.",
+      "related_assets_raw": null,
+      "evidence_type": "Press release (federal R&D award)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 204,
+      "record_id": "NN-20261216-003"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261216-004",
+     "visibility": "internal",
+     "title": "AI-infrastructure startup Mindbeam unveils Neuro, a platform that links large language models to living human neural cultures on multielectrode arrays",
+     "summary": "New York-based Mindbeam introduced Neuro, in which an LLM encodes information as electrical stimulation delivered to human neural cultures grown on multielectrode arrays and reads back their activity in a closed loop; the company claims better accuracy than a standalone LLM in preliminary internal benchmarks. Claims are company-reported with no published data, and demos are by request.",
+     "category": "Software & AI",
+     "subcategory": null,
+     "date_published": "2026-12-15",
+     "date_discovered": "2026-12-16T02:09-06:00",
+     "date_updated": "2026-12-16T02:09-06:00",
+     "is_new": true,
+     "link": "https://www.prnewswire.com/news-releases/mindbeam-unveils-neuro-a-hybrid-biological-ai-system-that-evolves-through-experience-302967939.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 26,
+     "score_original": {
+      "value": "26",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Mindbeam Technologies via PR Newswire",
+      "hub_relevance": "Another commercial entrant in MEA-based neuron-culture biocomputing (alongside TBC this week), market context for closed-loop culture stimulation/recording hardware; low direct Hub relevance and promotional framing.",
+      "related_assets_raw": null,
+      "evidence_type": "Press release (product launch; company claims)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 205,
+      "record_id": "NN-20261216-004"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261215-001",
@@ -73,7 +264,7 @@
      "date_published": "2026-12-09",
      "date_discovered": "2026-12-15T02:38-06:00",
      "date_updated": "2026-12-15T02:38-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://technode.com/2026/12/09/synsense-raises-hundreds-of-millions-of-yuan-for-neuromorphic-chips-and-brain-computer-interfaces/",
      "secondary_links": [],
      "confidence": "medium",
@@ -247,98 +438,6 @@
       "record_id": "NN-20261214-003"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261214-004",
-     "visibility": "internal",
-     "title": "Subsense adds DBS pioneers Andres Lozano and Jerrold Vitek and others to advisory board for its nanoparticle-based non-surgical BCI",
-     "summary": "San Francisco's Subsense expanded its clinical and scientific advisory group with neurosurgeons, ALS clinicians and neural-interface researchers, joining previously announced advisors Ray Kurzweil and John Donoghue. Its nanoBCI platform for Parkinson's and ALS remains preclinical, with no human safety or efficacy established.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-12",
-     "date_discovered": "2026-12-14T02:40-06:00",
-     "date_updated": "2026-12-14T02:40-06:00",
-     "is_new": false,
-     "link": "https://pulse2.com/subsense-appoints-leading-neuroscientists-to-advance-non-surgical-brain-computer-interface-development/",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 25,
-     "score_original": {
-      "value": "25",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Pulse 2.0",
-      "hub_relevance": "Low direct relevance; a signal of investor and advisor interest in non-implanted neural interface approaches.",
-      "related_assets_raw": null,
-      "evidence_type": "Trade press (company-sourced)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "new",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 200,
-      "record_id": "NN-20261214-004"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261213-001",
-     "visibility": "internal",
-     "title": "Paradromics says its first Connect-One participant, a Michigan woman with primary lateral sclerosis, has reached real-time synthesized speech six months after receiving the Connexus implant",
-     "summary": "Paradromics reports that the first participant in its Connect-One early feasibility study, implanted in June 2026 at University of Michigan Health, formed her own sentences and held a live phone call using the fully implanted 421-electrode Connexus BCI and a clone of her pre-illness voice. The results are company-reported and not peer-reviewed; the device remains investigational.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-11",
-     "date_discovered": "2026-12-13T02:10-06:00",
-     "date_updated": "2026-12-13T02:10-06:00",
-     "is_new": false,
-     "link": "https://www.foxnews.com/health/michigan-grandmother-speaks-again-using-her-own-cloned-voice-groundbreaking-brain-implant-trial",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 48,
-     "score_original": {
-      "value": "48",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Fox News (company-supplied, with Paradromics/Michigan Medicine)",
-      "hub_relevance": "Market context for wireless implanted speech-BCIs and a long-term wireless data-link milestone; no direct overlap with Hub products.",
-      "related_assets_raw": null,
-      "evidence_type": "Company milestone",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": "Company-reported single-participant result; corroborated by MedicalDaily (Dec 11) and NeuraBC. Not a duplicate of NN-20261124-001 (Paradromics-NVIDIA)."
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 196,
-      "record_id": "NN-20261213-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -347,17 +446,187 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-15T02:07:00-06:00",
+   "last_refreshed": "2026-12-16T02:24:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window 12-08..12-15; OpenAlex (Atlas 622 IDs + 8 topics), Europe PMC (ORCID + topics) and Crossref all ok (EPMC transient 500s retried successfully). 700 screened, 547 DOI dupes, 43 title dupes, 110 reviewed; none reached Sales/Collab >=50 with medium+ confidence (closest: Sensor Review animal-wearables review; Radke wheel-running ABA, no abstract). Atlas authors Klyachko/Jackson not equipment-related. No Brestoff/Dougherty or Outreach-Log overlaps. Pending evaluations: none pending (all 5 done). No Atlas Resolution Requests or Relationships added; no resolved requests to fill.",
-   "next_run": "Wed Dec 16, 2026 ~2:00 AM CT",
-   "rows_added_last_run": 0,
-   "new_items_count": 0,
-   "no_new_items": true,
+   "last_run_note": "Window 2026-12-09..12-16. 717 screened (539 DOI dupes, 53 title dupes), 125 reviewed. Added OPP-076 (Gulick, USF, T20 circadian telemetry; S50/C60 medium) and OPP-077 (Cabrera-Moreno/Burkart, UZH, marmoset acoustic camera; S20/C55 medium). 4 Atlas resolution requests filed (REQ-OPP-OPP-076/-B, -077/-B); no fills, no relationships. No existing-relationship hits; Outreach Log name hit Blumstein (dataset only, not surfaced). Europe PMC transient 500/503 recovered on retry. RR append initially landed in cols I:U, corrected to A:M same run.",
+   "next_run": "2026-12-17 ~02:00 CT",
+   "rows_added_last_run": 2,
+   "new_items_count": 2,
+   "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-076",
+     "visibility": "internal",
+     "title": "Circadian Disruption in C57BL/6J Mice After Acute T20 Exposure: Effects on Locomotor, Thermal, and Sleep–Wake Rhythmicity",
+     "summary": "Stated problem: mouse circadian-disruption models frequently rely solely on locomotor activity, which is susceptible to environmental masking and poorly represents sleep physiology; voluntary wheel running is itself an intervention that can improve circadian disruption; cage-level light levels need precise reporting. Authors used implanted telemetry (LA, core body temperature, PFC EEG) in single-housed mice; small sample size stated as a limitation. No stated need for outside hardware or help.",
+     "category": "Research Lead",
+     "subcategory": "Existing product sales / scientific research collaboration (home-cage circadian monitoring)",
+     "date_published": "2026-12-13",
+     "date_discovered": "2026-12-16",
+     "date_updated": "2026-12-16",
+     "is_new": true,
+     "link": "https://doi.org/10.3390/clockssleep8040083",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 60,
+     "score_original": {
+      "sales": "50",
+      "collab": "60",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000673",
+      "ATL-000674"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-003",
+       "name": "Hub Wheel with Hublink",
+       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      },
+      {
+       "product_id": "PRD-034",
+       "name": "Engineering and prototyping services",
+       "store_url": null,
+       "github_url": null
+      }
+     ],
+     "people": [
+      {
+       "name": "Danielle Gulick",
+       "institution": "University of South Florida, USF Health Byrd Alzheimer's Institute, Dept. of Molecular Medicine (Tampa, FL)",
+       "atlas_id": "ATL-000673",
+       "role_note": "last author/PI"
+      },
+      {
+       "name": "Génesis D'aloisio",
+       "institution": "University of South Florida, USF Health Byrd Alzheimer's Institute, Dept. of Molecular Medicine (Tampa, FL)",
+       "atlas_id": "ATL-000674",
+       "role_note": "first/corresponding author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No (published; bioRxiv preprint 10.64898/2026.05.01.722075 per OpenAlex)",
+      "doi": "10.3390/clockssleep8040083",
+      "facts": "Facts (full text, Clocks & Sleep (MDPI), CC-BY 4.0): 11 C57BL/6J mice (6M/5F); TSE Systems Stellar implantable transmitters (BTA-XS-C) for LA, CBT and PFC EEG; mice single-housed after surgery inside Tecniplast Aria Bio-C36 environmental chambers; 8-day T20 (10:10 LD) paradigm vs T24; T20 abolished day–night differences in LA and CBT and diurnal sleep–wake rhythmicity. Authors state: small sample when split by sex (n = 2–3), replication in larger cohorts needed; wheel running is an intervention; future studies must account for and report precise cage-level light (their cages 119.5–226.3 lux). Scalable-equipment bonus +10 (stated): small, single-housed, surgically implanted cohort with stated need for larger cohorts.",
+      "inferences": "My inferences, not stated by the authors: implanted telemetry is costly and limits cohort size and group housing; a non-invasive in-cage movement + environment logger (BEAM3) could add scalable, group-compatible activity and cage-level environment data alongside a smaller telemetry cohort. BEAM3 does not replace EEG or core temperature, and whether its light sensing meets their lux-reporting needs is unverified. Hub Wheel is a weaker fit because the authors note wheel running alters circadian outcomes. No purchasing intent assumed.",
+      "product_matches_raw": "Body Event Analysis Module 3 (BEAM3); Hub Wheel with Hublink; Engineering and prototyping services",
+      "recommended_action": "Human review: possible scalable home-cage circadian monitoring lead (BEAM3 as a non-invasive complement to telemetry) and collaboration on multimodal circadian validation. No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +10 (stated). Full text read (CC-BY). Sales 50 = fit10/recurring5/organism15/access5/gap15 (5+10 bonus). Collab 60 = instrumentation15/gap20 (10+10 bonus)/topic20/proximity0/openness5. Sales fit is partial (no Hub EEG/CBT product). Preprint↔published pair: OpenAlex W7160252205 links bioRxiv 10.64898/2026.05.01.722075; neither held before. Not WashU; not in Outreach Log; no existing-relationship overlap. Key investigators not in Atlas (Gulick ORCID 0000-0002-5052-780X / OpenAlex A5041132579; D'aloisio ORCID 0000-0003-1288-896X / OpenAlex A5075123176); REQ-OPP-OPP-076 and -B filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-16"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 41,
+      "record_id": "OPP-076"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-077",
+     "visibility": "internal",
+     "title": "Identity-resolved vocal exchanges in multi-marmoset settings",
+     "summary": "Stated problem: continuous identity-resolved recordings of concurrent signalers remain challenging. Authors validated an acoustic-camera workflow for caller assignment in marmoset family groups; assignment declined with four simultaneous emitters (acoustic crowding). No stated need for outside hardware or help.",
+     "category": "Research Lead",
+     "subcategory": "Custom engineering collaboration (bioacoustics; identity-resolved multi-animal vocal monitoring)",
+     "date_published": "2026-12-14",
+     "date_discovered": "2026-12-16",
+     "date_updated": "2026-12-16",
+     "is_new": true,
+     "link": "https://doi.org/10.1038/s42003-026-11582-1",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 55,
+     "score_original": {
+      "sales": "20",
+      "collab": "55",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000675",
+      "ATL-000676"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-006",
+       "name": "Juxta Social Proximity Loggers (Gen5)",
+       "store_url": "https://neurotechhub.wustl.edu/items/juxta-social-proximity-loggers/",
+       "github_url": "https://github.com/Neurotech-Hub/Juxta5-nRF"
+      },
+      {
+       "product_id": "PRD-034",
+       "name": "Engineering and prototyping services",
+       "store_url": null,
+       "github_url": null
+      }
+     ],
+     "people": [
+      {
+       "name": "Jorge Cabrera-Moreno",
+       "institution": "University of Zurich, Dept. of Evolutionary Anthropology (Switzerland); Cabrera-Moreno also German Primate Center",
+       "atlas_id": "ATL-000675",
+       "role_note": "first/corresponding author"
+      },
+      {
+       "name": "Judith Maria Burkart",
+       "institution": "University of Zurich, Dept. of Evolutionary Anthropology (Switzerland); Cabrera-Moreno also German Primate Center",
+       "atlas_id": "ATL-000676",
+       "role_note": "last author/PI"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No",
+      "doi": "10.1038/s42003-026-11582-1",
+      "facts": "Facts (abstract; Communications Biology, CC-BY; full text not retrieved): acoustic camera workflow with calibrated bench validation plus natural family recordings; near-neutral spectral response, peak sensitivity 5–10 kHz, 1–3 cm static localization accuracy across the enclosure; family recordings (4 animals, N = 519 calls): detection 96.5%, caller assignment 97.6% of detected (94.2% overall); near-ceiling with two simultaneous emitters, declining in four-emitter scenes; main failure mode is acoustic crowding when near-equal sources are closely spaced. Scalable-equipment bonus +5 (stated): performance limit as group size / concurrent callers grows.",
+      "inferences": "My inferences, not stated by the authors: a validated, documented multi-animal monitoring peer in the Hub bioacoustics/social-behavior space. Possible angles: complementing acoustic localization with wearable identity/proximity logging (Juxta, collaboration-only) to resolve crowded scenes, and shared validation methods. Lab builds its own tooling (cf. Feedback Log OPP-013); no purchasing intent assumed. Primate model; not a Hub store-product fit.",
+      "product_matches_raw": "Juxta Social Proximity Loggers (Gen5); Engineering and prototyping services",
+      "recommended_action": "Human review as a bioacoustics / multi-animal monitoring collaboration peer. No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +5 (stated). Abstract only (open license, full text not retrieved). Sales 20 = fit5/recurring0/organism5/access0/gap10 (5+5 bonus). Collab 55 = instrumentation20/gap15 (10+5 bonus)/topic15/proximity0/openness5. Juxta is collaboration-only (not for sale). Not WashU; not in Outreach Log; no existing-relationship overlap. Key investigators not in Atlas (Cabrera-Moreno ORCID 0000-0002-8762-1744 / OpenAlex A5026415191; Burkart ORCID 0000-0002-6229-525X / OpenAlex A5089432101); REQ-OPP-OPP-077 and -B filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-16"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 42,
+      "record_id": "OPP-077"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-075",
@@ -844,156 +1113,6 @@
       "tab": "Opportunities",
       "row": 34,
       "record_id": "OPP-069"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-068",
-     "visibility": "internal",
-     "title": "BeeHive: a flexible open electronics platform for controlling research equipment and teaching electronics principles",
-     "summary": "Stated problem: developing custom scientific equipment is slow and costly for researchers; BeeHive is offered as a shared, standardized open hardware ecosystem plus an electronics/MicroPython teaching curriculum. No stated need for outside engineering help.",
-     "category": "Research Lead",
-     "subcategory": "Custom engineering collaboration",
-     "date_published": "2026-11-04",
-     "date_discovered": "2026-11-19",
-     "date_updated": "2026-11-20",
-     "is_new": false,
-     "link": "https://doi.org/10.1098/rsos.261684",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 65,
-     "score_original": {
-      "sales": "20",
-      "collab": "65",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000660"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-010",
-       "name": "Hublink",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
-      },
-      {
-       "product_id": "PRD-014",
-       "name": "Spatial Foraging Platform (SFP)",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
-      },
-      {
-       "product_id": "PRD-034",
-       "name": "Engineering and prototyping services",
-       "store_url": null,
-       "github_url": null
-      }
-     ],
-     "people": [
-      {
-       "name": "André Maia Chagas",
-       "institution": "University of Sussex (Sussex Neuroscience)",
-       "atlas_id": "ATL-000660",
-       "role_note": null
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "No",
-      "doi": "10.1098/rsos.261684",
-      "facts": "Stated (gold OA, CC BY abstract): open-source modular electronics ecosystem, a microcontroller main board plus function-specific daughter boards for actuators and sensors, organized around minimal design rules. Demonstrated neuroscience builds: reward delivery for head-fixed mice, a modular mouse maze, an odour stimulator. Includes a training daughter board and project-based curriculum (electronics, MicroPython). Authors claim reduced instrumentation time/cost and discipline-agnostic use. 24 authors, mostly Sussex Neuroscience (Baden, Maravall, Lagnado, Kemenes, Nowotny); last author Chagas.",
-      "inferences": "Peer open-hardware group with strong overlap with the Hub mission (custom instrumentation, open designs, training). Possible collaboration angles: shared design standards or interoperability with Hublink, joint training content, cross-listing of reward-delivery/maze modules relevant to SFP. Not a sales prospect: they build their own hardware. All angles are my inference, not stated by the authors.",
-      "product_matches_raw": "Engineering and prototyping services; Hublink; Spatial Foraging Platform (SFP)",
-      "recommended_action": "Human review as an open-hardware peer/collaboration lead (design standards, training, Hublink interoperability). No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Abstract only (Royal Society Open Science, gold OA CC BY; publisher full-text page blocked from the box, not yet in PMC). Published 2026-11-04, indexed by Europe PMC 2026-11-18. No preprint pair found. Not in Outreach Log; no existing-relationship overlap; not WashU. Key investigator not in Atlas (no match by ORCID 0000-0003-2609-3017, OpenAlex A5046856672, or name+institution); REQ-OPP-OPP-068 filed 2026-11-19. Co-author Tom Baden (ORCID 0000-0003-2808-4210) not filed, to limit crawling.",
-      "bot_state": "New",
-      "analysis_date": "2026-11-19"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 33,
-      "record_id": "OPP-068"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-067",
-     "visibility": "internal",
-     "title": "Adolescent social isolation and re-socialization increases alcohol intake and aversion-resistant drinking in male and female rats",
-     "summary": "Long-running home-cage two-bottle choice alcohol vs water drinking in 144 male and female Wistar rats. Phases: 24 h intermittent access for 13 weeks with first-60-min front-loading intake from week 6; 20-min limited daily access; quinine aversion-resistant drinking; re-exposure after an 18-week abstinence (through week 57) (stated methods).",
-     "category": "Research Lead",
-     "subcategory": "Existing product sales",
-     "date_published": "2026-11-17",
-     "date_discovered": "2026-11-18",
-     "date_updated": "2026-11-19",
-     "is_new": false,
-     "link": "https://doi.org/10.1007/s00213-026-07215-4",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 60,
-     "score_original": {
-      "sales": "60",
-      "collab": "35",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000659"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-007",
-       "name": "FlightCap Lick and Liquid Sensor",
-       "store_url": "https://neurotechhub.wustl.edu/items/flightcap-lick-and-liquid-sensor/",
-       "github_url": "https://github.com/Neurotech-Hub/FlightCap"
-      },
-      {
-       "product_id": "PRD-009",
-       "name": "Two-bottle Sipper Hub",
-       "store_url": "https://neurotechhub.wustl.edu/items/two-bottle-sipper-hub/",
-       "github_url": null
-      }
-     ],
-     "people": [
-      {
-       "name": "Jodi L. Lukkes",
-       "institution": "Indiana University School of Medicine, Department of Psychiatry (Indianapolis, IN)",
-       "atlas_id": "ATL-000659",
-       "role_note": "last/corresponding author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "No",
-      "doi": "10.1007/s00213-026-07215-4",
-      "facts": "Stated (open-access full text, CC BY, read): rats single-housed from P80 in cages with two holes fitted with custom-created two-bottle holders for angled sippers; 20% alcohol vs water on alternate days for 24 h (MWF); fluid consumption determined by bottle weight before/after 24 h access across 13 weeks; first-hour intake measured from week 6 to model front-loading; then LDA-20 Mon-Fri, ARD 1-2x/week with quinine 10 or 60 mg/L, IAP 2, 18-week withdrawal, IAP 3; n=6-18/group, 144 rats. Funding: NIAAA P60AA007611 pilot, NIMH R56MH132674, Indiana CTSI. Authors state future studies will investigate neural mechanisms.",
-      "inferences": "Two-bottle Sipper Hub (two sipper bottles, optional port sensors) and FlightCap (mL-level and per-lick data) match the home-cage two-bottle paradigm and could log the front-loading/first-hour and 20-min sessions continuously instead of by hand-weighing. The lab already uses custom bottle holders, so current setup may be adequate; rat compatibility of Hub sippers is not confirmed in the catalog. No stated gap or purchasing intent.",
-      "product_matches_raw": "Two-bottle Sipper Hub; FlightCap Lick and Liquid Sensor",
-      "recommended_action": "Monitor/human review as alcohol-drinking segment lead (Sipper Hub/FlightCap), similar to OPP-053/OPP-061. No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Full text read under CC BY (Springer open access). Equipment facts come from Methods; no stated need for automation. Not in Outreach Log; no existing-relationship overlap; not WashU. Key investigator not in Atlas (no match by ORCID 0000-0001-6450-6834, OpenAlex A5007936060, or name+institution); REQ-OPP-OPP-067 filed 2026-11-18. Co-author Frederic W. Hopf (ORCID 0000-0001-9712-7566) is an established ARD researcher; not filed.",
-      "bot_state": "New",
-      "analysis_date": "2026-11-18"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 32,
-      "record_id": "OPP-067"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
