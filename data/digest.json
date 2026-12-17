@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-16T03:25:34-06:00",
+ "generated_at": "2026-12-17T03:18:11-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-16",
+ "edition_date": "2026-12-17",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -51,17 +51,155 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-16T02:10:00-06:00",
+   "last_refreshed": "2026-12-17T02:12:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Added NN-20261216-001..004 (Science biohybrid Parkinson's 56; Sabi-Qualcomm 40; TBC DARPA O-Circuit 40; Mindbeam Neuro 26). 33 candidates, 10 duplicates skipped, rest stale/off-scope. 1 non-blocking failure: IXICO-Neuropacs Business Wire fetch timed out (not inserted). No scores >= 90. Sources unchanged.",
-   "next_run": "2026-12-17 02:00 CT",
-   "rows_added_last_run": 4,
-   "new_items_count": 4,
+   "last_run_note": "Added NN-20261217-001..003 (NeuraLynx Python NetCom Client for Pegasus 64; Neuronetics NeuroStar accelerated TMS FDA clearance 40; NMPA green-channel listing for Beijing Xinzhida implantable BCI 36). 40 candidates, 8 duplicates skipped, rest stale/off-scope (incl. re-dated 2022 UCLA miniscope grant page). 0 failures. No scores >= 90. Sources unchanged.",
+   "next_run": "2026-12-18 02:00 CT",
+   "rows_added_last_run": 3,
+   "new_items_count": 3,
    "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261217-001",
+     "visibility": "internal",
+     "title": "NeuraLynx (FHC) launches a Python NetCom Client for its Pegasus acquisition software, enabling real-time streaming and experiment control from Python",
+     "summary": "NeuraLynx released a pip-installable Python NetCom Client that connects Python applications to Pegasus (and Cheetah for research customers) to stream continuously sampled signals, spikes, events and video-tracking data and to control acquisition, mirroring its MATLAB NetCom interface. It supports 64-bit Windows with Python 3.10-3.14.",
+     "category": "Software & AI",
+     "subcategory": null,
+     "date_published": "2026-12-16",
+     "date_discovered": "2026-12-17T02:10-06:00",
+     "date_updated": "2026-12-17T02:10-06:00",
+     "is_new": true,
+     "link": "https://www.fh-co.com/neuralynx-announces-python-netcom-client-support-for-pegasus-software/",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 64,
+     "score_original": {
+      "value": "64",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "FHC, Inc. (NeuraLynx) newsroom",
+      "hub_relevance": "A major electrophysiology vendor dropping the MATLAB dependency for real-time closed-loop control is directly useful to Hub-supported ephys labs building Python-based experiment control and behavior-synchronized pipelines.",
+      "related_assets_raw": null,
+      "evidence_type": "Company press release (software product launch)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 206,
+      "record_id": "NN-20261217-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261217-002",
+     "visibility": "internal",
+     "title": "FDA clears accelerated TMS protocols on Neuronetics' NeuroStar Advanced Therapy System, letting adults with MDD complete a 36-session course in under two weeks",
+     "summary": "Neuronetics said the FDA cleared accelerated TMS (aTMS) protocols allowing multiple NeuroStar sessions per day, condensing the standard 36-session, 7-8 week course for adults with MDD who did not improve on antidepressants; the existing indication and safety precautions are unchanged. The release did not disclose session spacing or efficacy data for the accelerated schedule.",
+     "category": "Neurotechnology Products",
+     "subcategory": null,
+     "date_published": "2026-12-16",
+     "date_discovered": "2026-12-17T02:10-06:00",
+     "date_updated": "2026-12-17T02:10-06:00",
+     "is_new": true,
+     "link": "https://www.globenewswire.com/news-release/2026/12/16/3422580/0/en/neurostar-receives-fda-clearance-for-accelerated-tms-protocols-improving-access-to-depression-treatment-for-adult-patients-with-major-depressive-disorder.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 40,
+     "score_original": {
+      "value": "40",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Neuronetics via GlobeNewswire",
+      "hub_relevance": "Signals continued FDA movement toward compressed, higher-throughput neuromodulation dosing, market context for stimulation hardware and dosing studies rather than a direct Hub tool.",
+      "related_assets_raw": null,
+      "evidence_type": "Company press release (FDA clearance)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 207,
+      "record_id": "NN-20261217-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261217-003",
+     "visibility": "internal",
+     "title": "China's NMPA device review center proposes priority 'green channel' review for Beijing Xinzhida Neurotechnology's implantable BCI hand-motor compensation system",
+     "summary": "The NMPA Center for Medical Device Evaluation's 2026 No. 20 innovative-device special review notice lists Beijing Xinzhida Neurotechnology's (北京芯智达神经技术) implantable BCI hand motor function compensation system as proposed for the special review procedure. The listing is a public-notice stage, not a marketing approval.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-16",
+     "date_discovered": "2026-12-17T02:10-06:00",
+     "date_updated": "2026-12-17T02:10-06:00",
+     "is_new": true,
+     "link": "https://www.caiwennews.com/article/1751825.shtml",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 36,
+     "score_original": {
+      "value": "36",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Caiwen News (财闻) via Securities Times",
+      "hub_relevance": "Adds a second Chinese invasive motor BCI on an accelerated regulatory track, useful context on the pace of implantable BCI commercialization rather than a direct Hub tool.",
+      "related_assets_raw": null,
+      "evidence_type": "Financial media (regulatory notice report)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 208,
+      "record_id": "NN-20261217-003"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261216-001",
@@ -73,7 +211,7 @@
      "date_published": "2026-12-15",
      "date_discovered": "2026-12-16T02:09-06:00",
      "date_updated": "2026-12-16T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://science.xyz/news/biohybrid-parkinsons/",
      "secondary_links": [],
      "confidence": null,
@@ -126,7 +264,7 @@
      "date_published": "2026-12-15",
      "date_discovered": "2026-12-16T02:09-06:00",
      "date_updated": "2026-12-16T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.globenewswire.com/news-release/2026/12/15/3422214/0/en/sabi-is-building-consumer-bci-in-a-cap-leveraging-qualcomm-s-snapdragon-start.html",
      "secondary_links": [],
      "confidence": null,
@@ -172,7 +310,7 @@
      "date_published": "2026-12-14",
      "date_discovered": "2026-12-16T02:09-06:00",
      "date_updated": "2026-12-16T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.prnewswire.com/news-releases/the-biological-computing-company-awarded-up-to-5-million-under-darpas-o-circuit-program-302966849.html",
      "secondary_links": [],
      "confidence": null,
@@ -218,7 +356,7 @@
      "date_published": "2026-12-15",
      "date_discovered": "2026-12-16T02:09-06:00",
      "date_updated": "2026-12-16T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.prnewswire.com/news-releases/mindbeam-unveils-neuro-a-hybrid-biological-ai-system-that-evolves-through-experience-302967939.html",
      "secondary_links": [],
      "confidence": null,
@@ -298,146 +436,6 @@
       "record_id": "NN-20261215-001"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261214-001",
-     "visibility": "internal",
-     "title": "Meta FAIR releases Universal Brain Model, one open encoder for EEG, MEG, intracranial EEG, fMRI and fNIRS, and a follow-on fMRI Brain Perception Decoder",
-     "summary": "Meta's FAIR lab released the Universal Brain Model on Dec 9, a transformer pretrained on about 113,000 hours of public recordings across five modalities, with four small checkpoints (46M-130M parameters) on Hugging Face under a non-commercial CC BY-NC 4.0 license; the largest model behind its headline benchmark results is not yet released. A fMRI-based Brain Perception Decoder followed on Dec 10.",
-     "category": "Software & AI",
-     "subcategory": null,
-     "date_published": "2026-12-11",
-     "date_discovered": "2026-12-14T02:40-06:00",
-     "date_updated": "2026-12-14T02:40-06:00",
-     "is_new": false,
-     "link": "https://www.neurofounders.co/articles/meta-releases-universal-brain-foundation-model",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 68,
-     "score_original": {
-      "value": "68",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Neurofounders (citing Meta FAIR; also Technology.org)",
-      "hub_relevance": "An openly downloadable cross-device EEG/MEG/fNIRS model with sleep-staging and seizure-detection tutorials could be tested on Hub-collected wearable EEG data, though the non-commercial license limits product use.",
-      "related_assets_raw": null,
-      "evidence_type": "Trade press (company-reported benchmarks)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "new",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 197,
-      "record_id": "NN-20261214-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261214-002",
-     "visibility": "internal",
-     "title": "First national neurocritical-care BCI conference in Tianjin unveils eight 'Shengong' brain-computer interface products for severe brain injury and disorders of consciousness",
-     "summary": "At China's first national neurocritical-care BCI conference on Dec 12, Tianjin University's lab presented eight products including a noninvasive EEG system with millimeter and millisecond resolution, a TCD ultrasound/AR stroke-screening system, a closed-loop acoustic-magnetic neuromodulation platform and a miniature long-term EEG device. The report gives no regulatory status or sales data for the products.",
-     "category": "Neurotechnology Products",
-     "subcategory": null,
-     "date_published": "2026-12-12",
-     "date_discovered": "2026-12-14T02:40-06:00",
-     "date_updated": "2026-12-14T02:40-06:00",
-     "is_new": false,
-     "link": "https://tj.sina.cn/news/2026-12-13/detail-inkcxniu4931612.d.html",
-     "secondary_links": [
-      "https://tj.sina.cn/news/2026-12-13/detail-inkcxniu4931612.d.html?vt=4&wm=28110978mpltbr&cid=56326&node_id=56326"
-     ],
-     "confidence": "medium",
-     "score": 40,
-     "score_original": {
-      "value": "40",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Tianjin Daily (via Sina)",
-      "hub_relevance": "Shows the push toward compact long-duration noninvasive EEG and closed-loop sensing/stimulation hardware, a space adjacent to the Hub's low-power wearable recording work.",
-      "related_assets_raw": null,
-      "evidence_type": "State/regional media (product claims unverified)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "new",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 198,
-      "record_id": "NN-20261214-002"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261214-003",
-     "visibility": "internal",
-     "title": "Hainan Provincial People's Hospital completes the province's first two 100+-channel fully invasive BCI implants in tetraplegic patients and opens a BCI clinical demonstration center",
-     "summary": "On Dec 12 the hospital implanted two patients with cervical spinal cord injury with 100+-channel fully invasive BCIs in a clinical research setting, with support from Beijing Tiantan Hospital, and unveiled a BCI ward, rehabilitation center and research institute. The report does not name the device maker.",
-     "category": "Other",
-     "subcategory": null,
-     "date_published": "2026-12-12",
-     "date_discovered": "2026-12-14T02:40-06:00",
-     "date_updated": "2026-12-14T02:40-06:00",
-     "is_new": false,
-     "link": "https://www.jinguxun.com/article/news/11235657",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 28,
-     "score_original": {
-      "value": "28",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Hainan Daily (via Jinguxun / Sina)",
-      "hub_relevance": "Illustrates how Chinese hospitals are scaling invasive BCI clinical research, context for competitive and collaboration landscape rather than a direct Hub tool.",
-      "related_assets_raw": null,
-      "evidence_type": "Regional media (hospital-reported)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "new",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 199,
-      "record_id": "NN-20261214-003"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -446,17 +444,89 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-16T02:24:00-06:00",
-   "last_run_status": "ok",
-   "last_run_note": "Window 2026-12-09..12-16. 717 screened (539 DOI dupes, 53 title dupes), 125 reviewed. Added OPP-076 (Gulick, USF, T20 circadian telemetry; S50/C60 medium) and OPP-077 (Cabrera-Moreno/Burkart, UZH, marmoset acoustic camera; S20/C55 medium). 4 Atlas resolution requests filed (REQ-OPP-OPP-076/-B, -077/-B); no fills, no relationships. No existing-relationship hits; Outreach Log name hit Blumstein (dataset only, not surfaced). Europe PMC transient 500/503 recovered on retry. RR append initially landed in cols I:U, corrected to A:M same run.",
-   "next_run": "2026-12-17 ~02:00 CT",
-   "rows_added_last_run": 2,
-   "new_items_count": 2,
+   "last_refreshed": "2026-12-17T02:15:00-06:00",
+   "last_run_status": "partial",
+   "last_run_note": "Window 2026-12-10..12-17. Europe PMC returned HTTP 503 on every request (initial run with 3 tries per query + 2 later retries), so EPMC coverage missing; OpenAlex (Atlas 676 investigators + 8 topics) and Crossref ok. 588 screened (481 DOI dupes, 5 title dupes), 102 reviewed. Added OPP-078 (Jankowski, Gdansk, open-source operant sequential spatial memory arena, bioRxiv; S15/C60 medium, +5 inferred; SFP collab). Updated OPP-076/OPP-077 Atlas IDs from resolved requests (ATL-000673/674, 675/676); Relationships rows already present. 1 Atlas request filed (REQ-OPP-OPP-078). No Brestoff/Dougherty or Outreach-Log overlaps. bioRxiv full text got HTTP 429 (abstract only).",
+   "next_run": "2026-12-18 ~01:56 CT",
+   "rows_added_last_run": 1,
+   "new_items_count": 1,
    "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-078",
+     "visibility": "internal",
+     "title": "A quantitative operant paradigm for assessing sequential spatial memory in rats",
+     "summary": "No outside need stated. Authors built and validated their own open-source, low-cost automated arena (3x3 floor-button grid, single reward dispenser, speaker, 64-LED array, PC + microcontroller) for sequential spatial memory in rats, designed for compatibility with chronic electrophysiology and DBS.",
+     "category": "Research Lead",
+     "subcategory": "Scientific research collaboration (open-source operant arena for sequential spatial memory; spatial foraging)",
+     "date_published": "2026-12-14",
+     "date_discovered": "2026-12-17",
+     "date_updated": "2026-12-17",
+     "is_new": true,
+     "link": "https://doi.org/10.64898/2026.12.11.773185",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 60,
+     "score_original": {
+      "sales": "15",
+      "collab": "60",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000677"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-014",
+       "name": "Spatial Foraging Platform (SFP)",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
+      },
+      {
+       "product_id": "PRD-034",
+       "name": "Engineering and prototyping services",
+       "store_url": null,
+       "github_url": null
+      }
+     ],
+     "people": [
+      {
+       "name": "Maciej M. Jankowski",
+       "institution": "Gdańsk University of Technology (BioTechMed Center, Multimedia Systems Dept.) and University of Gdańsk, Poland",
+       "atlas_id": "ATL-000677",
+       "role_note": "last/corresponding author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "Yes",
+      "doi": "10.64898/2026.12.11.773185",
+      "facts": "Facts (bioRxiv abstract, CC-BY; full text fetch got HTTP 429, not read): automated operant paradigm for ordered, spatially distributed instrumental actions in rats; open-field arena with nine equally spaced floor buttons (3x3) activated by a fraction of body weight and one reward-dispensing area; task control, reward delivery and sensory feedback automated via PC + microcontroller (floor switches, reward dispenser, speaker, 64-LED array); adjustable spatial layout, sequence length, cues, timing, reward size; designed for chronic electrophysiology and DBS compatibility; hundreds of trials per session supported; validated with a subcutaneous scopolamine dose-response; analytical framework from response sequences, error types, response timing and video tracking. Described by authors as open-source and low-cost.",
+      "inferences": "My inferences, not stated by the authors: the low-cost, open-source, ephys-compatible design suggests the lab sees conventional operant chambers as poorly suited to spatially distributed sequence tasks (inferred only, +5 scalable-equipment bonus). Strong topical overlap with the Hub Spatial Foraging Platform (SFP; programmable foraging floor, in development) — possible shared validation methods or design exchange. Lab builds its own hardware, so this counts toward collaboration, not sales; no purchasing intent assumed. Throughput/number of arenas not stated in the abstract.",
+      "product_matches_raw": "Spatial Foraging Platform (SFP); Engineering and prototyping services",
+      "recommended_action": "Human review as an SFP-adjacent open-hardware collaboration peer (spatial sequence / foraging tasks). No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +5 (inferred). Abstract only (CC-BY preprint; bioRxiv full text fetch got HTTP 429). Sales 15 = fit5/recurring0/organism5/access0/gap5 (0+5 bonus). Collab 60 = instrumentation25/gap15 (10+5 bonus)/topic15/proximity0/openness5. SFP is in development (collaboration only, not a sales match). Lab builds its own open hardware -> collaboration not sales. Not WashU; not in Outreach Log; no existing-relationship overlap. Co-authors include Shane M. O'Mara (Trinity College Dublin) and John P. Aggleton (Cardiff). Key investigator not in Atlas (ORCID 0000-0001-9589-3929 / OpenAlex A5055191807); REQ-OPP-OPP-078 filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-17"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 43,
+      "record_id": "OPP-078"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-076",
@@ -467,8 +537,8 @@
      "subcategory": "Existing product sales / scientific research collaboration (home-cage circadian monitoring)",
      "date_published": "2026-12-13",
      "date_discovered": "2026-12-16",
-     "date_updated": "2026-12-16",
-     "is_new": true,
+     "date_updated": "2026-12-17",
+     "is_new": false,
      "link": "https://doi.org/10.3390/clockssleep8040083",
      "secondary_links": [],
      "confidence": "medium",
@@ -558,8 +628,8 @@
      "subcategory": "Custom engineering collaboration (bioacoustics; identity-resolved multi-animal vocal monitoring)",
      "date_published": "2026-12-14",
      "date_discovered": "2026-12-16",
-     "date_updated": "2026-12-16",
-     "is_new": true,
+     "date_updated": "2026-12-17",
+     "is_new": false,
      "link": "https://doi.org/10.1038/s42003-026-11582-1",
      "secondary_links": [],
      "confidence": "medium",
@@ -1035,84 +1105,6 @@
       "tab": "Opportunities",
       "row": 35,
       "record_id": "OPP-070"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-069",
-     "visibility": "internal",
-     "title": "An information theoretic approach to evaluating social behaviour in mice using automated home-cage monitoring",
-     "summary": "Stated problem: automated home-cage monitoring allows continuous, longitudinal assessment of group-housed mice, but methods for quantifying social behaviour in that setting remain limited. No stated need for new hardware or outside help.",
-     "category": "Research Lead",
-     "subcategory": "Scientific research collaboration",
-     "date_published": "2026-11-24",
-     "date_discovered": "2026-11-25",
-     "date_updated": "2026-11-26",
-     "is_new": false,
-     "link": "https://doi.org/10.64898/2026.11.23.767392",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 60,
-     "score_original": {
-      "sales": "35",
-      "collab": "60",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000662"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-006",
-       "name": "Juxta Social Proximity Loggers (Gen5)",
-       "store_url": "https://neurotechhub.wustl.edu/items/juxta-social-proximity-loggers/",
-       "github_url": "https://github.com/Neurotech-Hub/Juxta5-nRF"
-      },
-      {
-       "product_id": "PRD-013",
-       "name": "Juxta apps and tools",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/Juxta5-iOS"
-      }
-     ],
-     "people": [
-      {
-       "name": "Jason P. Lerch",
-       "institution": "University of Toronto / Mouse Imaging Centre, The Hospital for Sick Children (Toronto); Lerch also Oxford Centre for Integrative Neuroimaging (FMRIB), University of Oxford",
-       "atlas_id": "ATL-000662",
-       "role_note": "last author"
-      },
-      {
-       "name": "Tiffany Chien",
-       "institution": "University of Toronto / Mouse Imaging Centre, The Hospital for Sick Children (Toronto); Lerch also Oxford Centre for Integrative Neuroimaging (FMRIB), University of Oxford",
-       "atlas_id": null,
-       "role_note": "first/corresponding author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "Yes",
-      "doi": "10.64898/2026.11.23.767392",
-      "facts": "Stated (bioRxiv preprint, CC BY; abstract only, full text not retrievable from the box): mutual information (MI) between cagemates computed from longitudinal RFID-based positional data from group-housed mice in an automated home-cage monitoring system, tested against a constrained null model that preserves individual movement. C57BL/6J vs BTBR: MI recapitulated known sociability differences, high test-retest reliability, correlated with manually video-scored social behaviour; varied across genetic backgrounds and differed from three-chamber sociability; in vivo MRI showed distinct neuroanatomical correlates. The RFID system vendor/model is not named in the abstract.",
-      "inferences": "My inference, not stated by the authors: the MI-vs-null framework for pairwise dependence could transfer to Juxta pairwise proximity logs (Juxta logs proximity to other animals for up to 1 month), suggesting an analysis/validation collaboration (e.g., comparing RFID-position MI with direct proximity contacts). Lab already has an RFID home-cage system, so sales potential is low.",
-      "product_matches_raw": "Juxta Social Proximity Loggers (Gen5); Juxta apps and tools",
-      "recommended_action": "Human review as an analysis-methods collaboration lead for Juxta (home-cage social dependence metrics). No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Preprint posted 2026-11-24 (bioRxiv v1, CC BY per bioRxiv API). Abstract only; equipment claims limited to 'RFID-based positional data' as stated. No published version or earlier preprint matched in DOI/title dedupe. Not in Outreach Log; no existing-relationship overlap; not WashU. Key investigators not in Atlas (no match by ORCID 0000-0001-6164-2881 / OpenAlex A5054476201 for Lerch, ORCID 0000-0002-8449-8306 for Chien, or name+institution); REQ-OPP-OPP-069 and REQ-OPP-OPP-069-B filed 2026-11-25. Sales components fit10/recurring5/organism15/access5/gap0; collab instr15/gap15/topic20/proximity0/open10.",
-      "bot_state": "New",
-      "analysis_date": "2026-11-25"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 34,
-      "record_id": "OPP-069"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
