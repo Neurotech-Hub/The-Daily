@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-18T03:25:27-06:00",
+ "generated_at": "2026-12-19T03:17:21-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-18",
+ "edition_date": "2026-12-19",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -51,17 +51,109 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-18T02:14:00-06:00",
+   "last_refreshed": "2026-12-19T02:20:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Added NN-20261218-001..003 (Paradromics FDA amendment dropping wheelchair-dependency requirement for Connect-One 52; Bruker OpenVue light-sheet microscope 42; IXICO-Neuropacs AIDP collaboration 30). 42 candidates, 8 duplicates skipped, rest stale/minor/off-scope. 0 failures. No scores >= 90. Sources unchanged.",
-   "next_run": "2026-12-19 02:00 CT",
-   "rows_added_last_run": 3,
-   "new_items_count": 3,
+   "last_run_note": "Added NN-20261219-001..002 (NeuroBell Luna neonatal EEG FDA 510(k) clearance 40; China NDRC BCI full-ecosystem validation scenario in first batch of private-company application scenarios 30). 36 candidates, 8 duplicates skipped, rest stale/minor/off-scope/features. 0 failures. No scores >= 90. Sources unchanged.",
+   "next_run": "2026-12-20 02:00 CT",
+   "rows_added_last_run": 2,
+   "new_items_count": 2,
    "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261219-001",
+     "visibility": "internal",
+     "title": "NeuroBell receives FDA 510(k) clearance for Luna, a portable wireless neonatal EEG platform with AI seizure detection, and plans to expand its US sales team",
+     "summary": "On 18 December 2026 MassDevice reported that Irish medtech NeuroBell received FDA 510(k) clearance for Luna, a portable, wireless neonatal brain-monitoring platform made up of a battery-powered Wi-Fi EEG amplifier, an AI neonatal seizure-detection algorithm and a single-use-electrode headcap, with cloud streaming of live and recorded EEG. NeuroBell plans to expand its US sales team to drive Luna's hospital rollout.",
+     "category": "Neurotechnology Products",
+     "subcategory": null,
+     "date_published": "2026-12-18",
+     "date_discovered": "2026-12-19T02:18-06:00",
+     "date_updated": "2026-12-19T02:18-06:00",
+     "is_new": true,
+     "link": "https://www.massdevice.com/neurobell-earns-fda-clearance-for-ai-powered-neonatal-brain-monitoring-tech/",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 40,
+     "score_original": {
+      "value": "40",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "MassDevice (reporting NeuroBell statement)",
+      "hub_relevance": "A newly FDA-cleared portable EEG and automated seizure-detection system, useful industry context on clinical EEG hardware and AI analysis; no direct overlap with Hub products.",
+      "related_assets_raw": null,
+      "evidence_type": "Regulatory clearance (trade press report of company statement)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 212,
+      "record_id": "NN-20261219-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261219-002",
+     "visibility": "internal",
+     "title": "China's NDRC releases its first batch of 10 landmark application-scenario projects open to private companies, including a 'BCI full-ecosystem validation scenario'",
+     "summary": "Xinhua reported on 17 December 2026 that China's National Development and Reform Commission (NDRC) held a meeting on private-company participation in application-scenario building and released a first batch of 10 landmark projects, one of which is a brain-computer interface full-ecosystem validation scenario (脑机接口全生态验证场景). The NDRC said it will work with other departments to lower entry barriers and open more government and state-owned-enterprise scenarios to private companies.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-17",
+     "date_discovered": "2026-12-19T02:18-06:00",
+     "date_updated": "2026-12-19T02:18-06:00",
+     "is_new": true,
+     "link": "https://www.xinhuanet.com/20261217/5462d6d518f3497d90e1b5a9f1cc5e30/c.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 30,
+     "score_original": {
+      "value": "30",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Xinhua (via Xinhua News)",
+      "hub_relevance": "A national-level Chinese policy signal that BCI validation is being treated as a priority application scenario open to private companies; industry context only, with no direct Hub impact.",
+      "related_assets_raw": null,
+      "evidence_type": "Policy (state news agency report)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 213,
+      "record_id": "NN-20261219-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261218-001",
@@ -73,7 +165,7 @@
      "date_published": "2026-12-17",
      "date_discovered": "2026-12-18T02:12-06:00",
      "date_updated": "2026-12-18T02:12-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://paradromics.com/news/paradromics-receives-fda-approval-to-remove-wheelchair-dependency-requirement-for-connexus-brain-computer-interface-clinical-study/",
      "secondary_links": [],
      "confidence": null,
@@ -119,7 +211,7 @@
      "date_published": "2026-12-15",
      "date_discovered": "2026-12-18T02:12-06:00",
      "date_updated": "2026-12-18T02:12-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.news-medical.net/news/20261215/Bruker-launches-multimodal-imaging-platform-to-advance-3D-research-of-organoids-and-complex-tissues.aspx",
      "secondary_links": [],
      "confidence": null,
@@ -165,7 +257,7 @@
      "date_published": "2026-12-15",
      "date_discovered": "2026-12-18T02:12-06:00",
      "date_updated": "2026-12-18T02:12-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.biospace.com/press-releases/ixico-plc-and-neuropacs-corp-collaboration-to-incorporate-neuropacs-aidp-algorithm-with-ixi-platform",
      "secondary_links": [],
      "confidence": null,
@@ -337,105 +429,6 @@
       "record_id": "NN-20261217-003"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261216-001",
-     "visibility": "internal",
-     "title": "Science Corp. names Parkinson's disease as the first indication for its biohybrid neural interface, a thin mesh implant of engineered, optogenetically controlled dopamine neurons driven by built-in microLEDs",
-     "summary": "Science Corp. said on Dec 15 that its biohybrid BCI, living neurons in a thin mesh implant that grow into surrounding tissue and release dopamine when triggered by embedded microLEDs, will target Parkinson's disease first, aiming to time dopamine release to movement onset; it published a white paper alongside. WIRED reports the company plans to begin testing its engineered neurons in people in 2028, with the full device needing further large-animal work first.",
-     "category": "Neurotechnology Products",
-     "subcategory": null,
-     "date_published": "2026-12-15",
-     "date_discovered": "2026-12-16T02:09-06:00",
-     "date_updated": "2026-12-16T02:09-06:00",
-     "is_new": false,
-     "link": "https://science.xyz/news/biohybrid-parkinsons/",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 56,
-     "score_original": {
-      "value": "56",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-026",
-       "name": "Creed DBS",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/Creed-DBS-SiLabs"
-      }
-     ],
-     "people": [],
-     "details": {
-      "publisher": "Science Corporation newsroom (also WIRED)",
-      "hub_relevance": "A well-funded BCI company betting on optogenetic microLED cell-device hybrids as an alternative to DBS is useful context for Hub labs doing rodent optogenetics and DBS-style implant work, including the Hub's mouse DBS project.",
-      "related_assets_raw": "Creed DBS",
-      "evidence_type": "Company announcement (R&D program / clinical indication; white paper)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 202,
-      "record_id": "NN-20261216-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261216-002",
-     "visibility": "internal",
-     "title": "Sabi teams with Qualcomm, building its consumer EEG BCI cap on the Snapdragon AR1+ Gen 1 platform as the first brain-AI wearable in the Snapdragon START program",
-     "summary": "Sabi said on Dec 15 it is working with Qualcomm Technologies to combine its neural-sensing technology with the Snapdragon AR1+ Gen 1 wearable platform in a non-invasive BCI cap, and will be the first company to use the Snapdragon START hardware/software program for a brain-AI wearable. More details are promised at CES 2027; no ship date or pricing was given.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-15",
-     "date_discovered": "2026-12-16T02:09-06:00",
-     "date_updated": "2026-12-16T02:09-06:00",
-     "is_new": false,
-     "link": "https://www.globenewswire.com/news-release/2026/12/15/3422214/0/en/sabi-is-building-consumer-bci-in-a-cap-leveraging-qualcomm-s-snapdragon-start.html",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 40,
-     "score_original": {
-      "value": "40",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Sabi via GlobeNewswire",
-      "hub_relevance": "Sabi's second chipmaker partnership in a week (after AMD) shows major chip vendors courting consumer EEG wearables, a reference point for low-power edge-processing choices in Hub wearable and logger hardware; no direct Hub tie.",
-      "related_assets_raw": null,
-      "evidence_type": "Press release (partnership)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 203,
-      "record_id": "NN-20261216-002"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -444,17 +437,119 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-18T02:12:00-06:00",
+   "last_refreshed": "2026-12-19T02:16:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window 2026-12-11..12-18. OpenAlex (16 Atlas batches, 627 IDs + 8 topics), Europe PMC (24 ORCID batches, 591 ORCIDs + 8 topics; topic 503s recovered on retry), and Crossref (8 topics) all ok. 806 raw screened (16 held DOI dupes, 0 title dupes, 0 preprint pairs), 588 unique new works reviewed, 15 read in detail; 0 met >=50 with medium+ confidence (closest: Bratcher-Petersen/Kumar JAX home-cage validation preprint, Inoue WashU social isolation preprint, Connolly/Radke ABA wheel running, Liu/Fernandez-Ruiz Cornell foraging, EthoPACER 3D tracking software-only). Updated OPP-078 Atlas ID -> ATL-000677 (resolved REQ-OPP-OPP-078; Relationships row already present). 0 new requests; 0 Brestoff/Dougherty or Outreach-Log overlaps; 0 pending evaluations.",
-   "next_run": "2026-12-19 ~02:00 CT",
-   "rows_added_last_run": 0,
-   "new_items_count": 0,
-   "no_new_items": true,
+   "last_run_note": "Window 2026-12-12..12-19. OpenAlex (16 Atlas batches, 627 IDs + 8 topics, 292 works), Europe PMC (24 ORCID batches, 592 ORCIDs + 8 topics recovered on retry, 63 works), and Crossref (8 topics, 211 works) all ok. 566 raw screened (4 held DOI dupes, 0 title dupes, 0 preprint pairs), 499 unique new works reviewed, 13 inspected in detail. Added OPP-079 (Anna K. Radke, Miami Univ, ATL-000586, Behav Neurosci ABA wheel-running/food-restriction full text PMC13872652; S70/C55 high, +8 stated scalable-equipment bonus; Hub Wheel with Hublink, BEAM3, FED3, FED4). Appended Atlas Relationships row for ATL-000586/OPP-079; 0 new Resolution Requests; 0 pending evaluations; 0 Brestoff/Dougherty hits; Outreach Log overlaps skipped (Mark A. Bee ATL-000170, Gail L. Patricelli ATL-000172). Priority note for Hub - Director handed off via parent.",
+   "next_run": "2026-12-20 ~02:00 CT",
+   "rows_added_last_run": 1,
+   "new_items_count": 1,
+   "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-079",
+     "visibility": "internal",
+     "title": "Hyperactive wheel running in the activity-based anorexia model develops in male and female adolescent C57BL/6J mice",
+     "summary": "Scalable home-cage wheel-running and non-wheel activity monitoring plus automated time-restricted feeding to reduce cohort scheduling bottlenecks and daily manual cage/wheel transfers in mouse activity-based anorexia (ABA) studies.",
+     "category": "Research Lead",
+     "subcategory": "Existing product sales / scientific research collaboration (home-cage wheel running & feeding)",
+     "date_published": "2026-12-14",
+     "date_discovered": "2026-12-19",
+     "date_updated": "2026-12-19",
+     "is_new": true,
+     "link": "https://doi.org/10.1037/bne0000678",
+     "secondary_links": [],
+     "confidence": "high",
+     "score": 70,
+     "score_original": {
+      "sales": "70",
+      "collab": "55",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000586"
+     ],
+     "related_items": [
+      {
+       "item_id": "funding:OPP-014",
+       "title": "Sex chromosome contributions to alcohol drinking behaviors",
+       "via": "ATL-000586"
+      }
+     ],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-003",
+       "name": "Hub Wheel with Hublink",
+       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      },
+      {
+       "product_id": "PRD-015",
+       "name": "FED4 (Feeding Experimentation Device 4)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED4"
+      },
+      {
+       "product_id": "PRD-035",
+       "name": "FED3 (Feeding Experimentation Device 3)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED3"
+      }
+     ],
+     "people": [
+      {
+       "name": "Anna K. Radke",
+       "institution": "Miami University (Oxford, OH)",
+       "atlas_id": null,
+       "role_note": "last/corresponding author"
+      },
+      {
+       "name": "Lily A. Connolly",
+       "institution": "Miami University (Oxford, OH)",
+       "atlas_id": null,
+       "role_note": "first author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No",
+      "doi": "10.1037/bne0000678",
+      "facts": "Verified from NIHPA text-mining-licensed full text (PMC13872652; Behav Neurosci, 2026-12-14): N=32 adolescent C57BL/6J mice (male & female) individually housed in standard shoebox cages under reversed 12:12 light/dark cycle for continuous 24-h ABA wheel-running and food-restriction sessions. Equipment used: Med Associates ENV-047 wireless running wheels with Wheel Manager software (15-min bins). Feeding workflow: pre-weighed standard chow in glass jars restricted to 2 h/day (08:00-10:00); at 10:00 AM daily all mice and wheels were manually moved to new cages to enforce food restriction, with manual daily body weight, food intake, and water intake measurements. Author-stated constraints: (1) 'Two cohorts (n=8) had shifted time periods for total activity measurements due to logistical constraints'; (2) 'we did not include non-wheel running control groups, limiting our ability to draw conclusions about interactions between food restriction and exercise in C57BL/6J adolescent mice.' Scalable-equipment bonus: +8 (stated).",
+      "inferences": "My inferences, not stated by the authors: cohort-size scheduling constraints (n=8 cohorts), daily manual cage/wheel transfers for 2-h food restriction, and omission of non-wheel activity controls suggest the lab could benefit from lower-cost, Hublink-connected wheels (Hub Wheel with Hublink) and in-cage non-wheel activity monitors (BEAM3) to scale cohorts and add non-wheel controls, as well as automated time-restricted home-cage feeding (FED3/FED4, collaboration-only) to eliminate daily glass-jar weighing and cage swaps. Lab already owns Med Associates ENV-047 wheels; no purchasing intent stated or assumed.",
+      "product_matches_raw": "Hub Wheel with Hublink; Body Event Analysis Module 3 (BEAM3); FED3 (Feeding Experimentation Device 3); FED4 (Feeding Experimentation Device 4)",
+      "recommended_action": "Human review for potential Hub Wheel with Hublink & BEAM3 sales lead and FED3/FED4 automated time-restricted feeding collaboration. PI already active in Atlas (ATL-000586) and not in Outreach Log. No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +8 (stated). Full text analyzed from NIHPA text-mining-licensed PMC13872652. Sales 70 = fit25/recurring12/organism15/access5/gap13 (5+8 stated bonus). Collab 55 = instrumentation10/gap13 (5+8 stated bonus)/topic20/proximity5/openness7. Hub Wheel with Hublink ($229) and BEAM3 ($249) are Available sales matches; FED3 and FED4 are collaboration-only (not counted toward sales). Not WashU (Miami University, OH); active in Atlas (ATL-000586, requested by Funding Scout); not in Outreach Log; no existing-relationship overlap. Upgraded from 2026-12-18 abstract-only skip after retrieving PMC13872652 full text.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-19"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 44,
+      "record_id": "OPP-079"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-078",
@@ -1020,91 +1115,6 @@
       "tab": "Opportunities",
       "row": 37,
       "record_id": "OPP-072"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-070",
-     "visibility": "internal",
-     "title": "Dynamic Weight Signatures as a Novel Biomarker of Motor Dysfunction in Mouse Models",
-     "summary": "Stated aim: a simple, noninvasive, less data-intensive way to detect disease-associated motor abnormalities (tremor-like movement, unstable locomotion) from high-frequency weight recordings; authors state the approach is adaptable for home-cage monitoring. No stated need for outside engineering help.",
-     "category": "Research Lead",
-     "subcategory": "Custom engineering collaboration",
-     "date_published": "2026-11-24",
-     "date_discovered": "2026-11-25",
-     "date_updated": "2026-11-26",
-     "is_new": false,
-     "link": "https://doi.org/10.64898/2026.11.23.768678",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 65,
-     "score_original": {
-      "sales": "40",
-      "collab": "65",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000663",
-      "ATL-000664"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-010",
-       "name": "Hublink",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
-      },
-      {
-       "product_id": "PRD-034",
-       "name": "Engineering and prototyping services",
-       "store_url": null,
-       "github_url": null
-      }
-     ],
-     "people": [
-      {
-       "name": "Guohong Cui",
-       "institution": "National Institute of Environmental Health Sciences (NIEHS), NIH (Research Triangle Park, NC)",
-       "atlas_id": "ATL-000663",
-       "role_note": "last author"
-      },
-      {
-       "name": "Amy B. Papaneri",
-       "institution": "National Institute of Environmental Health Sciences (NIEHS), NIH (Research Triangle Park, NC)",
-       "atlas_id": "ATL-000664",
-       "role_note": "first author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "Yes",
-      "doi": "10.64898/2026.11.23.768678",
-      "facts": "Stated (bioRxiv preprint, CC0 per Crossref; abstract only, full text not retrievable from the box): high-precision industrial weighing module recorded high-frequency weight of freely moving mice. Aging MitoPark mice spent more time non-ambulatory and showed less stable locomotion; weight-frequency analysis quantified irregular motor activity and tremor-like movement, detected early symptoms and levodopa-induced restoration. Authors say it is less data-intensive than video, adaptable for home-cage monitoring, potentially translatable to clinical/home use.",
-      "inferences": "My inference, not stated by the authors: turning a bench weighing module into a low-power, wireless home-cage device is the kind of custom instrumentation the Hub does (electronics + Hublink data path); BEAM3 is an adjacent in-cage movement logger and could be a complement or benchmark. No purchasing intent assumed; NIEHS group builds its own setup.",
-      "product_matches_raw": "Engineering and prototyping services; Body Event Analysis Module 3 (BEAM3); Hublink",
-      "recommended_action": "Human review as an instrumentation collaboration lead (home-cage weight-signal sensing; Parkinson's model motor phenotyping). No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Preprint posted 2026-11-24 (bioRxiv v1; license CC0 per Crossref). Abstract only. Affiliations from Crossref metadata (all NIEHS). No published version or earlier preprint matched in DOI/title dedupe. Not in Outreach Log; no existing-relationship overlap; not WashU. Key investigators not in Atlas (no match by ORCID 0000-0002-4555-028X / OpenAlex A5010542008 for Cui, ORCID 0000-0003-2144-2441 / OpenAlex A5046835059 for Papaneri, or name+institution; Atlas ATL-000218 Jianmin Cui is a different person); REQ-OPP-OPP-070 and REQ-OPP-OPP-070-B filed 2026-11-25. Sales components fit10/recurring5/organism15/access10/gap0; collab instr25/gap5/topic20/proximity5/open10.",
-      "bot_state": "New",
-      "analysis_date": "2026-11-25"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 35,
-      "record_id": "OPP-070"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
