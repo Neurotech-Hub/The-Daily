@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-22T03:21:14-06:00",
+ "generated_at": "2026-12-23T03:26:15-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-22",
+ "edition_date": "2026-12-23",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -17,7 +17,7 @@
   {
    "key": "news",
    "title": "News",
-   "count": 4
+   "count": 6
   },
   {
    "key": "opportunity",
@@ -51,17 +51,155 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-22T02:12:00-06:00",
+   "last_refreshed": "2026-12-23T02:10:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Added NN-20261222-001 (South Korea Brain Link Initiative, KRW 405.6B over 10 years for BCI commercialization by 2035; 40), NN-20261222-002 (Ranyuan Technology >RMB 300M early-stage financing, Ant Group-led angel; 40), NN-20261222-003 (EEGX angel round, tens of millions RMB; 26; single secondary source). 38 candidates, 9 duplicates skipped, rest stale/minor/off-scope/features/research. 0 failures. No scores >= 90. Sources unchanged.",
-   "next_run": "2026-12-23 02:00 CT",
+   "last_run_note": "Added NN-20261223-001 (Sonosilicon Series A1/A2, several hundred million RMB, ultrasound-on-chip incl. ultrasound BCI; 38), NN-20261223-002 (Neurotech, LLC donates 212,186-hour ambulatory EEG dataset to BDSP; 40), NN-20261223-003 (Quanyu Intelligence OmniEEG 0.1 open EEG foundation model, released Dec 21; 42; single secondary source). 42 candidates, 10 duplicates skipped, rest stale/minor/off-scope/features/research; Musk's Dec 22 Blindsight 'ready, awaiting FDA' post rejected as a repeated status claim. 0 failures. No scores >= 90. Sources unchanged.",
+   "next_run": "2026-12-24 02:00 CT",
    "rows_added_last_run": 3,
    "new_items_count": 3,
    "no_new_items": false,
-   "visible_count": 4,
+   "visible_count": 6,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261223-003",
+     "visibility": "internal",
+     "title": "Shenzhen startup Quanyu Intelligence (全域智能) comes out of stealth and releases OmniEEG 0.1, an open EEG foundation model pretrained on about 91,000 hours of unlabeled EEG that it says ranks first on the NeuralBench and OmniEEG-Bench benchmarks",
+     "summary": "On Dec 21, 2026, Shenzhen-based Quanyu Intelligence (全域智能科技) came out of stealth and released OmniEEG 0.1, an EEG foundation model pretrained on about 91,000 hours of unlabeled EEG across 830 dataset entries. The company says it ranked first by average task rank on the NeuralBench and OmniEEG-Bench benchmarks and was validated on six EEG tasks including seizure monitoring and sleep staging.",
+     "category": "Software & AI",
+     "subcategory": null,
+     "date_published": "2026-12-21",
+     "date_discovered": "2026-12-23T02:08-06:00",
+     "date_updated": "2026-12-23T02:08-06:00",
+     "is_new": true,
+     "link": "https://www.qudong.com/article/532401.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 42,
+     "score_original": {
+      "value": "42",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Qudong China (驱动中国; company-reported)",
+      "hub_relevance": "An open EEG foundation model pitched as a shared decoding base for device makers and researchers is relevant to EEG analysis tooling, though benchmarks are company-reported; industry context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Tech media (company model release; company-reported benchmarks; single secondary source)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 220,
+      "record_id": "NN-20261223-003"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261223-002",
+     "visibility": "internal",
+     "title": "Neurotech, LLC donates what it calls the world's largest publicly available ambulatory EEG dataset (212,186 hours from 4,914 patients) to the Brain Data Science Platform (BDSP), available to credentialed researchers under a data use agreement",
+     "summary": "On Dec 22, 2026, clinical EEG services provider Neurotech, LLC announced it is donating 212,186 hours of clinical ambulatory EEG (23,607 daily segments from 4,914 patients, 10.2 TB, with technologist annotations and seizure, spike and sharp-wave markers) through the Brain Data Science Platform managed by Stanford Medicine's Clinical Data Animation Center. The data are available to credentialed researchers under a data use agreement.",
+     "category": "Software & AI",
+     "subcategory": null,
+     "date_published": "2026-12-22",
+     "date_discovered": "2026-12-23T02:08-06:00",
+     "date_updated": "2026-12-23T02:08-06:00",
+     "is_new": true,
+     "link": "https://www.neurotecheeg.com/news-resources/neurotech-donates-the-worlds-largest-publicly-available-ambulatory-eeg-dataset/46378",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 40,
+     "score_original": {
+      "value": "40",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Neurotech, LLC (company newsroom)",
+      "hub_relevance": "A large annotated clinical EEG corpus for AI and seizure-detection work adds to open neural-data resources, though access requires credentials and a data use agreement; industry/data context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Company announcement (dataset release)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 219,
+      "record_id": "NN-20261223-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261223-001",
+     "visibility": "internal",
+     "title": "Ultrasound-on-chip company Sonosilicon (荷声科技) announces back-to-back Series A1 and A2 rounds totaling several hundred million RMB, led by Qiming Venture Partners and Geely Capital, to advance its medical, wearable and ultrasound brain-computer interface lines",
+     "summary": "On Dec 23, 2026, Hangzhou-based ultrasound-on-chip company Sonosilicon (荷声科技) said it completed Series A1 (led by Qiming Venture Partners) and Series A2 (led by Geely Capital) rounds totaling several hundred million RMB. The funds will go to its eMUTrix PMUT-on-CMOS platform and its medical, wearable and brain-computer interface lines; the company released CereSona 1.0, a chip for 2D-array functional-ultrasound BCI, in January and is doing preclinical work with Peking University, Tsinghua, ETH Zurich and Erasmus MC.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-23",
+     "date_discovered": "2026-12-23T02:08-06:00",
+     "date_updated": "2026-12-23T02:08-06:00",
+     "is_new": true,
+     "link": "https://www.guandian.hk/article/20261223/10105787.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 38,
+     "score_original": {
+      "value": "38",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Guandian (观点网, Hong Kong); also 36Kr (exclusive) and NeuraBC",
+      "hub_relevance": "Funding for ultrasound-on-chip components aimed partly at functional-ultrasound BCIs adds to investment in ultrasound neural interfaces; industry context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Financial media (funding announcement; corroborated by 36Kr Dec 23 and NeuraBC Dec 23)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 218,
+      "record_id": "NN-20261223-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261222-001",
@@ -73,7 +211,7 @@
      "date_published": "2026-12-22",
      "date_discovered": "2026-12-22T02:09-06:00",
      "date_updated": "2026-12-22T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.mk.co.kr/en/economy/12240068",
      "secondary_links": [],
      "confidence": null,
@@ -119,7 +257,7 @@
      "date_published": "2026-12-21",
      "date_discovered": "2026-12-22T02:09-06:00",
      "date_updated": "2026-12-22T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://cj.sina.com.cn/articles/view/1644983660/620c756c02001zcjh",
      "secondary_links": [],
      "confidence": null,
@@ -165,7 +303,7 @@
      "date_published": "2026-12-22",
      "date_discovered": "2026-12-22T02:09-06:00",
      "date_updated": "2026-12-22T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.neurabc.com/eegx-completes-tens-of-millions-of-rmb-in-angel-funding-its-eeg-large-model-is-now-deployed-across-30-plus-hospitals/",
      "secondary_links": [],
      "confidence": null,
@@ -199,52 +337,6 @@
       "record_id": "NN-20261222-003"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261220-001",
-     "visibility": "internal",
-     "title": "Neuralink President DJ Seo posts the first public demo of the Telepathy user interface (the 'Link' app), showing implant users controlling a computer and phone cursor through imagined finger movements",
-     "summary": "On Dec 19, 2026 (17:51 UTC), Neuralink President DJ Seo posted a roughly 65-second video, 'Telepathy user interface. You're in control.', showing the Link app used with Neuralink's investigational Telepathy implant: wireless pairing, calibration via imagined hand movements, and finger-mapped cursor actions (index finger left-click, middle finger drag, ring finger scroll), with customizable cursor speed and click sensitivity. NeuraBC (Dec 20) described it as the first public demonstration of the Telepathy user interface and noted Telepathy remains investigational.",
-     "category": "Neurotechnology Products",
-     "subcategory": null,
-     "date_published": "2026-12-19",
-     "date_discovered": "2026-12-20T02:12-06:00",
-     "date_updated": "2026-12-20T02:12-06:00",
-     "is_new": false,
-     "link": "https://x.com/djseo/status/2134345773592760558",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 48,
-     "score_original": {
-      "value": "48",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Neuralink (DJ Seo post on X; reported by NeuraBC, Dec 20)",
-      "hub_relevance": "A mainstream look at how the leading implantable BCI presents calibration and cursor control to users; useful industry context for BCI user-interface design, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Company announcement (executive video demo on X; secondary report NeuraBC)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 214,
-      "record_id": "NN-20261220-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -253,17 +345,197 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-22T02:06:00-06:00",
-   "last_run_status": "ok",
-   "last_run_note": "Window 2026-12-15..2026-12-22. OpenAlex (16 Atlas batches 633 IDs + 8 general + 8 targeted topics, 304 works, 0 err), Europe PMC (24 ORCID batches 597 ORCIDs + 8 topics, 59 works, 0 err), Crossref (8 topics, 211 works, 0 err). 528 merged unique screened, 5 dupes already held, 519 unique new reviewed (43 Atlas-matched), 10 read in detail, 2 CC-licensed bioRxiv full texts read. Added 1 row: OPP-085 (Violeta N. Mutafova-Yambolieva, UNR, bioRxiv CC-BY 4.0 mouse circadian drinking/metabolic-cage study; S72/C55 high, +10 stated bonus -> priority note to Hub - Director). Filed 1 Atlas Resolution Request (REQ-OPP-OPP-085). 0 resolved Atlas backfills needed; 0 pending evaluations; 0 Brestoff/Dougherty hits; 4 Outreach Log overlaps skipped (Bee, Barber, Mathot, Buchholz).",
-   "next_run": "Wed Dec 23, 2026 ~02:00 CT",
-   "rows_added_last_run": 1,
-   "new_items_count": 1,
+   "last_refreshed": "2026-12-23T02:03:00-06:00",
+   "last_run_status": "partial",
+   "last_run_note": "Window 2026-12-16..2026-12-23. OpenAlex (16 Atlas batches 634 IDs + 16 topics, 180 works, 0 err), Europe PMC (24 ORCID batches 598 ORCIDs + 8 topics, 19 works, 0 err), Crossref (8 topics, 75 works, 5/8 err after 2 retries: 429/400 -> logged partial, overlap window will catch up). 258 merged unique screened, 5 dupes held, 249 unique new reviewed (42 Atlas-matched), 12 read in detail, 3 CC-licensed full texts read. Backfilled 1 resolved Atlas ID: OPP-085 -> ATL-000684 (Relationship already present). Added 2 rows: OPP-086 (Christopher J. Gregg, Univ. of Utah, bioRxiv CC-BY-ND mouse naturalistic foraging; S57/C74 high, +10 stated bonus -> priority note to Hub - Director) and OPP-087 (Chi Wang Ip, Univ. Würzburg, npj Parkinson's Dis CC-BY mouse treadmill training; S69/C50 high, +10 stated bonus). Filed 2 Atlas Resolution Requests (REQ-OPP-OPP-086, REQ-OPP-OPP-087). 0 pending evaluations; 0 Brestoff/Dougherty hits; 4 Outreach Log overlaps skipped (Bee, Barber, Ward, Buchholz).",
+   "next_run": "Thu Dec 24, 2026 ~02:00 CT",
+   "rows_added_last_run": 2,
+   "new_items_count": 2,
    "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-086",
+     "visibility": "internal",
+     "title": "A computational ethology toolkit reveals fasting and recovery reorganize behavioral units of naturalistic foraging",
+     "summary": "Programmable longitudinal home-cage foraging and continuous feeding/activity instrumentation to track within-mouse metabolic recovery across repeated sessions without cross-sectional manual sand-patch assays.",
+     "category": "Research Lead",
+     "subcategory": "Scientific research collaboration / existing product sales (naturalistic foraging & longitudinal home-cage monitoring)",
+     "date_published": "2026-12-19",
+     "date_discovered": "2026-12-23",
+     "date_updated": "2026-12-23",
+     "is_new": true,
+     "link": "https://doi.org/10.64898/2026.12.12.773570",
+     "secondary_links": [],
+     "confidence": "high",
+     "score": 74,
+     "score_original": {
+      "sales": "57",
+      "collab": "74",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000685"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-014",
+       "name": "Spatial Foraging Platform (SFP)",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
+      },
+      {
+       "product_id": "PRD-015",
+       "name": "FED4 (Feeding Experimentation Device 4)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED4"
+      },
+      {
+       "product_id": "PRD-035",
+       "name": "FED3 (Feeding Experimentation Device 3)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED3"
+      }
+     ],
+     "people": [
+      {
+       "name": "Christopher J. Gregg",
+       "institution": "University of Utah",
+       "atlas_id": "ATL-000685",
+       "role_note": "last/corresponding author"
+      },
+      {
+       "name": "Jared Emery",
+       "institution": "University of Utah",
+       "atlas_id": null,
+       "role_note": "first author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "Yes",
+      "doi": "10.64898/2026.12.12.773570",
+      "facts": "Verified from CC-BY-ND 4.0 bioRxiv preprint full text (posted 2026-12-19): N=94 male and female C57BL/6J mice across five metabolic states (Fed=20, 24-h fasted=20, 72-h fasted=19, 12-h refed=18, 1-week refed=17), single-housed in testing cages for 24 h before testing. Central-place foraging assay uses a manual arena with four sand patches (manually scattered/buried millet seeds) connected to a home cage by a tunnel, recorded in two 30-min phases (94 h video total) and analyzed with their open-source EthoTools/TRACE-net computational ethology toolkit. Author-stated limitations (Discussion, p. 22): 'Each state was tested in a separate cohort, so recovery was inferred across groups rather than tracked within mice... Longitudinal recordings in a design suited to repeated testing would confirm that individual mice follow this trajectory.' Authors also note refeeding was sampled only at 12 h and 1 week and per-sex sample sizes (~9/sex/state) were too small to test sex-specific effects.",
+      "inferences": "My inferences, not stated by the authors: The lab's manual sand-patch arena restricts foraging to short 30-min cross-sectional snapshots and prevents longitudinal within-mouse tracking across fasting and refeeding. The Hub's Spatial Foraging Platform (SFP; PRD-014, In development) directly matches their naturalistic home-anchored foraging paradigm and explicitly stated need for longitudinal repeated-testing recordings, while FED4 (PRD-015, In development) / FED3 (PRD-035, Supported) could pair with longitudinal home-cage feeding/food-intake tracking (collaboration-only, not for sale). Body Event Analysis Module 3 (BEAM3; $249, Available) offers a low-cost home-cage activity complement during recovery windows. No purchasing intent is stated by the authors.",
+      "product_matches_raw": "Spatial Foraging Platform (SFP); Body Event Analysis Module 3 (BEAM3); FED4 (Feeding Experimentation Device 4); FED3 (Feeding Experimentation Device 3)",
+      "recommended_action": "Human review for potential Spatial Foraging Platform (SFP) and FED4/FED3 collaboration (plus optional BEAM3 home-cage monitoring), directly aligned with their author-stated need for longitudinal repeated-testing foraging recordings. PI not in Atlas -> REQ-OPP-OPP-086 filed; not in Outreach Log. No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +10 (stated). Full text read (bioRxiv CC-BY-ND 4.0). Collab 74 = instrumentation15/gap18 (8+10 stated bonus)/topic25/proximity6/openness10. Sales 57 = fit14/recurring10/organism15/access8/gap10 (5+5 inferred for BEAM3 activity; SFP/FED4/FED3 count toward collaboration only, not sales). Strong naturalistic foraging ethology lab (94 mice, open-source EthoTools/TRACE-net) at US R1 university (Univ. of Utah); not in Outreach Log; no existing-relationship overlap. Key PI Christopher J. Gregg (ORCID 0000-0003-0819-1174; OpenAlex A5073673406) not in Atlas -> REQ-OPP-OPP-086 filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-23"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 51,
+      "record_id": "OPP-086"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-087",
+     "visibility": "internal",
+     "title": "Treadmill training is associated with motor improvement and immunoregulatory remodeling in a progressive Parkinson’s disease mouse model",
+     "summary": "Scalable home-cage voluntary running wheels, budget-friendly motorized treadmills, and home-cage activity loggers to scale cohort sizes and separate voluntary exercise from forced treadmill stress in Parkinson's disease mouse models.",
+     "category": "Research Lead",
+     "subcategory": "Existing product sales / scientific research collaboration (voluntary vs. forced exercise & home-cage motor monitoring)",
+     "date_published": "2026-12-21",
+     "date_discovered": "2026-12-23",
+     "date_updated": "2026-12-23",
+     "is_new": true,
+     "link": "https://doi.org/10.1038/s41531-026-01670-8",
+     "secondary_links": [],
+     "confidence": "high",
+     "score": 69,
+     "score_original": {
+      "sales": "69",
+      "collab": "50",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000686"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-003",
+       "name": "Hub Wheel with Hublink",
+       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-004",
+       "name": "Motorized Rodent Treadmill",
+       "store_url": "https://neurotechhub.wustl.edu/items/rodent-treadmill/",
+       "github_url": "https://github.com/Neurotech-Hub/StepScreen-Arduino"
+      },
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      }
+     ],
+     "people": [
+      {
+       "name": "Chi Wang Ip",
+       "institution": "Universitätsklinikum Würzburg",
+       "atlas_id": "ATL-000686",
+       "role_note": "last/corresponding author"
+      },
+      {
+       "name": "Alexander Grotemeyer",
+       "institution": "Universitätsklinikum Würzburg",
+       "atlas_id": null,
+       "role_note": "first author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No",
+      "doi": "10.1038/s41531-026-01670-8",
+      "facts": "Verified from CC-BY 4.0 npj Parkinson's Disease full text (published 2026-12-21): N=80 male C57Bl/6J mice (40 AAV1/2-A53T-hαSYN, 40 empty vector) across 4 groups (run vs. non-run). Forced treadmill training ran 40 min/day, 5 days/week for 5 weeks on an Ugo Basile Treadmill NG (47300) with air-puff motivation, plus single-lane treadmill gait recording at 20 cm/s scored via DeepLabCut (PD-SSm); non-run mice remained in standard housing. Author-stated limitations (Discussion): 'The relatively small and outcome-dependent sample sizes limit precision... Larger cohorts and stereological methods are needed... extended intervention periods should be considered in future studies.' Authors also explicitly state: 'while treadmill training offers standardization, it differs from voluntary exercise in its physiological and psychological impact... The standard-housing controls do not separate physical exercise from repeated treadmill exposure and motivational procedures.'",
+      "inferences": "My inferences, not stated by the authors: The lab's forced treadmill paradigm on an expensive commercial unit (Ugo Basile 47300) limits cohort scaling, omits voluntary-exercise comparison, and leaves standard-housing controls unmonitored for spontaneous activity. Hub Wheel with Hublink ($229, Available) directly enables scalable voluntary home-cage exercise comparisons across larger cohorts and extended durations; Body Event Analysis Module 3 (BEAM3; $249, Available) tracks continuous home-cage activity in standard-housing controls; and Motorized Rodent Treadmill ($599, Available) provides a low-cost option if expanding forced-treadmill capacity. No purchasing intent is stated by the authors.",
+      "product_matches_raw": "Hub Wheel with Hublink; Motorized Rodent Treadmill; Body Event Analysis Module 3 (BEAM3)",
+      "recommended_action": "Human review for potential Hub Wheel with Hublink, BEAM3, and Motorized Rodent Treadmill sales lead (addressing author-stated need for larger cohorts, extended durations, and voluntary vs. forced exercise comparison). PI not in Atlas -> REQ-OPP-OPP-087 filed; not in Outreach Log. No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +10 (stated). Full text read (npj Parkinson's Disease CC-BY 4.0). Sales 69 = fit22/recurring12/organism15/access5/gap15 (5+10 stated bonus). Collab 50 = instrumentation8/gap15 (5+10 stated bonus)/topic16/proximity3/openness8. Hub Wheel with Hublink ($229, Available) directly addresses author-stated forced-vs-voluntary exercise gap and larger-cohort scaling, complemented by BEAM3 ($249, Available) and Motorized Rodent Treadmill ($599, Available). External EU academic medical center (Würzburg, Germany); not in Outreach Log; no existing-relationship overlap. Key PI Chi Wang Ip (ORCID 0000-0003-0484-385X; OpenAlex A5061221445) not in Atlas -> REQ-OPP-OPP-087 filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-23"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 52,
+      "record_id": "OPP-087"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-085",
@@ -274,8 +546,8 @@
      "subcategory": "Existing product sales / scientific research collaboration (home-cage locomotor & circadian drinking monitoring)",
      "date_published": "2026-12-18",
      "date_discovered": "2026-12-22",
-     "date_updated": "2026-12-22",
-     "is_new": true,
+     "date_updated": "2026-12-23",
+     "is_new": false,
      "link": "https://doi.org/10.64898/2026.12.17.774988",
      "secondary_links": [],
      "confidence": "high",
@@ -753,180 +1025,6 @@
       "tab": "Opportunities",
       "row": 46,
       "record_id": "OPP-081"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-079",
-     "visibility": "internal",
-     "title": "Hyperactive wheel running in the activity-based anorexia model develops in male and female adolescent C57BL/6J mice",
-     "summary": "Scalable home-cage wheel-running and non-wheel activity monitoring plus automated time-restricted feeding to reduce cohort scheduling bottlenecks and daily manual cage/wheel transfers in mouse activity-based anorexia (ABA) studies.",
-     "category": "Research Lead",
-     "subcategory": "Existing product sales / scientific research collaboration (home-cage wheel running & feeding)",
-     "date_published": "2026-12-14",
-     "date_discovered": "2026-12-19",
-     "date_updated": "2026-12-19",
-     "is_new": false,
-     "link": "https://doi.org/10.1037/bne0000678",
-     "secondary_links": [],
-     "confidence": "high",
-     "score": 70,
-     "score_original": {
-      "sales": "70",
-      "collab": "55",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000586"
-     ],
-     "related_items": [
-      {
-       "item_id": "funding:OPP-014",
-       "title": "Sex chromosome contributions to alcohol drinking behaviors",
-       "via": "ATL-000586"
-      }
-     ],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-003",
-       "name": "Hub Wheel with Hublink",
-       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-010",
-       "name": "Hublink",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
-      },
-      {
-       "product_id": "PRD-015",
-       "name": "FED4 (Feeding Experimentation Device 4)",
-       "store_url": null,
-       "github_url": "https://github.com/KravitzLabDevices/FED4"
-      },
-      {
-       "product_id": "PRD-035",
-       "name": "FED3 (Feeding Experimentation Device 3)",
-       "store_url": null,
-       "github_url": "https://github.com/KravitzLabDevices/FED3"
-      }
-     ],
-     "people": [
-      {
-       "name": "Anna K. Radke",
-       "institution": "Miami University (Oxford, OH)",
-       "atlas_id": null,
-       "role_note": "last/corresponding author"
-      },
-      {
-       "name": "Lily A. Connolly",
-       "institution": "Miami University (Oxford, OH)",
-       "atlas_id": null,
-       "role_note": "first author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "No",
-      "doi": "10.1037/bne0000678",
-      "facts": "Verified from NIHPA text-mining-licensed full text (PMC13872652; Behav Neurosci, 2026-12-14): N=32 adolescent C57BL/6J mice (male & female) individually housed in standard shoebox cages under reversed 12:12 light/dark cycle for continuous 24-h ABA wheel-running and food-restriction sessions. Equipment used: Med Associates ENV-047 wireless running wheels with Wheel Manager software (15-min bins). Feeding workflow: pre-weighed standard chow in glass jars restricted to 2 h/day (08:00-10:00); at 10:00 AM daily all mice and wheels were manually moved to new cages to enforce food restriction, with manual daily body weight, food intake, and water intake measurements. Author-stated constraints: (1) 'Two cohorts (n=8) had shifted time periods for total activity measurements due to logistical constraints'; (2) 'we did not include non-wheel running control groups, limiting our ability to draw conclusions about interactions between food restriction and exercise in C57BL/6J adolescent mice.' Scalable-equipment bonus: +8 (stated).",
-      "inferences": "My inferences, not stated by the authors: cohort-size scheduling constraints (n=8 cohorts), daily manual cage/wheel transfers for 2-h food restriction, and omission of non-wheel activity controls suggest the lab could benefit from lower-cost, Hublink-connected wheels (Hub Wheel with Hublink) and in-cage non-wheel activity monitors (BEAM3) to scale cohorts and add non-wheel controls, as well as automated time-restricted home-cage feeding (FED3/FED4, collaboration-only) to eliminate daily glass-jar weighing and cage swaps. Lab already owns Med Associates ENV-047 wheels; no purchasing intent stated or assumed.",
-      "product_matches_raw": "Hub Wheel with Hublink; Body Event Analysis Module 3 (BEAM3); FED3 (Feeding Experimentation Device 3); FED4 (Feeding Experimentation Device 4)",
-      "recommended_action": "Human review for potential Hub Wheel with Hublink & BEAM3 sales lead and FED3/FED4 automated time-restricted feeding collaboration. PI already active in Atlas (ATL-000586) and not in Outreach Log. No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Scalable-equipment priority: +8 (stated). Full text analyzed from NIHPA text-mining-licensed PMC13872652. Sales 70 = fit25/recurring12/organism15/access5/gap13 (5+8 stated bonus). Collab 55 = instrumentation10/gap13 (5+8 stated bonus)/topic20/proximity5/openness7. Hub Wheel with Hublink ($229) and BEAM3 ($249) are Available sales matches; FED3 and FED4 are collaboration-only (not counted toward sales). Not WashU (Miami University, OH); active in Atlas (ATL-000586, requested by Funding Scout); not in Outreach Log; no existing-relationship overlap. Upgraded from 2026-12-18 abstract-only skip after retrieving PMC13872652 full text.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-19"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 44,
-      "record_id": "OPP-079"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-078",
-     "visibility": "internal",
-     "title": "A quantitative operant paradigm for assessing sequential spatial memory in rats",
-     "summary": "No outside need stated. Authors built and validated their own open-source, low-cost automated arena (3x3 floor-button grid, single reward dispenser, speaker, 64-LED array, PC + microcontroller) for sequential spatial memory in rats, designed for compatibility with chronic electrophysiology and DBS.",
-     "category": "Research Lead",
-     "subcategory": "Scientific research collaboration (open-source operant arena for sequential spatial memory; spatial foraging)",
-     "date_published": "2026-12-14",
-     "date_discovered": "2026-12-17",
-     "date_updated": "2026-12-18",
-     "is_new": false,
-     "link": "https://doi.org/10.64898/2026.12.11.773185",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 60,
-     "score_original": {
-      "sales": "15",
-      "collab": "60",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000677"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-014",
-       "name": "Spatial Foraging Platform (SFP)",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
-      },
-      {
-       "product_id": "PRD-034",
-       "name": "Engineering and prototyping services",
-       "store_url": null,
-       "github_url": null
-      }
-     ],
-     "people": [
-      {
-       "name": "Maciej M. Jankowski",
-       "institution": "Gdańsk University of Technology (BioTechMed Center, Multimedia Systems Dept.) and University of Gdańsk, Poland",
-       "atlas_id": "ATL-000677",
-       "role_note": "last/corresponding author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "Yes",
-      "doi": "10.64898/2026.12.11.773185",
-      "facts": "Facts (bioRxiv abstract, CC-BY; full text fetch got HTTP 429, not read): automated operant paradigm for ordered, spatially distributed instrumental actions in rats; open-field arena with nine equally spaced floor buttons (3x3) activated by a fraction of body weight and one reward-dispensing area; task control, reward delivery and sensory feedback automated via PC + microcontroller (floor switches, reward dispenser, speaker, 64-LED array); adjustable spatial layout, sequence length, cues, timing, reward size; designed for chronic electrophysiology and DBS compatibility; hundreds of trials per session supported; validated with a subcutaneous scopolamine dose-response; analytical framework from response sequences, error types, response timing and video tracking. Described by authors as open-source and low-cost.",
-      "inferences": "My inferences, not stated by the authors: the low-cost, open-source, ephys-compatible design suggests the lab sees conventional operant chambers as poorly suited to spatially distributed sequence tasks (inferred only, +5 scalable-equipment bonus). Strong topical overlap with the Hub Spatial Foraging Platform (SFP; programmable foraging floor, in development) — possible shared validation methods or design exchange. Lab builds its own hardware, so this counts toward collaboration, not sales; no purchasing intent assumed. Throughput/number of arenas not stated in the abstract.",
-      "product_matches_raw": "Spatial Foraging Platform (SFP); Engineering and prototyping services",
-      "recommended_action": "Human review as an SFP-adjacent open-hardware collaboration peer (spatial sequence / foraging tasks). No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Scalable-equipment priority: +5 (inferred). Abstract only (CC-BY preprint; bioRxiv full text fetch got HTTP 429). Sales 15 = fit5/recurring0/organism5/access0/gap5 (0+5 bonus). Collab 60 = instrumentation25/gap15 (10+5 bonus)/topic15/proximity0/openness5. SFP is in development (collaboration only, not a sales match). Lab builds its own open hardware -> collaboration not sales. Not WashU; not in Outreach Log; no existing-relationship overlap. Co-authors include Shane M. O'Mara (Trinity College Dublin) and John P. Aggleton (Cardiff). Key investigator not in Atlas (ORCID 0000-0001-9589-3929 / OpenAlex A5055191807); REQ-OPP-OPP-078 filed.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-17"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 43,
-      "record_id": "OPP-078"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
