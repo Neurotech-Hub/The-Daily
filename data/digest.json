@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-23T03:26:15-06:00",
+ "generated_at": "2026-12-24T03:24:15-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-23",
+ "edition_date": "2026-12-24",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -17,7 +17,7 @@
   {
    "key": "news",
    "title": "News",
-   "count": 6
+   "count": 8
   },
   {
    "key": "opportunity",
@@ -51,17 +51,109 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-23T02:10:00-06:00",
+   "last_refreshed": "2026-12-24T02:12:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Added NN-20261223-001 (Sonosilicon Series A1/A2, several hundred million RMB, ultrasound-on-chip incl. ultrasound BCI; 38), NN-20261223-002 (Neurotech, LLC donates 212,186-hour ambulatory EEG dataset to BDSP; 40), NN-20261223-003 (Quanyu Intelligence OmniEEG 0.1 open EEG foundation model, released Dec 21; 42; single secondary source). 42 candidates, 10 duplicates skipped, rest stale/minor/off-scope/features/research; Musk's Dec 22 Blindsight 'ready, awaiting FDA' post rejected as a repeated status claim. 0 failures. No scores >= 90. Sources unchanged.",
-   "next_run": "2026-12-24 02:00 CT",
-   "rows_added_last_run": 3,
-   "new_items_count": 3,
+   "last_run_note": "Added NN-20261224-001 (Neuralink first LINK Pivotal Study implant, ALS, University of Miami; 60) and NN-20261224-002 (NeuroXess motor BCI enables exoskeleton-assisted walking in tetraplegic participant, >10,000 h in vivo; 46). 40 candidates, 10 duplicates skipped, rest stale/minor/off-scope/features/research. 0 failures (some wires/trade sites 403 or timed out; covered via alternate sources). No scores >= 90. Run_Log row appended. Sources unchanged.",
+   "next_run": "2026-12-25 02:00 CT",
+   "rows_added_last_run": 2,
+   "new_items_count": 2,
    "no_new_items": false,
-   "visible_count": 6,
+   "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261224-001",
+     "visibility": "internal",
+     "title": "Neuralink implants the first participant in its LINK Pivotal Study, an ALS-focused trial of its BCI for computer control, in surgery at the University of Miami Miller School of Medicine / The Miami Project",
+     "summary": "On Dec 23, 2026, Neuralink said the first participant in its LINK Pivotal Study had received a Neuralink implant, in a procedure performed by surgeons at The Miami Project to Cure Paralysis and the Department of Neurological Surgery at the University of Miami Miller School of Medicine, which had completed 10 earlier Neuralink implantations in the company's early feasibility studies. The study (NCT07990801) is aimed at people with ALS and explores how thought-based computer control can help restore independence.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-23",
+     "date_discovered": "2026-12-24T02:12-06:00",
+     "date_updated": "2026-12-24T02:12-06:00",
+     "is_new": true,
+     "link": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 60,
+     "score_original": {
+      "value": "60",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Neuralink (company updates; also NeuraBC and Chinese media)",
+      "hub_relevance": "The first pivotal-trial implant moves the leading US implantable BCI from feasibility into the registrational stage that supports a marketing application, a field-level milestone for tracking BCI commercialization; industry context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Company announcement (pivotal trial milestone)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 221,
+      "record_id": "NN-20261224-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261224-002",
+     "visibility": "internal",
+     "title": "NeuroXess (脑虎科技) reports that the first participant with high-level tetraplegia implanted with its fully implanted, fully wireless motor BCI can independently control both legs to walk with an exoskeleton, with the implant working for more than 10,000 hours over 400+ days",
+     "summary": "On Dec 24, 2026, Shanghai-based NeuroXess (脑虎科技) disclosed clinical progress for its fully implanted, fully wireless motor brain-computer interface: its first participant, implanted on Oct 30, 2025 after a C3 spinal cord injury, has had the device working for more than 400 days and over 10,000 hours with no adverse events, and can now use decoded left-leg, right-leg and rest intentions to drive an exoskeleton for alternating steps and continuous assisted walking. The company reports 90% average decoding accuracy for leg-movement intention over four weeks after a single calibration and says its motor and speech BCI registration trials are under way (company-reported figures).",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-24",
+     "date_discovered": "2026-12-24T02:12-06:00",
+     "date_updated": "2026-12-24T02:12-06:00",
+     "is_new": true,
+     "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1236012",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 46,
+     "score_original": {
+      "value": "46",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Wen Wei Po (文汇报) via Shanghai Observer (上观新闻); also Guandian, Jiemian and Securities Daily",
+      "hub_relevance": "A long-term safety and lower-limb control milestone for a Chinese fully implanted wireless BCI now in registration trials adds to the clinical track record of implantable neural interfaces; industry context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "News report (company clinical milestone; company-reported data)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 222,
+      "record_id": "NN-20261224-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261223-003",
@@ -73,7 +165,7 @@
      "date_published": "2026-12-21",
      "date_discovered": "2026-12-23T02:08-06:00",
      "date_updated": "2026-12-23T02:08-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.qudong.com/article/532401.html",
      "secondary_links": [],
      "confidence": null,
@@ -119,7 +211,7 @@
      "date_published": "2026-12-22",
      "date_discovered": "2026-12-23T02:08-06:00",
      "date_updated": "2026-12-23T02:08-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.neurotecheeg.com/news-resources/neurotech-donates-the-worlds-largest-publicly-available-ambulatory-eeg-dataset/46378",
      "secondary_links": [],
      "confidence": null,
@@ -165,7 +257,7 @@
      "date_published": "2026-12-23",
      "date_discovered": "2026-12-23T02:08-06:00",
      "date_updated": "2026-12-23T02:08-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.guandian.hk/article/20261223/10105787.html",
      "secondary_links": [],
      "confidence": null,
@@ -345,17 +437,101 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-23T02:03:00-06:00",
-   "last_run_status": "partial",
-   "last_run_note": "Window 2026-12-16..2026-12-23. OpenAlex (16 Atlas batches 634 IDs + 16 topics, 180 works, 0 err), Europe PMC (24 ORCID batches 598 ORCIDs + 8 topics, 19 works, 0 err), Crossref (8 topics, 75 works, 5/8 err after 2 retries: 429/400 -> logged partial, overlap window will catch up). 258 merged unique screened, 5 dupes held, 249 unique new reviewed (42 Atlas-matched), 12 read in detail, 3 CC-licensed full texts read. Backfilled 1 resolved Atlas ID: OPP-085 -> ATL-000684 (Relationship already present). Added 2 rows: OPP-086 (Christopher J. Gregg, Univ. of Utah, bioRxiv CC-BY-ND mouse naturalistic foraging; S57/C74 high, +10 stated bonus -> priority note to Hub - Director) and OPP-087 (Chi Wang Ip, Univ. Würzburg, npj Parkinson's Dis CC-BY mouse treadmill training; S69/C50 high, +10 stated bonus). Filed 2 Atlas Resolution Requests (REQ-OPP-OPP-086, REQ-OPP-OPP-087). 0 pending evaluations; 0 Brestoff/Dougherty hits; 4 Outreach Log overlaps skipped (Bee, Barber, Ward, Buchholz).",
-   "next_run": "Thu Dec 24, 2026 ~02:00 CT",
-   "rows_added_last_run": 2,
-   "new_items_count": 2,
+   "last_refreshed": "2026-12-24T02:02:00-06:00",
+   "last_run_status": "ok",
+   "last_run_note": "Window 2026-12-17..2026-12-24: OpenAlex 172 (16 Atlas batches + 16 topics, 0 err), Europe PMC 51 (0 err), Crossref 160 (0 err); 355 unified, 5 deduped, 0 existing-relationship hits, 6 Outreach Log overlaps excluded. Added OPP-088 (Rocío Gómez-Pastor, Univ. of Minnesota, bioRxiv 10.64898/2026.12.17.774926, Sales 56 / Collab 59, high; FED4/FED3/BEAM3; REQ-OPP-OPP-088 filed). Backfilled Atlas IDs on OPP-086 (ATL-000685) and OPP-087 (ATL-000686); Relationships already present (0 added). Pending evaluations: 0 open. No leads >=70.",
+   "next_run": "2026-12-25 ~02:00 CT",
+   "rows_added_last_run": 1,
+   "new_items_count": 1,
    "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-088",
+     "visibility": "internal",
+     "title": "White matter-like astrocytes in the dorsomedial striatum regulate neuropathology and motivated behaviors in a mouse model of Huntington’s disease",
+     "summary": "Scalable home-cage operant feeding/motivation devices and continuous home-cage activity monitoring to assess progressive-ratio motivation and spontaneous engagement in aged Huntington's disease mice without daily light-phase chamber transfers or prolonged food restriction.",
+     "category": "Research Lead",
+     "subcategory": "Scientific research collaboration / existing product sales (home-cage operant motivation & longitudinal activity monitoring)",
+     "date_published": "2026-12-18",
+     "date_discovered": "2026-12-24",
+     "date_updated": "2026-12-24",
+     "is_new": true,
+     "link": "https://doi.org/10.64898/2026.12.17.774926",
+     "secondary_links": [],
+     "confidence": "high",
+     "score": 59,
+     "score_original": {
+      "sales": "56",
+      "collab": "59",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000687"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-015",
+       "name": "FED4 (Feeding Experimentation Device 4)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED4"
+      },
+      {
+       "product_id": "PRD-035",
+       "name": "FED3 (Feeding Experimentation Device 3)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED3"
+      }
+     ],
+     "people": [
+      {
+       "name": "Rocío Gómez-Pastor",
+       "institution": "University of Minnesota Medical School",
+       "atlas_id": "ATL-000687",
+       "role_note": "last/corresponding author"
+      },
+      {
+       "name": "Abbygail Michel & Taylor G. Brown",
+       "institution": "University of Minnesota Medical School",
+       "atlas_id": null,
+       "role_note": "co-first authors"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "Yes",
+      "doi": "10.64898/2026.12.17.774926",
+      "facts": "Verified from CC-BY-NC-ND 4.0 bioRxiv preprint full text (posted 2026-12-18): Aged heterozygous zQ175 knock-in Huntington's disease mice (16–20 months, balanced males and females; behavioral group sizes n=6–9) underwent a battery of behavioral assays: Progressive Ratio (PR) operant testing in commercial Lafayette Instrument Company touchscreen operant chambers (ABETII software), requiring food restriction to 85–90% free-feeding weight, 3-day home-cage reward acclimation (50% Strawberry Ensure), and daily 1-hour light-phase sessions across initial touch, FR1, FR2, FR3, FR5, and PR (+4 increment) schedules with 70% ethanol cleaning between mice; plus 30-min Open Field, 30-min Marble Burying, 15-min Light-Dark Box, and 10+5-min Y-Maze (all tracked via Stoelting ANY-maze), and manual overnight Burrowing (tubes weighed at 2 h and next morning). No explicit equipment limitation is stated by the authors in Discussion.",
+      "inferences": "My inferences, not stated by the authors: Running multi-stage FR/PR operant motivation assays in aged (16–20 mo) HD mice via daily 1-hour light-phase transfers into commercial Lafayette touchscreen chambers under 85–90% food restriction is labor-intensive, constrains throughput (n=6–9/group), and samples behavior outside the active dark phase, while short 30-min daytime open-field tests miss circadian/spontaneous activity patterns. FED4 (Feeding Experimentation Device 4; PRD-015, In development) and FED3 (Feeding Experimentation Device 3; PRD-035, Supported) directly enable automated home-cage FR/PR operant motivation testing in the dark phase (collaboration-only, not for sale), while Body Event Analysis Module 3 (BEAM3; PRD-002, $249, Available) adds low-cost continuous home-cage spontaneous activity monitoring across aged cohorts. No purchasing intent is stated by the authors.",
+      "product_matches_raw": "FED4 (Feeding Experimentation Device 4); FED3 (Feeding Experimentation Device 3); Body Event Analysis Module 3 (BEAM3)",
+      "recommended_action": "Human review for potential FED4/FED3 home-cage progressive-ratio operant motivation collaboration and BEAM3 continuous home-cage activity sales lead in aged HD mouse cohorts. PI not in Atlas -> REQ-OPP-OPP-088 filed; not in Outreach Log. No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +5 (inferred). Full text read (bioRxiv CC-BY-NC-ND 4.0). Collab 59 = instrumentation12/gap11 (6+5 inferred bonus)/topic22/proximity6/openness8. Sales 56 = fit14/recurring10/organism15/access8/gap9 (4+5 inferred bonus for BEAM3 continuous home-cage activity; FED4/FED3 count toward collaboration only, not sales). Active US R1 Midwest mouse behavioral neuroscience lab (Univ. of Minnesota); not in Outreach Log; no existing-relationship overlap. Key PI Rocío Gómez-Pastor (ORCID 0000-0003-1136-5462; OpenAlex A5045386799) not in Atlas -> REQ-OPP-OPP-088 filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-24"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 53,
+      "record_id": "OPP-088"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-086",
@@ -366,8 +542,8 @@
      "subcategory": "Scientific research collaboration / existing product sales (naturalistic foraging & longitudinal home-cage monitoring)",
      "date_published": "2026-12-19",
      "date_discovered": "2026-12-23",
-     "date_updated": "2026-12-23",
-     "is_new": true,
+     "date_updated": "2026-12-24",
+     "is_new": false,
      "link": "https://doi.org/10.64898/2026.12.12.773570",
      "secondary_links": [],
      "confidence": "high",
@@ -456,8 +632,8 @@
      "subcategory": "Existing product sales / scientific research collaboration (voluntary vs. forced exercise & home-cage motor monitoring)",
      "date_published": "2026-12-21",
      "date_discovered": "2026-12-23",
-     "date_updated": "2026-12-23",
-     "is_new": true,
+     "date_updated": "2026-12-24",
+     "is_new": false,
      "link": "https://doi.org/10.1038/s41531-026-01670-8",
      "secondary_links": [],
      "confidence": "high",
@@ -941,90 +1117,6 @@
       "tab": "Opportunities",
       "row": 45,
       "record_id": "OPP-080"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-081",
-     "visibility": "internal",
-     "title": "Modeling high-fat diet-induced neuroinflammation and cognitive impairment in Diversity Outbred mice",
-     "summary": "Individual-animal identification and longer-duration home-cage behavioral monitoring in group-housed mice; authors explicitly noted that camera-based automated discrimination without ear tags is less reliable, forcing cage-averaged 10-min bins over a 3-day window.",
-     "category": "Research Lead",
-     "subcategory": "Scientific research collaboration (group-housed home-cage phenotyping; individual-level proximity/activity tracking)",
-     "date_published": "2026-12-16",
-     "date_discovered": "2026-12-20",
-     "date_updated": "2026-12-21",
-     "is_new": false,
-     "link": "https://doi.org/10.3389/fnmol.2026.2029550",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 55,
-     "score_original": {
-      "sales": "45",
-      "collab": "55",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000679"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-006",
-       "name": "Juxta Social Proximity Loggers (Gen5)",
-       "store_url": "https://neurotechhub.wustl.edu/items/juxta-social-proximity-loggers/",
-       "github_url": "https://github.com/Neurotech-Hub/Juxta5-nRF"
-      },
-      {
-       "product_id": "PRD-010",
-       "name": "Hublink",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
-      }
-     ],
-     "people": [
-      {
-       "name": "Sarah E. Elzinga",
-       "institution": "Michigan State University (with Michigan Mouse Metabolic Phenotyping Core, MMPC-Live)",
-       "atlas_id": "ATL-000679",
-       "role_note": "last/corresponding author"
-      },
-      {
-       "name": "Jordan E. Kreger",
-       "institution": "Michigan State University (with Michigan Mouse Metabolic Phenotyping Core, MMPC-Live)",
-       "atlas_id": null,
-       "role_note": "first author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "No",
-      "doi": "10.3389/fnmol.2026.2029550",
-      "facts": "Verified from CC-BY full text (Front Mol Neurosci, 2026-12-16): female Diversity Outbred mice (n=23 primary cohort, n=6 secondary) on 15-17 weeks high-fat vs standard diet, housed 1-4 littermates per cage. Continuous automated home-cage monitoring (HCM) ran for 3 days using Olden Labs DOME infrared camera lids (640x480, 10 fps, MOT tracker). Authors explicitly stated in Methods 2.7: 'Since automated animal discrimination without the use of ear tags can be less reliable, the averages of all animals within a cage across each 10-minute bin represent a single data point.' Single-housed cages were excluded from social analyses. Funded by NIH R00AG071667 (Elzinga) and Michigan Mouse Metabolic Phenotyping Core (MMPC-Live; U2CDK135066).",
-      "inferences": "My inferences, not stated by the authors: because the lab and MMPC-Live core already use camera-based HCM (Olden Labs DOME) and explicitly hit an individual-ID bottleneck in group-housed cages over a 3-day window, they are a stronger collaboration fit for wearable individual-level proximity/movement logging (Juxta Social Proximity Loggers (Gen5), collaboration-only while sales are on hold; Hublink) and a modest sales complement for lower-cost multi-week cage-level environmental/activity logging (BEAM3). No purchasing intent assumed.",
-      "product_matches_raw": "Juxta Social Proximity Loggers (Gen5); Hublink; Body Event Analysis Module 3 (BEAM3)",
-      "recommended_action": "Human review as a group-housed home-cage monitoring collaboration lead (MSU / MMPC-Live core; Juxta/Hublink individual-ID angle). Atlas resolution requested for Sarah E. Elzinga; not in Outreach Log. No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Scalable-equipment priority: +8 (stated) on Collab, +5 (stated) on Sales. Full text analyzed from CC-BY HTML. Sales 45 = fit12/recurring8/organism15/access5/gap5. Collab 55 = instr10/gap18 (10+8 stated bonus)/topic16/proximity5/open6. Juxta Gen5 is Not for sale (collab-only). Medium confidence.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-20"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 46,
-      "record_id": "OPP-081"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
