@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-24T03:24:15-06:00",
+ "generated_at": "2026-12-25T03:22:13-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-24",
+ "edition_date": "2026-12-25",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -17,7 +17,7 @@
   {
    "key": "news",
    "title": "News",
-   "count": 8
+   "count": 7
   },
   {
    "key": "opportunity",
@@ -51,17 +51,109 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-24T02:12:00-06:00",
+   "last_refreshed": "2026-12-25T02:11:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Added NN-20261224-001 (Neuralink first LINK Pivotal Study implant, ALS, University of Miami; 60) and NN-20261224-002 (NeuroXess motor BCI enables exoskeleton-assisted walking in tetraplegic participant, >10,000 h in vivo; 46). 40 candidates, 10 duplicates skipped, rest stale/minor/off-scope/features/research. 0 failures (some wires/trade sites 403 or timed out; covered via alternate sources). No scores >= 90. Run_Log row appended. Sources unchanged.",
-   "next_run": "2026-12-25 02:00 CT",
+   "last_run_note": "Added NN-20261225-001 (SiClink/曦涟科技 new financing round of over RMB 100M for invasive bidirectional BCI and neural-data infrastructure; 38) and NN-20261225-002 (BAAI releases and open-sources BrainToken cross-species multimodal neural-data encoder; 46). 38 candidates, 10 duplicates skipped, rest stale/regional-first/minor/off-scope/features/research/year-end lists. 0 failures (some wires/trade sites 403 or unauthorized; covered via alternate sources). No scores >= 90. Run_Log row appended. Sources unchanged.",
+   "next_run": "2026-12-26 02:00 CT",
    "rows_added_last_run": 2,
    "new_items_count": 2,
    "no_new_items": false,
-   "visible_count": 8,
+   "visible_count": 7,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261225-002",
+     "visibility": "internal",
+     "title": "Beijing Academy of Artificial Intelligence (BAAI, 智源研究院) releases and fully open-sources BrainToken, a cross-species, multimodal neural-data encoder that maps human, macaque and mouse neural and behavioral recordings into one discrete vocabulary",
+     "summary": "On Dec 25, 2026, the Beijing Academy of Artificial Intelligence (BAAI, 北京智源人工智能研究院) released and fully open-sourced BrainToken, described as the core encoder of its 'Wujie Brainμ' brain-science foundation model, which maps eight types of neural-activity and behavioral/physiological recordings from humans, macaques and mice into one shared discrete vocabulary. NetEase reports the models were built on about 1,000 public and partner datasets (about 86,000 individuals, 6.3 million neurons and 899,000 hours of recordings), that BrainToken-based models led 42 of 60 cross-species evaluations against 16 specialized reference models, and that BAAI also launched the BrainRosetta open data platform and a Brainμ-MCP tool service (figures are as reported by the releasing institute and media).",
+     "category": "Software & AI",
+     "subcategory": null,
+     "date_published": "2026-12-25",
+     "date_discovered": "2026-12-25T02:11-06:00",
+     "date_updated": "2026-12-25T02:11-06:00",
+     "is_new": true,
+     "link": "https://www.stcn.com/article/detail/4395642.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 46,
+     "score_original": {
+      "value": "46",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Securities Times / People's Finance News (证券时报·人民财讯); also NetEase Tech",
+      "hub_relevance": "An openly released cross-species encoder for neural and behavioral recordings, paired with an open data platform, is relevant context for neural-data analysis tooling, though benchmarks are institute-reported; industry/open-model context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Financial/tech media (research-institute open model release; institute-reported benchmarks; corroborated by NetEase Tech, Dec 25)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 224,
+      "record_id": "NN-20261225-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261225-001",
+     "visibility": "internal",
+     "title": "Shanghai invasive bidirectional BCI company SiClink (曦涟科技) completes a new financing round of over RMB 100 million, co-invested by Shenzhen Capital Group, Vision Knight Capital and others, with Hillhouse Venture Capital and Lanchi Ventures increasing their stakes",
+     "summary": "On Dec 25, 2026, Shanghai-based SiClink (曦涟科技), which develops invasive bidirectional brain-computer interfaces built on ultra-flexible neural electrodes, said it completed a new financing round of more than RMB 100 million. The round was co-invested by Shenzhen Capital Group, Vision Knight Capital (元璟资本), Orient Fortune Capital, Wuxi Venture Capital, Zhuopu Investment, Industrial Securities Investment and Zero2IPO Holdings, with existing investors Hillhouse Venture Capital and Lanchi Ventures adding to their stakes; NewTimeSpace lists it as an Angel+ round, and the company says it will keep building cross-species, cross-region invasive neural datasets and a closed loop from signal readout to stimulation.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-25",
+     "date_discovered": "2026-12-25T02:11-06:00",
+     "date_updated": "2026-12-25T02:11-06:00",
+     "is_new": true,
+     "link": "http://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiepr7209926.shtml",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 38,
+     "score_original": {
+      "value": "38",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "PEdaily (投资界) via Sina Finance; also NewTimeSpace and Dahe Cube",
+      "hub_relevance": "A nine-figure RMB round for an invasive bidirectional BCI and neural-data company adds to continued Chinese investment in implantable neural interfaces and neural datasets; industry context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Financial media (funding announcement; corroborated by NewTimeSpace and Dahe Cube, Dec 25)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 223,
+      "record_id": "NN-20261225-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261224-001",
@@ -73,7 +165,7 @@
      "date_published": "2026-12-23",
      "date_discovered": "2026-12-24T02:12-06:00",
      "date_updated": "2026-12-24T02:12-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
      "secondary_links": [],
      "confidence": null,
@@ -119,7 +211,7 @@
      "date_published": "2026-12-24",
      "date_discovered": "2026-12-24T02:12-06:00",
      "date_updated": "2026-12-24T02:12-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1236012",
      "secondary_links": [],
      "confidence": null,
@@ -291,144 +383,6 @@
       "record_id": "NN-20261223-001"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261222-001",
-     "visibility": "internal",
-     "title": "South Korea's 2027 Economic Policy Direction commits KRW 405.6 billion over 10 years to its 'Brain Link Initiative' to commercialize brain-computer interface technology by 2035",
-     "summary": "South Korea's Ministry of Finance and Economy presented its 2027 Economic Policy Direction at a Cabinet meeting on Dec 22, 2026, including the Brain Link Initiative, which aims to commercialize brain-computer interface (BCI) technology by 2035. Investment is set to begin at KRW 19.5 billion in the first year and total KRW 405.6 billion through 2036.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-22",
-     "date_discovered": "2026-12-22T02:09-06:00",
-     "date_updated": "2026-12-22T02:09-06:00",
-     "is_new": false,
-     "link": "https://www.mk.co.kr/en/economy/12240068",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 40,
-     "score_original": {
-      "value": "40",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Maeil Business Newspaper (MK, English edition; Yonhap report)",
-      "hub_relevance": "A national-level funding commitment to BCI commercialization adds to the global policy push behind neurotech; industry and policy context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Policy (national economic plan; financial media report of ministry announcement)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 215,
-      "record_id": "NN-20261222-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261222-002",
-     "visibility": "internal",
-     "title": "Zhejiang University-incubated brain world model startup Ranyuan Technology (燃元科技) announces early-stage financing of over RMB 300 million, with Ant Group leading the angel round",
-     "summary": "Ranyuan Technology (燃元科技, also rendered Runyoung/Burnyuan), incubated by Zhejiang University's College of Brain Science and Brain Medicine, announced on Dec 21, 2026 that it completed early-stage financing of over RMB 300 million at the end of November. The seed round was led by Legend Capital and the angel round by Ant Group, and the funds are planned for neural data collection, model R&D, and neuromodulation research and clinical translation of its 'brain world model' built on optogenetic intervention-response data.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-21",
-     "date_discovered": "2026-12-22T02:09-06:00",
-     "date_updated": "2026-12-22T02:09-06:00",
-     "is_new": false,
-     "link": "https://cj.sina.com.cn/articles/view/1644983660/620c756c02001zcjh",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 40,
-     "score_original": {
-      "value": "40",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Guandian (观点网) via Sina Finance; also 36Kr and NeuraBC",
-      "hub_relevance": "A large early-stage bet on causal neural-data and brain-model infrastructure signals continued investor interest in neural recording and neuromodulation platforms; industry context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Financial media (funding report; corroborated by 36Kr Dec 22 and NeuraBC Dec 22)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 216,
-      "record_id": "NN-20261222-002"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261222-003",
-     "visibility": "internal",
-     "title": "EEGX, a brain-computer interface data company incubated by the Peking University Changsha Institute for Computing and Digital Economy, completes an angel round of tens of millions of RMB; its EEG-X large model is deployed at 30+ hospitals",
-     "summary": "NeuraBC reported that on Dec 22, 2026, EEGX announced an angel funding round of tens of millions of RMB for R&D and industrialization of BCI data infrastructure and neural signal decoding. The company says its open-sourced EEG-X analysis model and its Class II-registered EEG-X01 processing software are used with more than 30 hospitals across 10 Chinese provinces, and it plans a general BCI data platform and API access.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-22",
-     "date_discovered": "2026-12-22T02:09-06:00",
-     "date_updated": "2026-12-22T02:09-06:00",
-     "is_new": false,
-     "link": "https://www.neurabc.com/eegx-completes-tens-of-millions-of-rmb-in-angel-funding-its-eeg-large-model-is-now-deployed-across-30-plus-hospitals/",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 26,
-     "score_original": {
-      "value": "26",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "NeuraBC (BCI news aggregator)",
-      "hub_relevance": "Funding for EEG data infrastructure and AI EEG analysis reflects demand for standardized neural-data pipelines; industry context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Industry news aggregator (single secondary source; company claims)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 217,
-      "record_id": "NN-20261222-003"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -437,10 +391,10 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-24T02:02:00-06:00",
+   "last_refreshed": "2026-12-25T02:04:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window 2026-12-17..2026-12-24: OpenAlex 172 (16 Atlas batches + 16 topics, 0 err), Europe PMC 51 (0 err), Crossref 160 (0 err); 355 unified, 5 deduped, 0 existing-relationship hits, 6 Outreach Log overlaps excluded. Added OPP-088 (Rocío Gómez-Pastor, Univ. of Minnesota, bioRxiv 10.64898/2026.12.17.774926, Sales 56 / Collab 59, high; FED4/FED3/BEAM3; REQ-OPP-OPP-088 filed). Backfilled Atlas IDs on OPP-086 (ATL-000685) and OPP-087 (ATL-000686); Relationships already present (0 added). Pending evaluations: 0 open. No leads >=70.",
-   "next_run": "2026-12-25 ~02:00 CT",
+   "last_run_note": "Window 2026-12-18..12-25. OpenAlex (16 Atlas batches, 637 IDs + 16 topics), Europe PMC (7 topics), and Crossref (4 topics) all ok (0 API errors). 323 unique works fetched (5 held sheet dupes, 2 prev-eval dupes, 1 existing-relationship hit skipped & logged: Jonathan Brestoff ATL-000142 on eLife 10.7554/elife.111657). Added OPP-089 (Chloé Guillaume & Elisa Galliano, Univ of Cambridge, PLOS ONE CC-BY open-source olfactometer; Sales 40 / Collab 68 high, +7 stated scalable-equipment bonus; CageOdor, Engineering and prototyping services). Backfilled OPP-088 Atlas ID -> ATL-000687 (Relationships row already present). Opened 2 Atlas Resolution Requests (REQ-OPP-OPP-089-1, REQ-OPP-OPP-089-2). 0 pending evaluations; no >=70 lead so no Director priority note sent.",
+   "next_run": "2026-12-26 ~02:00 CT",
    "rows_added_last_run": 1,
    "new_items_count": 1,
    "no_new_items": false,
@@ -448,6 +402,87 @@
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-089",
+     "visibility": "internal",
+     "title": "A low-cost and open-source olfactometer to precisely deliver single odours and odour mixtures",
+     "summary": "Modular, low-cost open-source olfactometer (~$2,000, Arduino Mega 2560, 4-to-16 channels) for rodent olfactory behavior and human psychophysics; authors note PCB integration and airflow/carry-over upgrades for scaling larger configurations.",
+     "category": "Research Lead",
+     "subcategory": "Custom engineering collaboration",
+     "date_published": "2026-12-22",
+     "date_discovered": "2026-12-25",
+     "date_updated": "2026-12-25",
+     "is_new": true,
+     "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364517",
+     "secondary_links": [
+      "https://doi.org/10.1371/journal.pone.0364517"
+     ],
+     "confidence": "high",
+     "score": 68,
+     "score_original": {
+      "sales": "40",
+      "collab": "68",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000688",
+      "ATL-000689"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-018",
+       "name": "CageOdor",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/CageOdor"
+      },
+      {
+       "product_id": "PRD-034",
+       "name": "Engineering and prototyping services",
+       "store_url": null,
+       "github_url": null
+      }
+     ],
+     "people": [
+      {
+       "name": "Chloé Guillaume & Elisa Galliano",
+       "institution": "University of Cambridge (Department of Physiology, Development and Neuroscience)",
+       "atlas_id": null,
+       "role_note": "last/corresponding authors"
+      },
+      {
+       "name": "Connor Doyle",
+       "institution": "University of Cambridge (Department of Physiology, Development and Neuroscience)",
+       "atlas_id": null,
+       "role_note": "first author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No",
+      "doi": "10.1371/journal.pone.0364517",
+      "facts": "Peer-reviewed PLOS ONE article (CC-BY 4.0) with protocols.io guide (10.17504/protocols.io.26g7rzwpqvwz/v1). Built an Arduino Mega 2560 R3 + valve driver board 4-module olfactometer (~£1500/€1700/$2000 ex-air/PC) and a 16-module version; validated with miniPID 200C and mouse olfactory habituation/dishabituation. Author-stated scalable-equipment points (+7 Collab bonus): commercial olfactometers are expensive and difficult to customize due to proprietary software; custom builds require assembly/verification effort; authors state transferring control electronics to PCBs could simplify wiring and assembly in larger configurations.",
+      "inferences": "Direct open-hardware parallel to the Hub's CageOdor project; potential design exchange, PCB standardization, or Hublink integration discussion. Lab builds its own open hardware, so collaboration rather than off-the-shelf sales; no purchasing intent stated.",
+      "product_matches_raw": "CageOdor; Engineering and prototyping services",
+      "recommended_action": "Monitor / human review: compare against Hub CageOdor design and decide whether to initiate an open-hardware design exchange with Guillaume/Galliano labs (no outreach without approval).",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +7 (stated). Author-stated cost/proprietary barrier in commercial olfactometers and PCB/wiring scaling trade-off in larger multi-channel builds; open-hardware builders counted toward collaboration only (no sales bonus).",
+      "bot_state": "New",
+      "analysis_date": "2026-12-25"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 54,
+      "record_id": "OPP-089"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-088",
@@ -458,8 +493,8 @@
      "subcategory": "Scientific research collaboration / existing product sales (home-cage operant motivation & longitudinal activity monitoring)",
      "date_published": "2026-12-18",
      "date_discovered": "2026-12-24",
-     "date_updated": "2026-12-24",
-     "is_new": true,
+     "date_updated": "2026-12-25",
+     "is_new": false,
      "link": "https://doi.org/10.64898/2026.12.17.774926",
      "secondary_links": [],
      "confidence": "high",
@@ -1033,90 +1068,6 @@
       "tab": "Opportunities",
       "row": 49,
       "record_id": "OPP-084"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-080",
-     "visibility": "internal",
-     "title": "Early life stress modulates behavioral sensitivity to alcohol and promotes escalation of alcohol drinking",
-     "summary": "Scalable, automated home-cage two-bottle liquid/lick logging and continuous locomotor monitoring for multi-week large-cohort mouse alcohol drinking protocols currently relying on singly housed manual daily graduated-cylinder readings and short video sessions.",
-     "category": "Research Lead",
-     "subcategory": "Existing product sales / scientific research collaboration (home-cage two-bottle alcohol drinking & locomotor monitoring)",
-     "date_published": "2026-12-17",
-     "date_discovered": "2026-12-20",
-     "date_updated": "2026-12-21",
-     "is_new": false,
-     "link": "https://doi.org/10.1038/s41398-026-04607-0",
-     "secondary_links": [],
-     "confidence": "high",
-     "score": 75,
-     "score_original": {
-      "sales": "75",
-      "collab": "55",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000678"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-007",
-       "name": "FlightCap Lick and Liquid Sensor",
-       "store_url": "https://neurotechhub.wustl.edu/items/flightcap-lick-and-liquid-sensor/",
-       "github_url": "https://github.com/Neurotech-Hub/FlightCap"
-      },
-      {
-       "product_id": "PRD-009",
-       "name": "Two-bottle Sipper Hub",
-       "store_url": "https://neurotechhub.wustl.edu/items/two-bottle-sipper-hub/",
-       "github_url": null
-      }
-     ],
-     "people": [
-      {
-       "name": "William J. Giardino",
-       "institution": "Stanford Medicine / Stanford University (Dept. of Psychiatry and Behavioral Sciences)",
-       "atlas_id": "ATL-000678",
-       "role_note": "last/corresponding author"
-      },
-      {
-       "name": "Allison R. Morningstar",
-       "institution": "Stanford Medicine / Stanford University (Dept. of Psychiatry and Behavioral Sciences)",
-       "atlas_id": null,
-       "role_note": "first author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "No",
-      "doi": "10.1038/s41398-026-04607-0",
-      "facts": "Verified from CC-BY-NC-ND full text (Translational Psychiatry, 2026-12-17): adult C57BL/6J-background CRF-Cre+/- mice (male & female) underwent 8-week two-bottle choice intermittent access (2BC-IA) and 4-week limited-access drinking in the dark (2BC-LA) plus sucrose preference. Mice were singly housed in standard static cages with two 25 mL graduated cylinders fitted with sippers; fluid levels and food weights were recorded daily at ON/OFF times. Maternal behaviors were hand-scored in BORIS; ethanol locomotor stimulation was video-recorded in 20-min sessions in empty static cages (ezTrack). Authors explicitly noted logistical constraints with their large cohort of alcohol-tested mice (preventing blood alcohol concentration sampling). Funded by NIH/NIAAA R01 AA032549, R00 AA025677, F31 AA031630, Stanford Wu Tsai/NeuroChoice.",
-      "inferences": "My inferences, not stated by the authors: 8-week manual daily ON/OFF readings of two 25 mL graduated cylinders across large cohorts plus BORIS hand-scoring represent a labor- and resolution-intensive scalability bottleneck; continuous per-lick and mL-level home-cage logging (Two-bottle Sipper Hub, FlightCap Lick and Liquid Sensor) and continuous home-cage activity logging (BEAM3) could reduce manual labor and capture drinking microstructure. No purchasing intent assumed.",
-      "product_matches_raw": "Two-bottle Sipper Hub; FlightCap Lick and Liquid Sensor; Body Event Analysis Module 3 (BEAM3)",
-      "recommended_action": "Human review for potential Two-bottle Sipper Hub, FlightCap Lick and Liquid Sensor, and BEAM3 sales lead (NIH R01-funded Stanford AUD lab). Atlas resolution requested for William J. Giardino; not in Outreach Log. No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Scalable-equipment priority: +5 (inferred). Full text analyzed from CC-BY-NC-ND PDF. Sales 75 = fit28/recurring14/organism15/access8/gap10 (5+5 inferred bonus). Collab 55 = instr12/gap17 (12+5 inferred bonus)/topic16/proximity5/open5. High confidence.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-20"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 45,
-      "record_id": "OPP-080"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
