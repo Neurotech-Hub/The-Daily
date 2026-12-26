@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-25T03:22:13-06:00",
+ "generated_at": "2026-12-26T03:21:18-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-25",
+ "edition_date": "2026-12-26",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -17,7 +17,7 @@
   {
    "key": "news",
    "title": "News",
-   "count": 7
+   "count": 4
   },
   {
    "key": "opportunity",
@@ -51,14 +51,14 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-25T02:11:00-06:00",
+   "last_refreshed": "2026-12-26T02:15:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Added NN-20261225-001 (SiClink/曦涟科技 new financing round of over RMB 100M for invasive bidirectional BCI and neural-data infrastructure; 38) and NN-20261225-002 (BAAI releases and open-sources BrainToken cross-species multimodal neural-data encoder; 46). 38 candidates, 10 duplicates skipped, rest stale/regional-first/minor/off-scope/features/research/year-end lists. 0 failures (some wires/trade sites 403 or unauthorized; covered via alternate sources). No scores >= 90. Run_Log row appended. Sources unchanged.",
-   "next_run": "2026-12-26 02:00 CT",
-   "rows_added_last_run": 2,
-   "new_items_count": 2,
-   "no_new_items": false,
-   "visible_count": 7,
+   "last_run_note": "0 new items added (Saturday post-Christmas light volume). 36 candidates reviewed, 12 duplicates skipped, rest minor/stale/regional-first/features/year-end lists/research; deferred 1 unverified CWW Dec 25 China telecom BCI standard headline from Google News ZH RSS for next-run corroboration. 0 blocking failures (reccy Cortex 429, NeuroTechGuide timed out; covered via Google News EN/ZH RSS, web search, NeuraBC RSS, InsideBCI, MedTech Dive RSS, PR Newswire Health RSS, X). No scores >= 90. Run_Log row appended. Sources unchanged.",
+   "next_run": "2026-12-27 02:00 CT",
+   "rows_added_last_run": 0,
+   "new_items_count": 0,
+   "no_new_items": true,
+   "visible_count": 4,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
@@ -73,7 +73,7 @@
      "date_published": "2026-12-25",
      "date_discovered": "2026-12-25T02:11-06:00",
      "date_updated": "2026-12-25T02:11-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.stcn.com/article/detail/4395642.html",
      "secondary_links": [],
      "confidence": null,
@@ -119,7 +119,7 @@
      "date_published": "2026-12-25",
      "date_discovered": "2026-12-25T02:11-06:00",
      "date_updated": "2026-12-25T02:11-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "http://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiepr7209926.shtml",
      "secondary_links": [],
      "confidence": null,
@@ -245,144 +245,6 @@
       "record_id": "NN-20261224-002"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261223-003",
-     "visibility": "internal",
-     "title": "Shenzhen startup Quanyu Intelligence (全域智能) comes out of stealth and releases OmniEEG 0.1, an open EEG foundation model pretrained on about 91,000 hours of unlabeled EEG that it says ranks first on the NeuralBench and OmniEEG-Bench benchmarks",
-     "summary": "On Dec 21, 2026, Shenzhen-based Quanyu Intelligence (全域智能科技) came out of stealth and released OmniEEG 0.1, an EEG foundation model pretrained on about 91,000 hours of unlabeled EEG across 830 dataset entries. The company says it ranked first by average task rank on the NeuralBench and OmniEEG-Bench benchmarks and was validated on six EEG tasks including seizure monitoring and sleep staging.",
-     "category": "Software & AI",
-     "subcategory": null,
-     "date_published": "2026-12-21",
-     "date_discovered": "2026-12-23T02:08-06:00",
-     "date_updated": "2026-12-23T02:08-06:00",
-     "is_new": false,
-     "link": "https://www.qudong.com/article/532401.html",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 42,
-     "score_original": {
-      "value": "42",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Qudong China (驱动中国; company-reported)",
-      "hub_relevance": "An open EEG foundation model pitched as a shared decoding base for device makers and researchers is relevant to EEG analysis tooling, though benchmarks are company-reported; industry context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Tech media (company model release; company-reported benchmarks; single secondary source)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 220,
-      "record_id": "NN-20261223-003"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261223-002",
-     "visibility": "internal",
-     "title": "Neurotech, LLC donates what it calls the world's largest publicly available ambulatory EEG dataset (212,186 hours from 4,914 patients) to the Brain Data Science Platform (BDSP), available to credentialed researchers under a data use agreement",
-     "summary": "On Dec 22, 2026, clinical EEG services provider Neurotech, LLC announced it is donating 212,186 hours of clinical ambulatory EEG (23,607 daily segments from 4,914 patients, 10.2 TB, with technologist annotations and seizure, spike and sharp-wave markers) through the Brain Data Science Platform managed by Stanford Medicine's Clinical Data Animation Center. The data are available to credentialed researchers under a data use agreement.",
-     "category": "Software & AI",
-     "subcategory": null,
-     "date_published": "2026-12-22",
-     "date_discovered": "2026-12-23T02:08-06:00",
-     "date_updated": "2026-12-23T02:08-06:00",
-     "is_new": false,
-     "link": "https://www.neurotecheeg.com/news-resources/neurotech-donates-the-worlds-largest-publicly-available-ambulatory-eeg-dataset/46378",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 40,
-     "score_original": {
-      "value": "40",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Neurotech, LLC (company newsroom)",
-      "hub_relevance": "A large annotated clinical EEG corpus for AI and seizure-detection work adds to open neural-data resources, though access requires credentials and a data use agreement; industry/data context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Company announcement (dataset release)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 219,
-      "record_id": "NN-20261223-002"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261223-001",
-     "visibility": "internal",
-     "title": "Ultrasound-on-chip company Sonosilicon (荷声科技) announces back-to-back Series A1 and A2 rounds totaling several hundred million RMB, led by Qiming Venture Partners and Geely Capital, to advance its medical, wearable and ultrasound brain-computer interface lines",
-     "summary": "On Dec 23, 2026, Hangzhou-based ultrasound-on-chip company Sonosilicon (荷声科技) said it completed Series A1 (led by Qiming Venture Partners) and Series A2 (led by Geely Capital) rounds totaling several hundred million RMB. The funds will go to its eMUTrix PMUT-on-CMOS platform and its medical, wearable and brain-computer interface lines; the company released CereSona 1.0, a chip for 2D-array functional-ultrasound BCI, in January and is doing preclinical work with Peking University, Tsinghua, ETH Zurich and Erasmus MC.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-23",
-     "date_discovered": "2026-12-23T02:08-06:00",
-     "date_updated": "2026-12-23T02:08-06:00",
-     "is_new": false,
-     "link": "https://www.guandian.hk/article/20261223/10105787.html",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 38,
-     "score_original": {
-      "value": "38",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Guandian (观点网, Hong Kong); also 36Kr (exclusive) and NeuraBC",
-      "hub_relevance": "Funding for ultrasound-on-chip components aimed partly at functional-ultrasound BCIs adds to investment in ultrasound neural interfaces; industry context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Financial media (funding announcement; corroborated by 36Kr Dec 23 and NeuraBC Dec 23)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 218,
-      "record_id": "NN-20261223-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -391,17 +253,213 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-25T02:04:00-06:00",
+   "last_refreshed": "2026-12-26T02:02:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window 2026-12-18..12-25. OpenAlex (16 Atlas batches, 637 IDs + 16 topics), Europe PMC (7 topics), and Crossref (4 topics) all ok (0 API errors). 323 unique works fetched (5 held sheet dupes, 2 prev-eval dupes, 1 existing-relationship hit skipped & logged: Jonathan Brestoff ATL-000142 on eLife 10.7554/elife.111657). Added OPP-089 (Chloé Guillaume & Elisa Galliano, Univ of Cambridge, PLOS ONE CC-BY open-source olfactometer; Sales 40 / Collab 68 high, +7 stated scalable-equipment bonus; CageOdor, Engineering and prototyping services). Backfilled OPP-088 Atlas ID -> ATL-000687 (Relationships row already present). Opened 2 Atlas Resolution Requests (REQ-OPP-OPP-089-1, REQ-OPP-OPP-089-2). 0 pending evaluations; no >=70 lead so no Director priority note sent.",
-   "next_run": "2026-12-26 ~02:00 CT",
-   "rows_added_last_run": 1,
-   "new_items_count": 1,
+   "last_run_note": "Window 2026-12-19..2026-12-26. OpenAlex (16 Atlas batches, 639 confirmed IDs + 16 topics), Europe PMC (7 topics), and Crossref (4 topics) all ok (0 API errors). 365 unique works fetched (3 held sheet dupes, 1 existing-relationship hit skipped & logged: Joseph D. Dougherty ATL-000151 on eLife 10.7554/elife.111657.2.sa0, 7 Outreach Log overlaps excluded, 354 fresh screened, 54 hw/behav candidates, 11 shortlisted, 3 CC-BY full texts read). Backfilled OPP-089 Atlas IDs -> ATL-000688; ATL-000689 (Relationships rows already present). Added 2 rows: OPP-090 (Cristiani Folharini Bortolatto, UFPel Brazil, EJN CC-BY mouse circadian overeating & 2-bottle sucrose; Sales 59 / Collab 48 high, +5 inferred bonus; REQ-OPP-OPP-090 filed) and OPP-091 (Aleksandra Rašić-Marković, Univ. of Belgrade, IJMS CC-BY rat forced treadmill; Sales 58 / Collab 44 high, +8 stated bonus; REQ-OPP-OPP-091 filed). 0 pending evaluations; no >=70 lead so no Director priority note sent.",
+   "next_run": "Sun Dec 27, 2026 ~02:00 CT",
+   "rows_added_last_run": 2,
+   "new_items_count": 2,
    "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-090",
+     "visibility": "internal",
+     "title": "A Short-Term Model of Comorbid Overeating and Depressive-Like Behavior in C57BL/6J Mice, With a Focus on Males",
+     "summary": "Automated home-cage two-bottle sucrose/water monitoring, continuous circadian locomotor logging, and scheduled feeding devices to replace manual 3x/day weighing across single-housed cohorts.",
+     "category": "Research Lead",
+     "subcategory": "Existing product sales / scientific research collaboration (home-cage feeding, two-bottle sucrose intake & circadian monitoring)",
+     "date_published": "2026-12-23",
+     "date_discovered": "2026-12-26",
+     "date_updated": "2026-12-26",
+     "is_new": true,
+     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13899268/",
+     "secondary_links": [
+      "https://doi.org/10.1111/ejn.70795"
+     ],
+     "confidence": "high",
+     "score": 59,
+     "score_original": {
+      "sales": "59",
+      "collab": "48",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000690"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-007",
+       "name": "FlightCap Lick and Liquid Sensor",
+       "store_url": "https://neurotechhub.wustl.edu/items/flightcap-lick-and-liquid-sensor/",
+       "github_url": "https://github.com/Neurotech-Hub/FlightCap"
+      },
+      {
+       "product_id": "PRD-009",
+       "name": "Two-bottle Sipper Hub",
+       "store_url": "https://neurotechhub.wustl.edu/items/two-bottle-sipper-hub/",
+       "github_url": null
+      },
+      {
+       "product_id": "PRD-015",
+       "name": "FED4 (Feeding Experimentation Device 4)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED4"
+      },
+      {
+       "product_id": "PRD-035",
+       "name": "FED3 (Feeding Experimentation Device 3)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED3"
+      }
+     ],
+     "people": [
+      {
+       "name": "Cristiani Folharini Bortolatto",
+       "institution": "Universidade Federal de Pelotas (UFPel), Brazil",
+       "atlas_id": "ATL-000690",
+       "role_note": "last/corresponding author"
+      },
+      {
+       "name": "César Augusto Brüning",
+       "institution": "Universidade Federal de Pelotas (UFPel), Brazil",
+       "atlas_id": null,
+       "role_note": "co-corresponding author"
+      },
+      {
+       "name": "Mariana Parron Paim",
+       "institution": "Universidade Federal de Pelotas (UFPel), Brazil",
+       "atlas_id": null,
+       "role_note": "first author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No",
+      "doi": "10.1111/ejn.70795",
+      "facts": "Peer-reviewed European Journal of Neuroscience article (CC-BY 4.0; full text read via PMC13899268). N=44 male C57BL/6J mice across 6 groups (n=7-8/group) in a 4-day habituation + 10-day overeating/circadian entrainment protocol (16h or 20h fasting with/without 10% sucrose). All 44 mice were individually housed ('solitary confinement') in polycarbonate cages throughout the study. Water and 10% sucrose were delivered via two separate bottles whose positions were manually alternated every morning; pelleted chow, water, and sucrose were manually weighed three times daily (08:00, 12:00, 16:00). Author-stated limitations were behavioral test design (no second anxiety test; EPMT, OFT, and TST run on a single day causing potential stress), not hardware.",
+      "inferences": "My inferences, not stated by the authors: Scalable-equipment priority +5 (inferred) — single-housing 44 mice and manually weighing chow and two liquid bottles 3x/day captures only coarse 4-8h totals without per-bout feeding/drinking timestamps, lick microstructure, or continuous circadian activity tracking. Two-bottle Sipper Hub ($29, Available), FlightCap Lick and Liquid Sensor ($99, Pre-order), and BEAM3 ($249, Available) could automate two-bottle sucrose/water and home-cage activity logging; FED4 (In development) and FED3 (Supported) fit scheduled fasting/refeeding circadian studies for collaboration only (not sales). No purchasing intent stated.",
+      "product_matches_raw": "Two-bottle Sipper Hub; FlightCap Lick and Liquid Sensor; Body Event Analysis Module 3 (BEAM3); FED4 (Feeding Experimentation Device 4); FED3 (Feeding Experimentation Device 3)",
+      "recommended_action": "Monitor / human review as an international mouse feeding & circadian-overeating lab (Two-bottle Sipper Hub, FlightCap, BEAM3 sales; FED4/FED3 collaboration). No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +5 (inferred). Full text read (EJN CC-BY 4.0, PMC13899268). Sales 59 = fit20/recurring12/organism15/access3/gap9 (4+5 inferred bonus; FED4/FED3 count toward collaboration only, not sales). Collab 48 = instrumentation8/gap10 (5+5 inferred bonus)/topic20/proximity2/openness8. International academic lab (UFPel, Brazil); not in Outreach Log; no existing-relationship overlap. Key PI Cristiani Folharini Bortolatto (ORCID 0000-0002-9509-4446; OpenAlex A5057944622) not in Atlas -> REQ-OPP-OPP-090 filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-26"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 55,
+      "record_id": "OPP-090"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-091",
+     "visibility": "internal",
+     "title": "Treadmill Exercise-Induced Anxiety-like Behaviour and Memory Impairment in Adult Female Rats",
+     "summary": "Low-stress voluntary home-cage exercise and passive activity monitoring to overcome author-stated forced-treadmill stress and daily manual prodding confounds in rodent exercise cohorts.",
+     "category": "Research Lead",
+     "subcategory": "Existing product sales / scientific research collaboration (voluntary vs. forced rodent exercise & home-cage activity monitoring)",
+     "date_published": "2026-12-23",
+     "date_discovered": "2026-12-26",
+     "date_updated": "2026-12-26",
+     "is_new": true,
+     "link": "https://www.mdpi.com/1422-0067/28/1/73",
+     "secondary_links": [
+      "https://doi.org/10.3390/ijms0004749744"
+     ],
+     "confidence": "high",
+     "score": 58,
+     "score_original": {
+      "sales": "58",
+      "collab": "44",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000691"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-003",
+       "name": "Hub Wheel with Hublink",
+       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-004",
+       "name": "Motorized Rodent Treadmill",
+       "store_url": "https://neurotechhub.wustl.edu/items/rodent-treadmill/",
+       "github_url": "https://github.com/Neurotech-Hub/StepScreen-Arduino"
+      },
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      }
+     ],
+     "people": [
+      {
+       "name": "Aleksandra Rašić-Marković",
+       "institution": "University of Belgrade (Faculty of Medicine), Serbia",
+       "atlas_id": "ATL-000691",
+       "role_note": "last/corresponding author"
+      },
+      {
+       "name": "Emilija Djurić",
+       "institution": "University of Belgrade (Faculty of Medicine), Serbia",
+       "atlas_id": null,
+       "role_note": "first author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No",
+      "doi": "10.3390/ijms0004749744",
+      "facts": "Peer-reviewed IJMS article (CC-BY 4.0; full text read on MDPI). N=38 adult female Wistar rats (exercise n=23, control n=15) trained 15 consecutive days (30 min/day, 20 m/min) on a 4-lane forced treadmill (NeuroSciLaBG-Treadmill, Elunit, Belgrade), followed by open field and 8-arm radial arm maze testing. Methods explicitly state every rat required manual pushing several times per exercise day and non-runners were excluded as 'bad runners'. Author-stated scalable-equipment/modality limitation (+8 stated bonus): Discussion explicitly states forced treadmill running with occasional prodding or mild shocks introduced aversive handling stress as a primary limitation confounding anxiety and memory outcomes, contrasting it with less anxiogenic voluntary wheel running.",
+      "inferences": "My inferences, not stated by the authors: Because the authors explicitly identify forced-treadmill aversive handling as a key confound and contrast it with voluntary running, Hub Wheel with Hublink ($229, Available; verify rat-cage sizing vs mouse follow-up) and BEAM3 ($249, Available) directly address low-stress voluntary/home-cage activity tracking across multi-animal cohorts, with Motorized Rodent Treadmill ($599, Available; 2\"/3\" mouse and rat versions) as an adjacent catalog match. No purchasing intent stated.",
+      "product_matches_raw": "Hub Wheel with Hublink; Body Event Analysis Module 3 (BEAM3); Motorized Rodent Treadmill",
+      "recommended_action": "Monitor / human review as an international rodent exercise-behavior lab citing forced-treadmill stress confounds (verify Hub Wheel sizing for rats vs mouse studies; BEAM3 and Motorized Rodent Treadmill fit). No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +8 (stated). Full text read (IJMS CC-BY 4.0). Sales 58 = fit18/recurring10/organism14/access3/gap13 (5+8 stated bonus). Collab 44 = instrumentation6/gap13 (5+8 stated bonus)/topic15/proximity2/openness8. Authors explicitly report every rat required daily manual pushing on their 4-lane forced treadmill and flag forced/aversive handling as a primary limitation vs voluntary running. International academic lab (Univ. of Belgrade, Serbia); not in Outreach Log; no existing-relationship overlap. Key PI Aleksandra Rašić-Marković (ORCID 0000-0003-1131-2328; OpenAlex A5068812589) not in Atlas -> REQ-OPP-OPP-091 filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-26"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 56,
+      "record_id": "OPP-091"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-089",
@@ -412,8 +470,8 @@
      "subcategory": "Custom engineering collaboration",
      "date_published": "2026-12-22",
      "date_discovered": "2026-12-25",
-     "date_updated": "2026-12-25",
-     "is_new": true,
+     "date_updated": "2026-12-26",
+     "is_new": false,
      "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364517",
      "secondary_links": [
       "https://doi.org/10.1371/journal.pone.0364517"
@@ -452,13 +510,13 @@
       {
        "name": "Chloé Guillaume & Elisa Galliano",
        "institution": "University of Cambridge (Department of Physiology, Development and Neuroscience)",
-       "atlas_id": null,
+       "atlas_id": "ATL-000688",
        "role_note": "last/corresponding authors"
       },
       {
        "name": "Connor Doyle",
        "institution": "University of Cambridge (Department of Physiology, Development and Neuroscience)",
-       "atlas_id": null,
+       "atlas_id": "ATL-000689",
        "role_note": "first author"
       }
      ],
@@ -918,156 +976,6 @@
       "tab": "Opportunities",
       "row": 47,
       "record_id": "OPP-082"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-083",
-     "visibility": "internal",
-     "title": "Early-life social context affects vulnerability to activity-based anorexia in rats",
-     "summary": "Authors explicitly state they had to run 60 rats sequentially in three batches of 20 due to limitations in laboratory space and availability of activity wheels, using individual Plexiglas cages attached to 34-cm MED-PC-braked wheels for abbreviated 2x2h sessions; they note short wheel access may have limited excessive activity and prevented maintaining social-instability housing during ABA.",
-     "category": "Research Lead",
-     "subcategory": "Custom engineering / home-cage monitoring (activity-based anorexia; rat wheel-running bottleneck)",
-     "date_published": "2026-12-15",
-     "date_discovered": "2026-12-21",
-     "date_updated": "2026-12-21",
-     "is_new": false,
-     "link": "https://doi.org/10.1007/s00213-026-07231-4",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 55,
-     "score_original": {
-      "sales": "50",
-      "collab": "55",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000682"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-034",
-       "name": "Engineering and prototyping services",
-       "store_url": null,
-       "github_url": null
-      }
-     ],
-     "people": [
-      {
-       "name": "Ana de Paz",
-       "institution": "Universidad Nacional de Educación a Distancia (UNED), Madrid, Spain",
-       "atlas_id": "ATL-000682",
-       "role_note": "last/corresponding author"
-      },
-      {
-       "name": "Ricardo Pellón",
-       "institution": "Universidad Nacional de Educación a Distancia (UNED), Madrid, Spain",
-       "atlas_id": null,
-       "role_note": "co-senior author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "No",
-      "doi": "10.1007/s00213-026-07231-4",
-      "facts": "Facts (Psychopharmacology 2026-12-15; preprint pair Research Square 10.21203/rs.3.rs-11028217/v1 CC-BY 4.0 full text read): 60 female Wistar Han rats run in 3 sequential batches of 20 explicitly 'due to limitations in laboratory space and the availability of activity wheels' (repeated in Procedures: 'limitations in space and equipment availability'). Apparatus: individual Plexiglas cages (19x20.5x32.5 cm) attached to 34-cm activity wheels with MED-PC-controlled brakes recording 1-min wheel turns; abbreviated ABA (two 2h wheel sessions/day + 1h restricted food). Discussion notes shorter wheel access may have limited excessive activity and moving rats to individual wheel cages prevented keeping social instability during ABA.",
-      "inferences": "My inferences, not stated by the authors: Clear scalable-equipment bottleneck (3 sequential batches forced by wheel availability; legacy MED-PC individual rat rigs). However, because the lab studies rats (34-cm wheels), standard mouse-sized Hub Wheel with Hublink is not a direct off-the-shelf fit; Body Event Analysis Module 3 (BEAM3) for scalable home-cage activity monitoring and Engineering and prototyping services for rat-scale/low-cost instrumented wheels are the honest Hub matches. Scalable-equipment priority: +10 (stated). No purchasing intent assumed.",
-      "product_matches_raw": "Body Event Analysis Module 3 (BEAM3); Engineering and prototyping services",
-      "recommended_action": "Human review for rat-scale home-cage activity / custom wheel monitoring fit (Spain/international). No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Scalable-equipment priority: +10 (stated). CC-BY 4.0 preprint full text read (published in Psychopharmacology 2026-12-15, preprint pair 10.21203/rs.3.rs-11028217/v1). Sales 50 = fit15/recurring10/organism5/access0/gap20 (10+10 stated bonus). Collab 55 = instrumentation15/gap20 (10+10 bonus)/topic15/proximity0/openness5. Rat model (34-cm wheels) -> excluded mouse Hub Wheel; BEAM3 + prototyping services only. Not WashU; not in Outreach Log; no existing-relationship overlap. Key PI Ana de Paz (UNED; ORCID 0000-0002-3386-5532; OpenAlex A5029273116) not in Atlas -> REQ-OPP-OPP-083 filed.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-21"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 48,
-      "record_id": "OPP-083"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-084",
-     "visibility": "internal",
-     "title": "A Solar-Powered TinyML Node for Multi-Species Bird Call Classification over LoRaWAN",
-     "summary": "No outside hardware purchase need stated. Authors designed and built a custom solar-powered ESP32-S3 + RFM95 LoRaWAN + microphone edge-AI bioacoustic sensor node (74.8 kB INT8 CNN, 0.60 J/detection, 1.2 W solar panel) to classify 18 bird species on-device and transmit 2-byte detections without storing or streaming raw audio.",
-     "category": "Research Lead",
-     "subcategory": "Scientific research collaboration (low-power solar outdoor bioacoustic edge node)",
-     "date_published": "2026-12-16",
-     "date_discovered": "2026-12-21",
-     "date_updated": "2026-12-21",
-     "is_new": false,
-     "link": "https://doi.org/10.48550/arxiv.2612.26533",
-     "secondary_links": [],
-     "confidence": "medium",
-     "score": 55,
-     "score_original": {
-      "sales": "15",
-      "collab": "55",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000683"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-001",
-       "name": "ACORN: Autonomous Configurable Outdoor Replay Node",
-       "store_url": "https://neurotechhub.wustl.edu/items/acorn-autonomous-configurable-outdoor-replay-node/",
-       "github_url": "https://github.com/Neurotech-Hub/ACORN"
-      }
-     ],
-     "people": [
-      {
-       "name": "Liesbet Van der Perre",
-       "institution": "Ghent University (DRAMCO, Dept. of Electrical Engineering), Belgium",
-       "atlas_id": "ATL-000683",
-       "role_note": "last author"
-      },
-      {
-       "name": "Bert Pyck",
-       "institution": "Ghent University (DRAMCO, Dept. of Electrical Engineering), Belgium",
-       "atlas_id": null,
-       "role_note": "first author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "Yes",
-      "doi": "10.48550/arxiv.2612.26533",
-      "facts": "Facts (arXiv:2612.26533 preprint, HTML full text read): Solar-powered outdoor acoustic sensor node built on ESP32-S3 MCU (8 MB PSRAM, 8 uA deep sleep), RFM95 LoRaWAN transceiver, microphone, wake-on-sound trigger, and 1.2 W solar-charged battery (7-day autonomy without sun). Runs a 74.8 kB INT8 depthwise-separable CNN with PCEN mel front-end classifying 18 bird species + noise (89.3% frame / 96.1% recording accuracy); 0.60 J per detection cycle, ~495 J/day at 500 detections. Transmits only 2-byte results over LoRaWAN for near-real-time biodiversity monitoring without storing audio.",
-      "inferences": "My inferences, not stated by the authors: Strong technical complementarity with ACORN (Autonomous Configurable Outdoor Replay Node) in low-power, solar-powered outdoor bioacoustic field hardware: their node does ultra-low-power passive TinyML detection over LoRaWAN while ACORN handles configurable outdoor replay/logging. Because this engineering group builds its own hardware, this counts strictly toward collaboration, not sales; no scalable-equipment bonus applies. No purchasing intent assumed.",
-      "product_matches_raw": "ACORN: Autonomous Configurable Outdoor Replay Node",
-      "recommended_action": "Human review as an ACORN-adjacent bioacoustics hardware/TinyML collaboration peer. No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Collaboration-only (builds own ESP32-S3 outdoor acoustic hardware; no scalable-equipment bonus). arXiv preprint full HTML read. Sales 15 = fit5/recurring0/organism5/access0/gap5. Collab 55 = instrumentation25/gap10/topic15/proximity0/openness5. Complementary passive TinyML/LoRaWAN solar node alongside ACORN outdoor replay node. Engineering group in Belgium (not WashU); not in Outreach Log; no existing-relationship overlap. Key PI Liesbet Van der Perre (Ghent Univ; ORCID 0000-0002-9158-9628; OpenAlex A5016605260) not in Atlas -> REQ-OPP-OPP-084 filed.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-21"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 49,
-      "record_id": "OPP-084"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
