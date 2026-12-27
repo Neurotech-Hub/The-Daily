@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-26T03:21:18-06:00",
+ "generated_at": "2026-12-27T03:19:51-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-26",
+ "edition_date": "2026-12-27",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -51,17 +51,109 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-26T02:15:00-06:00",
+   "last_refreshed": "2026-12-27T02:09:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "0 new items added (Saturday post-Christmas light volume). 36 candidates reviewed, 12 duplicates skipped, rest minor/stale/regional-first/features/year-end lists/research; deferred 1 unverified CWW Dec 25 China telecom BCI standard headline from Google News ZH RSS for next-run corroboration. 0 blocking failures (reccy Cortex 429, NeuroTechGuide timed out; covered via Google News EN/ZH RSS, web search, NeuraBC RSS, InsideBCI, MedTech Dive RSS, PR Newswire Health RSS, X). No scores >= 90. Run_Log row appended. Sources unchanged.",
-   "next_run": "2026-12-27 02:00 CT",
-   "rows_added_last_run": 0,
-   "new_items_count": 0,
-   "no_new_items": true,
+   "last_run_note": "Added NN-20261227-001 (China MIIT approves YD/T 7760-2026 EEG data format standard; 46) and NN-20261227-002 (South Korea DGIST GMP facility agreement for BCI electrode manufacturing; 38). 35 candidates reviewed, 9 duplicates skipped, rest minor/stale/features/research. No sheet write failures; non-blocking source access issues covered by other sources. No scores >= 90.",
+   "next_run": "2026-12-28 02:00 CT",
+   "rows_added_last_run": 2,
+   "new_items_count": 2,
+   "no_new_items": false,
    "visible_count": 4,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261227-001",
+     "visibility": "internal",
+     "title": "China's MIIT approves YD/T 7760-2026, the communications industry's first brain-computer interface standard, setting EEG data format requirements effective April 1, 2027",
+     "summary": "On Dec 25, 2026, China's Ministry of Industry and Information Technology approved YD/T 7760-2026, 'Brain-computer interface information systems: EEG data format requirements,' as a communications industry standard that takes effect on April 1, 2027. Led by the China Academy of Information and Communications Technology under the China Communications Standards Association, the standard specifies EEG data structure and metadata to support transfer and reuse of recordings across platforms.",
+     "category": "Other",
+     "subcategory": null,
+     "date_published": "2026-12-26",
+     "date_discovered": "2026-12-27T02:09-06:00",
+     "date_updated": "2026-12-27T02:09-06:00",
+     "is_new": true,
+     "link": "https://news.qq.com/rain/a/20261226A03EW400",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 46,
+     "score_original": {
+      "value": "46",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Communications World (通信世界) via Tencent News",
+      "hub_relevance": "A national Chinese standard for EEG data formats and metadata affects how BCI device makers and neural-data platforms structure recordings for interoperability; industry and policy context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Policy (industry trade press report of MIIT announcement 2026 No. 33)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": "Resolves the item deferred on 2026-12-26. Verified via the official Communications World account on Tencent News; MIIT announcement itself not located. Distinct from earlier standards-planning items NN-20261113-005 and NN-20261125-002."
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 225,
+      "record_id": "NN-20261227-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261227-002",
+     "visibility": "internal",
+     "title": "South Korea's science ministry announces a DGIST agreement to share a GMP-certified facility for manufacturing brain-computer interface electrodes for clinical research",
+     "summary": "On Dec 24, 2026, South Korea's Ministry of Science and ICT said the Daegu Gyeongbuk Institute of Science and Technology (DGIST) and the BrainLink Initiative project group would sign a memorandum that day to jointly use DGIST's GMP-certified medical-device facility to produce BCI electrodes and prototypes for clinical research. The ministry also plans to add a BCI system packaging facility and a primate-based BCI verification facility in 2027.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-24",
+     "date_discovered": "2026-12-27T02:09-06:00",
+     "date_updated": "2026-12-27T02:09-06:00",
+     "is_new": true,
+     "link": "https://www.digitaltoday.co.kr/en/view/143609/south-korea-to-speed-bci-clinical-trials-push-with-brainlink-initiative",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 38,
+     "score_original": {
+      "value": "38",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "DigitalToday (English edition)",
+      "hub_relevance": "Shared GMP manufacturing addresses a bottleneck in moving implantable BCIs into clinical trials and is a concrete implementation step in South Korea's national BCI program; industry and policy context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "News report (ministry announcement; English edition notes AI assistance with editorial review)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": "Follow-up to NN-20261222-001 (South Korea Brain Link Initiative funding); distinct event announcing a specific manufacturing agreement."
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 226,
+      "record_id": "NN-20261227-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261225-002",
@@ -153,98 +245,6 @@
       "record_id": "NN-20261225-001"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261224-001",
-     "visibility": "internal",
-     "title": "Neuralink implants the first participant in its LINK Pivotal Study, an ALS-focused trial of its BCI for computer control, in surgery at the University of Miami Miller School of Medicine / The Miami Project",
-     "summary": "On Dec 23, 2026, Neuralink said the first participant in its LINK Pivotal Study had received a Neuralink implant, in a procedure performed by surgeons at The Miami Project to Cure Paralysis and the Department of Neurological Surgery at the University of Miami Miller School of Medicine, which had completed 10 earlier Neuralink implantations in the company's early feasibility studies. The study (NCT07990801) is aimed at people with ALS and explores how thought-based computer control can help restore independence.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-23",
-     "date_discovered": "2026-12-24T02:12-06:00",
-     "date_updated": "2026-12-24T02:12-06:00",
-     "is_new": false,
-     "link": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 60,
-     "score_original": {
-      "value": "60",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Neuralink (company updates; also NeuraBC and Chinese media)",
-      "hub_relevance": "The first pivotal-trial implant moves the leading US implantable BCI from feasibility into the registrational stage that supports a marketing application, a field-level milestone for tracking BCI commercialization; industry context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Company announcement (pivotal trial milestone)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 221,
-      "record_id": "NN-20261224-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261224-002",
-     "visibility": "internal",
-     "title": "NeuroXess (脑虎科技) reports that the first participant with high-level tetraplegia implanted with its fully implanted, fully wireless motor BCI can independently control both legs to walk with an exoskeleton, with the implant working for more than 10,000 hours over 400+ days",
-     "summary": "On Dec 24, 2026, Shanghai-based NeuroXess (脑虎科技) disclosed clinical progress for its fully implanted, fully wireless motor brain-computer interface: its first participant, implanted on Oct 30, 2025 after a C3 spinal cord injury, has had the device working for more than 400 days and over 10,000 hours with no adverse events, and can now use decoded left-leg, right-leg and rest intentions to drive an exoskeleton for alternating steps and continuous assisted walking. The company reports 90% average decoding accuracy for leg-movement intention over four weeks after a single calibration and says its motor and speech BCI registration trials are under way (company-reported figures).",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-24",
-     "date_discovered": "2026-12-24T02:12-06:00",
-     "date_updated": "2026-12-24T02:12-06:00",
-     "is_new": false,
-     "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1236012",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 46,
-     "score_original": {
-      "value": "46",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Wen Wei Po (文汇报) via Shanghai Observer (上观新闻); also Guandian, Jiemian and Securities Daily",
-      "hub_relevance": "A long-term safety and lower-limb control milestone for a Chinese fully implanted wireless BCI now in registration trials adds to the clinical track record of implantable neural interfaces; industry context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "News report (company clinical milestone; company-reported data)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 222,
-      "record_id": "NN-20261224-002"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -253,10 +253,10 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-26T02:02:00-06:00",
+   "last_refreshed": "2026-12-27T02:03:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window 2026-12-19..2026-12-26. OpenAlex (16 Atlas batches, 639 confirmed IDs + 16 topics), Europe PMC (7 topics), and Crossref (4 topics) all ok (0 API errors). 365 unique works fetched (3 held sheet dupes, 1 existing-relationship hit skipped & logged: Joseph D. Dougherty ATL-000151 on eLife 10.7554/elife.111657.2.sa0, 7 Outreach Log overlaps excluded, 354 fresh screened, 54 hw/behav candidates, 11 shortlisted, 3 CC-BY full texts read). Backfilled OPP-089 Atlas IDs -> ATL-000688; ATL-000689 (Relationships rows already present). Added 2 rows: OPP-090 (Cristiani Folharini Bortolatto, UFPel Brazil, EJN CC-BY mouse circadian overeating & 2-bottle sucrose; Sales 59 / Collab 48 high, +5 inferred bonus; REQ-OPP-OPP-090 filed) and OPP-091 (Aleksandra Rašić-Marković, Univ. of Belgrade, IJMS CC-BY rat forced treadmill; Sales 58 / Collab 44 high, +8 stated bonus; REQ-OPP-OPP-091 filed). 0 pending evaluations; no >=70 lead so no Director priority note sent.",
-   "next_run": "Sun Dec 27, 2026 ~02:00 CT",
+   "last_run_note": "Window 2026-12-20..27. OpenAlex (641 Atlas IDs + 16 topics), Europe PMC, Crossref: 0 errors, 359 unique works (4 sheet dupes, 8 prev-run skipped dupes, 1 existing-relationship hit [Dougherty eLife author response, logged not surfaced], 6 Outreach Log overlaps). Evaluated 14 behavioral/rodent/WashU candidates; 2 qualified: OPP-092 Martin R. Ralph (U Toronto, Sales 53 / Collab 76, high, +13 stated bonus; notable >=70 -> Hub - Director notified) and OPP-093 Max E. Joffe (U Pittsburgh, Sales 62 / Collab 46, medium, +5 inferred bonus). Backfilled 2 resolved Atlas IDs (OPP-090 ATL-000690, OPP-091 ATL-000691; Relationships already present). Filed 2 Atlas Resolution Requests (REQ-OPP-OPP-092, REQ-OPP-OPP-093). 0 pending evaluations.",
+   "next_run": "2026-12-28 ~01:55 CT",
    "rows_added_last_run": 2,
    "new_items_count": 2,
    "no_new_items": false,
@@ -264,6 +264,188 @@
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-092",
+     "visibility": "internal",
+     "title": "Circadian Organization of Voluntary Social Interaction and Locomotion in Male C57BL/6 Mice",
+     "summary": "Validated, scalable continuous social-proximity and wheel-running circadian monitoring hardware to replace custom Arduino break-beam rigs limited to n=4 dyads per condition with manual sensor-error correction.",
+     "category": "Research Lead",
+     "subcategory": "Scientific research collaboration / existing product sales (circadian wheel-running & scalable dyadic social interaction hardware)",
+     "date_published": "2026-12-26",
+     "date_discovered": "2026-12-27",
+     "date_updated": "2026-12-27",
+     "is_new": true,
+     "link": "https://journals.sagepub.com/doi/10.1177/07487304261509652",
+     "secondary_links": [
+      "https://doi.org/10.1177/07487304261509652"
+     ],
+     "confidence": "high",
+     "score": 76,
+     "score_original": {
+      "sales": "53",
+      "collab": "76",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000692"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-003",
+       "name": "Hub Wheel with Hublink",
+       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-006",
+       "name": "Juxta Social Proximity Loggers (Gen5)",
+       "store_url": "https://neurotechhub.wustl.edu/items/juxta-social-proximity-loggers/",
+       "github_url": "https://github.com/Neurotech-Hub/Juxta5-nRF"
+      },
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      },
+      {
+       "product_id": "PRD-034",
+       "name": "Engineering and prototyping services",
+       "store_url": null,
+       "github_url": null
+      }
+     ],
+     "people": [
+      {
+       "name": "Martin R. Ralph",
+       "institution": "University of Toronto (Department of Psychology), Canada",
+       "atlas_id": "ATL-000692",
+       "role_note": "last/corresponding author"
+      },
+      {
+       "name": "An Qi Zhang",
+       "institution": "University of Toronto (Department of Psychology), Canada",
+       "atlas_id": null,
+       "role_note": "first author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No",
+      "doi": "10.1177/07487304261509652",
+      "facts": "Peer-reviewed Journal of Biological Rhythms article (CC-BY 4.0; full text read on SAGE). Developed a custom-built 3-chamber apparatus (two 28x40x30 cm side chambers with bedding, food, water, and running wheels; 9.5x19x11.7 cm central chamber bisected by a perforated stainless-steel divider) to simultaneously record voluntary social interaction and wheel-running locomotion in male C57BL/6 mice continuously for 1-2 weeks under LD and DD. Movement was tracked with Adafruit 2167 IR break-beam sensors wired to an Arduino Uno R3 and overhead video; wheel revolutions were logged in 6-min bins via VitalView 4.1 (Mini Mitter). Author-stated scalable-equipment/reliability limitations (+13 stated bonus): (1) Methods state 'Sensor failures and erroneous transitions were manually corrected' and hindquarters beam-breaks had to be manually excluded against video; (2) Limitations explicitly state the study was 'necessarily limited by the small number of animals, with only 4 independent animals per social context and lighting condition' so dyadic waveform analyses rested on only 4 independent dyads. NSERC-funded (RGPIN-2018-06411); code public on GitHub and apparatus design files available on request.",
+      "inferences": "My inferences, not stated by the authors: Because the lab built its own Arduino/break-beam rig and explicitly flags both n=4 throughput limits and manual sensor-failure corrections, this is primarily a high-fit collaboration lead (rule: DIY open-hardware labs count toward collaboration, not sales, unless they state they want an off-the-shelf tool), with secondary sales potential for commercial wheel/activity upgrades since they currently rely on legacy VitalView/Mini Mitter 6-min binned wheels. Juxta Social Proximity Loggers (Gen5) (Not for sale, collaboration-only) directly addresses continuous dyadic social proximity without hindquarters beam-break artifacts or divider confinement; Hub Wheel with Hublink ($229, Available) and Body Event Analysis Module 3 (BEAM3) ($249, Available) fit continuous circadian wheel/home-cage monitoring; Engineering and prototyping services (Available) fits scaling their multi-chamber apparatus. No purchasing intent stated.",
+      "product_matches_raw": "Hub Wheel with Hublink; Body Event Analysis Module 3 (BEAM3); Juxta Social Proximity Loggers (Gen5); Engineering and prototyping services",
+      "recommended_action": "Prioritize for human review as a high-potential circadian social-behavior instrumentation collaboration (Juxta Gen5 collaboration + Hub Wheel with Hublink / BEAM3 / custom engineering). No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +13 (stated). Full text read (J. Biol. Rhythms CC-BY 4.0). Collab 76 = instrumentation16/gap20 (7+13 stated bonus)/topic22/proximity6/openness12. Sales 53 = fit16/recurring8/organism15/access5/gap9 (kept conservative per DIY open-hardware rule: DIY rigs count toward collaboration unless off-the-shelf intent stated; Juxta Gen5 is Not for sale -> collaboration only). Authors explicitly cite n=4 dyads/condition limit and manual correction of Arduino/Adafruit IR sensor failures against video. Not in Outreach Log; no existing-relationship overlap. Key PI Martin R. Ralph (ORCID 0000-0002-3226-0443; OpenAlex A5047418274) not in Atlas -> REQ-OPP-OPP-092 filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-27"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 57,
+      "record_id": "OPP-092"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-093",
+     "visibility": "internal",
+     "title": "Voluntary Oral Fentanyl Intake Produces Dose- and Sex-Dependent Physical Dependence in Mice Without Overt Affective Disturbances",
+     "summary": "Scalable, validated two-bottle home-cage fluid-intake and lick-microstructure logging for multi-week mouse drinking-in-the-dark (DID) oral opioid dependence cohorts.",
+     "category": "Research Lead",
+     "subcategory": "Existing product sales / scientific research collaboration (scalable two-bottle choice mouse opioid-intake monitoring)",
+     "date_published": "2026-12-26",
+     "date_discovered": "2026-12-27",
+     "date_updated": "2026-12-27",
+     "is_new": true,
+     "link": "https://doi.org/10.1111/adb.70214",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 62,
+     "score_original": {
+      "sales": "62",
+      "collab": "46",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000693"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-002",
+       "name": "Body Event Analysis Module 3 (BEAM3)",
+       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
+      },
+      {
+       "product_id": "PRD-007",
+       "name": "FlightCap Lick and Liquid Sensor",
+       "store_url": "https://neurotechhub.wustl.edu/items/flightcap-lick-and-liquid-sensor/",
+       "github_url": "https://github.com/Neurotech-Hub/FlightCap"
+      },
+      {
+       "product_id": "PRD-009",
+       "name": "Two-bottle Sipper Hub",
+       "store_url": "https://neurotechhub.wustl.edu/items/two-bottle-sipper-hub/",
+       "github_url": null
+      }
+     ],
+     "people": [
+      {
+       "name": "Max E. Joffe",
+       "institution": "University of Pittsburgh, USA",
+       "atlas_id": "ATL-000693",
+       "role_note": "last/corresponding author"
+      },
+      {
+       "name": "Marie-Charlotte Allichon",
+       "institution": "University of Pittsburgh, USA",
+       "atlas_id": null,
+       "role_note": "first author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No",
+      "doi": "10.1111/adb.70214",
+      "facts": "Peer-reviewed Addiction Biology article (CC-BY 4.0 on OpenAlex; abstract-only analysis because publisher full-text fetch timed out and PMC XML is not yet indexed). Established and validated a voluntary two-bottle choice drinking-in-the-dark (DID) oral opioid intake model in male and female C57BL/6J mice across 24 daily dark-phase drinking sessions over 5 weeks (water vs oxycodone 0.1-1 mg/mL or fentanyl 10-100 ug/mL across 2h and 4h session durations), followed by naloxone-precipitated withdrawal and an affective behavioral battery. Abstract explicitly frames the work around 'the need for scalable and translational preclinical models of voluntary opioid intake and dependence' and describes the paradigm as a 'cost-effective and straightforward platform'. No specific bottle-weighing or lickometer hardware is named in the abstract.",
+      "inferences": "My inferences, not stated by the authors: Scalable-equipment priority +5 (inferred) — running 24 daily two-bottle dark-phase drinking sessions over 5 weeks across male/female dose-response cohorts creates strong potential utility for low-cost automated two-bottle fluid/lick logging rather than manual bottle weighing, though exact apparatus used in Methods could not be verified from the abstract alone. Two-bottle Sipper Hub ($29, Available) and FlightCap Lick and Liquid Sensor ($99, Pre-order) directly fit mouse two-bottle DID paradigms; Body Event Analysis Module 3 (BEAM3) ($249, Available) could add home-cage activity/withdrawal monitoring. No purchasing intent stated.",
+      "product_matches_raw": "Two-bottle Sipper Hub; FlightCap Lick and Liquid Sensor; Body Event Analysis Module 3 (BEAM3)",
+      "recommended_action": "Monitor / human review as a US mouse two-bottle choice opioid-intake lab explicitly targeting scalable, cost-effective paradigms (Two-bottle Sipper Hub, FlightCap, BEAM3); verify Methods hardware once PMC full text is indexed. No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +5 (inferred). Abstract-only analysis (Addiction Biology CC-BY 4.0, 2026-12-26; Wiley full-text fetch timed out and PMC not yet indexed; no equipment claims beyond abstract). Sales 62 = fit22/recurring11/organism15/access6/gap8 (3+5 inferred bonus). Collab 46 = instrumentation6/gap8 (3+5 inferred)/topic18/proximity6/openness8. US academic lab (Univ. of Pittsburgh); not in Outreach Log; no existing-relationship overlap. Key PI Max E. Joffe (ORCID 0000-0002-6748-886X; OpenAlex A5077956800) not in Atlas -> REQ-OPP-OPP-093 filed.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-27"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 58,
+      "record_id": "OPP-093"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-090",
@@ -274,8 +456,8 @@
      "subcategory": "Existing product sales / scientific research collaboration (home-cage feeding, two-bottle sucrose intake & circadian monitoring)",
      "date_published": "2026-12-23",
      "date_discovered": "2026-12-26",
-     "date_updated": "2026-12-26",
-     "is_new": true,
+     "date_updated": "2026-12-27",
+     "is_new": false,
      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13899268/",
      "secondary_links": [
       "https://doi.org/10.1111/ejn.70795"
@@ -378,8 +560,8 @@
      "subcategory": "Existing product sales / scientific research collaboration (voluntary vs. forced rodent exercise & home-cage activity monitoring)",
      "date_published": "2026-12-23",
      "date_discovered": "2026-12-26",
-     "date_updated": "2026-12-26",
-     "is_new": true,
+     "date_updated": "2026-12-27",
+     "is_new": false,
      "link": "https://www.mdpi.com/1422-0067/28/1/73",
      "secondary_links": [
       "https://doi.org/10.3390/ijms0004749744"
@@ -802,180 +984,6 @@
       "tab": "Opportunities",
       "row": 52,
       "record_id": "OPP-087"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-085",
-     "visibility": "internal",
-     "title": "Pannexin 1 deletion alters day-night drinking patterns and bladder size in a sex-dependent manner",
-     "summary": "Home-cage locomotor/circadian activity monitoring and scalable drinking-pattern sensors to complement or reduce reliance on stressful, short-duration single-housed metabolic cage sessions in multi-cohort mouse studies.",
-     "category": "Research Lead",
-     "subcategory": "Existing product sales / scientific research collaboration (home-cage locomotor & circadian drinking monitoring)",
-     "date_published": "2026-12-18",
-     "date_discovered": "2026-12-22",
-     "date_updated": "2026-12-23",
-     "is_new": false,
-     "link": "https://doi.org/10.64898/2026.12.17.774988",
-     "secondary_links": [],
-     "confidence": "high",
-     "score": 72,
-     "score_original": {
-      "sales": "72",
-      "collab": "55",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000684"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-007",
-       "name": "FlightCap Lick and Liquid Sensor",
-       "store_url": "https://neurotechhub.wustl.edu/items/flightcap-lick-and-liquid-sensor/",
-       "github_url": "https://github.com/Neurotech-Hub/FlightCap"
-      },
-      {
-       "product_id": "PRD-009",
-       "name": "Two-bottle Sipper Hub",
-       "store_url": "https://neurotechhub.wustl.edu/items/two-bottle-sipper-hub/",
-       "github_url": null
-      }
-     ],
-     "people": [
-      {
-       "name": "Violeta N. Mutafova-Yambolieva",
-       "institution": "University of Nevada, Reno, School of Medicine",
-       "atlas_id": "ATL-000684",
-       "role_note": "last/corresponding author"
-      },
-      {
-       "name": "Mahsa Borhani Peikani",
-       "institution": "University of Nevada, Reno, School of Medicine",
-       "atlas_id": null,
-       "role_note": "first author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "Yes",
-      "doi": "10.64898/2026.12.17.774988",
-      "facts": "Verified from CC-BY 4.0 bioRxiv preprint full text (posted 2026-12-18): N=68 adult C57BL/6J WT and Panx1-/- mice (22M WT, 14F WT, 16M KO, 16F KO) housed individually in OxyMax/CLAMS-WC metabolic cages (Columbus Instruments) with dual-layer wire-mesh floors and pump-connected sippers recording water intake at 5-min intervals. Protocol required a 3-day acclimation (1 h, 4 h, 8 h) explicitly 'to minimize stress associated with metabolic cage housing,' followed by 2-3 consecutive 24-h recording periods with cage cleaning between sessions. Author-stated limitation (Limitations section): 'First, locomotor activity and sleep-wake behavior were not directly monitored. Thus, it was not possible to determine whether the altered temporal organization of water consumption observed in Panx1-deficient male mice reflects changes in diurnal regulation, behavioral activity, or both.' Authors explicitly note future studies incorporating sleep-wake behavior and circadian activity will be important.",
-      "inferences": "My inferences, not stated by the authors: Relying on high-cost, single-housed wire-mesh metabolic cages forces multi-day stress acclimation, limits recordings to 2-3 days, and omitted direct locomotor/circadian activity monitoring—a gap the authors explicitly flag for future studies. Low-cost, home-cage-compatible Body Event Analysis Module 3 (BEAM3; $249, Available) could directly address their stated need to monitor 24-h locomotor/activity rhythms without metabolic-cage stress, while FlightCap Lick and Liquid Sensor (Pre-order from $99) or Two-bottle Sipper Hub ($29, Available) could support scalable home-cage drinking-pattern tracking across large sex-balanced cohorts (urine voiding would still require metabolic cages or separate assays). No purchasing intent is stated by the authors.",
-      "product_matches_raw": "Body Event Analysis Module 3 (BEAM3); FlightCap Lick and Liquid Sensor; Two-bottle Sipper Hub",
-      "recommended_action": "Human review for potential BEAM3, Two-bottle Sipper Hub, and FlightCap sales lead (addressing author-stated lack of 24-h locomotor/activity monitoring in circadian drinking studies). PI not in Atlas -> REQ-OPP-OPP-085 filed; not in Outreach Log. No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Scalable-equipment priority: +10 (stated). Full text read (bioRxiv CC-BY 4.0). Sales 72 = fit22/recurring12/organism15/access8/gap15 (5+10 stated bonus). Collab 55 = instrumentation10/gap15 (5+10 stated bonus)/topic18/proximity5/openness7. BEAM3 ($249, Available), Two-bottle Sipper Hub ($29, Available), and FlightCap Lick and Liquid Sensor (Pre-order from $99) match home-cage activity and drinking-pattern monitoring; partial fit since urine voiding still requires metabolic cages. External US medical school (UNR); not in Outreach Log; no existing-relationship overlap. Key PI Violeta N. Mutafova-Yambolieva (ORCID 0000-0003-2519-3323; OpenAlex A5083801595) not in Atlas -> REQ-OPP-OPP-085 filed.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-22"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 50,
-      "record_id": "OPP-085"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-082",
-     "visibility": "internal",
-     "title": "Physical activity reinforces the efficacy of acute nonsteroidal anti-inflammatory drug treatment on osteoporosis-related pain",
-     "summary": "Authors explicitly state that voluntary running exercise volume was not quantified using their uninstrumented plastic Bio-Serv Inno-Wheel home-cage wheels (n=57 mice over 5+ months), calling this a potential confound and stating future studies should include measures of voluntary running and compare forced treadmill running with voluntary activity to quantify volume, intensity, and frequency.",
-     "category": "Research Lead",
-     "subcategory": "Product sales (home-cage wheel running & motorized treadmill)",
-     "date_published": "2026-12-18",
-     "date_discovered": "2026-12-21",
-     "date_updated": "2026-12-21",
-     "is_new": false,
-     "link": "https://doi.org/10.1038/s41598-026-84644-3",
-     "secondary_links": [],
-     "confidence": "high",
-     "score": 80,
-     "score_original": {
-      "sales": "80",
-      "collab": "55",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000681"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-003",
-       "name": "Hub Wheel with Hublink",
-       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-004",
-       "name": "Motorized Rodent Treadmill",
-       "store_url": "https://neurotechhub.wustl.edu/items/rodent-treadmill/",
-       "github_url": "https://github.com/Neurotech-Hub/StepScreen-Arduino"
-      },
-      {
-       "product_id": "PRD-010",
-       "name": "Hublink",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
-      }
-     ],
-     "people": [
-      {
-       "name": "Laura S. Stone",
-       "institution": "University of Minnesota (Dept. of Anesthesiology); Alan Edwards Centre for Research on Pain (McGill); Chiba University",
-       "atlas_id": "ATL-000681",
-       "role_note": "last author"
-      },
-      {
-       "name": "Miyako Suzuki-Narita",
-       "institution": "University of Minnesota (Dept. of Anesthesiology); Alan Edwards Centre for Research on Pain (McGill); Chiba University",
-       "atlas_id": null,
-       "role_note": "first/corresponding author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "No",
-      "doi": "10.1038/s41598-026-84644-3",
-      "facts": "Facts (Scientific Reports, CC-BY 4.0 full text read): Female C57BL/6 mice (n=57) housed with uninstrumented circular plastic home-cage running wheels (Bio-Serv Inno-Wheel/Inno-Dome) or fixed sedentary wheels for 3 months pre-OVX + 10 weeks post-OVX; pain/motor assays (von Frey, acetone, radiant heat, grip force, rotarod) before/after acute ibuprofen. Authors explicitly state in Discussion: 'While exercise volume was not quantified in the current study, future studies should include measures of voluntary running to address this potential confound'; 'the use of voluntary running as the exercise intervention modality posed challenges in quantifying exercise volume'; and 'future studies should compare forced exercise, such as treadmill running, with voluntary activity' to allow precise quantification of volume, intensity, and frequency.",
-      "inferences": "My inferences, not stated by the authors: Direct two-product store fit for an active US R1 pain lab running multi-month, 57-mouse home-cage exercise cohorts. Hub Wheel with Hublink ($229) directly solves their stated inability to quantify home-cage voluntary running volume at scale, Motorized Rodent Treadmill ($599) directly matches their stated next step of comparing forced treadmill running with voluntary activity, and BEAM3 ($249) adds continuous home-cage activity monitoring. Scalable-equipment priority: +12 (stated) based on explicit author-stated instrumentation limitation across 57 mice. No purchasing intent assumed.",
-      "product_matches_raw": "Hub Wheel with Hublink; Motorized Rodent Treadmill; Body Event Analysis Module 3 (BEAM3)",
-      "recommended_action": "Priority sales review for Matt/Director (Hub Wheel with Hublink + Motorized Rodent Treadmill). No outreach from Scout.",
-      "needs_human_review": "No",
-      "review_note": "Scalable-equipment priority: +12 (stated). CC-BY 4.0 full text read. Sales 80 = fit25/recurring15/organism10/access8/gap22 (10+12 stated bonus). Collab 55 = instrumentation15/gap22 (10+12 bonus)/topic13/proximity0/openness5. Two Available store products directly match explicit author-stated future hardware needs. Not WashU; not in Outreach Log; no existing-relationship overlap. Key senior PI Laura S. Stone (UMN; ORCID 0000-0002-7015-2101; OpenAlex A5064048333) not in Atlas -> REQ-OPP-OPP-082 filed.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-21"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 47,
-      "record_id": "OPP-082"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
