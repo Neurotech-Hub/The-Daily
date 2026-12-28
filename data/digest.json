@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-27T03:19:51-06:00",
+ "generated_at": "2026-12-28T03:23:39-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-27",
+ "edition_date": "2026-12-28",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -17,7 +17,7 @@
   {
    "key": "news",
    "title": "News",
-   "count": 4
+   "count": 3
   },
   {
    "key": "opportunity",
@@ -51,17 +51,63 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-27T02:09:00-06:00",
+   "last_refreshed": "2026-12-28T02:09:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Added NN-20261227-001 (China MIIT approves YD/T 7760-2026 EEG data format standard; 46) and NN-20261227-002 (South Korea DGIST GMP facility agreement for BCI electrode manufacturing; 38). 35 candidates reviewed, 9 duplicates skipped, rest minor/stale/features/research. No sheet write failures; non-blocking source access issues covered by other sources. No scores >= 90.",
-   "next_run": "2026-12-28 02:00 CT",
-   "rows_added_last_run": 2,
-   "new_items_count": 2,
+   "last_run_note": "Added NN-20261228-001 (Sondo Medical seed funding for focused-ultrasound blood-brain barrier opening; 30). 37 candidates reviewed, 15 duplicates skipped; rest minor/stale/features/research during holiday lull. No sheet write failures; non-blocking source issues: GlobeNewswire, TechNode and Axion BioSystems 403; reccy Cortex direct fetch 429 (read via web fetch); Bruker returned a bot-check page. No scores >= 90.",
+   "next_run": "2026-12-29 2:00 AM CT",
+   "rows_added_last_run": 1,
+   "new_items_count": 1,
    "no_new_items": false,
-   "visible_count": 4,
+   "visible_count": 3,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261228-001",
+     "visibility": "internal",
+     "title": "Nanjing University spinout Sondo Medical (声渡医疗) raises a seed round of tens of millions of RMB for a non-invasive focused-ultrasound system that opens the blood-brain barrier",
+     "summary": "VBData reported on Dec 28, 2026 that Nanjing-based Sondo Medical completed a seed round of tens of millions of RMB, led by funds associated with Nanjing University, to develop prototypes and conduct preclinical studies. The company uses focused ultrasound and microbubbles to temporarily open the blood-brain barrier for drug delivery, initially targeting glioblastoma and other brain tumors.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-28",
+     "date_discovered": "2026-12-28T02:09-06:00",
+     "date_updated": "2026-12-28T02:09-06:00",
+     "is_new": true,
+     "link": "https://www.neurabc.com/focused-ultrasound-for-blood-brain-barrier-opening-sondo-medical-raises-tens-of-millions-of-yuan-in-seed-funding/",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 30,
+     "score_original": {
+      "value": "30",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "NeuraBC (citing VBData/动脉网; corroborated by Pencil News)",
+      "hub_relevance": "The round adds to investment in non-invasive ultrasound brain devices, including systems designed to work without MRI guidance; industry context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Industry news aggregator (citing VBData; corroborated by Pencil News)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 227,
+      "record_id": "NN-20261228-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261227-001",
@@ -73,7 +119,7 @@
      "date_published": "2026-12-26",
      "date_discovered": "2026-12-27T02:09-06:00",
      "date_updated": "2026-12-27T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://news.qq.com/rain/a/20261226A03EW400",
      "secondary_links": [],
      "confidence": null,
@@ -119,7 +165,7 @@
      "date_published": "2026-12-24",
      "date_discovered": "2026-12-27T02:09-06:00",
      "date_updated": "2026-12-27T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.digitaltoday.co.kr/en/view/143609/south-korea-to-speed-bci-clinical-trials-push-with-brainlink-initiative",
      "secondary_links": [],
      "confidence": null,
@@ -153,98 +199,6 @@
       "record_id": "NN-20261227-002"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261225-002",
-     "visibility": "internal",
-     "title": "Beijing Academy of Artificial Intelligence (BAAI, 智源研究院) releases and fully open-sources BrainToken, a cross-species, multimodal neural-data encoder that maps human, macaque and mouse neural and behavioral recordings into one discrete vocabulary",
-     "summary": "On Dec 25, 2026, the Beijing Academy of Artificial Intelligence (BAAI, 北京智源人工智能研究院) released and fully open-sourced BrainToken, described as the core encoder of its 'Wujie Brainμ' brain-science foundation model, which maps eight types of neural-activity and behavioral/physiological recordings from humans, macaques and mice into one shared discrete vocabulary. NetEase reports the models were built on about 1,000 public and partner datasets (about 86,000 individuals, 6.3 million neurons and 899,000 hours of recordings), that BrainToken-based models led 42 of 60 cross-species evaluations against 16 specialized reference models, and that BAAI also launched the BrainRosetta open data platform and a Brainμ-MCP tool service (figures are as reported by the releasing institute and media).",
-     "category": "Software & AI",
-     "subcategory": null,
-     "date_published": "2026-12-25",
-     "date_discovered": "2026-12-25T02:11-06:00",
-     "date_updated": "2026-12-25T02:11-06:00",
-     "is_new": false,
-     "link": "https://www.stcn.com/article/detail/4395642.html",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 46,
-     "score_original": {
-      "value": "46",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Securities Times / People's Finance News (证券时报·人民财讯); also NetEase Tech",
-      "hub_relevance": "An openly released cross-species encoder for neural and behavioral recordings, paired with an open data platform, is relevant context for neural-data analysis tooling, though benchmarks are institute-reported; industry/open-model context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Financial/tech media (research-institute open model release; institute-reported benchmarks; corroborated by NetEase Tech, Dec 25)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 224,
-      "record_id": "NN-20261225-002"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261225-001",
-     "visibility": "internal",
-     "title": "Shanghai invasive bidirectional BCI company SiClink (曦涟科技) completes a new financing round of over RMB 100 million, co-invested by Shenzhen Capital Group, Vision Knight Capital and others, with Hillhouse Venture Capital and Lanchi Ventures increasing their stakes",
-     "summary": "On Dec 25, 2026, Shanghai-based SiClink (曦涟科技), which develops invasive bidirectional brain-computer interfaces built on ultra-flexible neural electrodes, said it completed a new financing round of more than RMB 100 million. The round was co-invested by Shenzhen Capital Group, Vision Knight Capital (元璟资本), Orient Fortune Capital, Wuxi Venture Capital, Zhuopu Investment, Industrial Securities Investment and Zero2IPO Holdings, with existing investors Hillhouse Venture Capital and Lanchi Ventures adding to their stakes; NewTimeSpace lists it as an Angel+ round, and the company says it will keep building cross-species, cross-region invasive neural datasets and a closed loop from signal readout to stimulation.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-25",
-     "date_discovered": "2026-12-25T02:11-06:00",
-     "date_updated": "2026-12-25T02:11-06:00",
-     "is_new": false,
-     "link": "http://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiepr7209926.shtml",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 38,
-     "score_original": {
-      "value": "38",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "PEdaily (投资界) via Sina Finance; also NewTimeSpace and Dahe Cube",
-      "hub_relevance": "A nine-figure RMB round for an invasive bidirectional BCI and neural-data company adds to continued Chinese investment in implantable neural interfaces and neural datasets; industry context only, with no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Financial media (funding announcement; corroborated by NewTimeSpace and Dahe Cube, Dec 25)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 223,
-      "record_id": "NN-20261225-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -253,13 +207,13 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-27T02:03:00-06:00",
+   "last_refreshed": "2026-12-28T01:58:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window 2026-12-20..27. OpenAlex (641 Atlas IDs + 16 topics), Europe PMC, Crossref: 0 errors, 359 unique works (4 sheet dupes, 8 prev-run skipped dupes, 1 existing-relationship hit [Dougherty eLife author response, logged not surfaced], 6 Outreach Log overlaps). Evaluated 14 behavioral/rodent/WashU candidates; 2 qualified: OPP-092 Martin R. Ralph (U Toronto, Sales 53 / Collab 76, high, +13 stated bonus; notable >=70 -> Hub - Director notified) and OPP-093 Max E. Joffe (U Pittsburgh, Sales 62 / Collab 46, medium, +5 inferred bonus). Backfilled 2 resolved Atlas IDs (OPP-090 ATL-000690, OPP-091 ATL-000691; Relationships already present). Filed 2 Atlas Resolution Requests (REQ-OPP-OPP-092, REQ-OPP-OPP-093). 0 pending evaluations.",
-   "next_run": "2026-12-28 ~01:55 CT",
-   "rows_added_last_run": 2,
-   "new_items_count": 2,
-   "no_new_items": false,
+   "last_run_note": "Window 2026-12-21..12-28; OpenAlex (648 Atlas IDs + topics), Europe PMC, Crossref all ok, 0 errors. 353 works; 6 already in sheet, 322 screened on prior runs, 25 new screened, 2 deep-evaluated (Mendoza CNRS circadian METH 10.3389/fnins.2026.1991486; Ukrainian rat war-stress 10.15407/fz72.05.032), none met bar (>=50, medium+). No pending evaluations. No existing-relationship or Outreach Log hits. Backfilled Atlas ID for OPP-092 (ATL-000692) and OPP-093 (ATL-000693) from resolved requests; Relationships rows already present. No new Resolution Requests.",
+   "next_run": "2026-12-29 ~01:53 CT",
+   "rows_added_last_run": 0,
+   "new_items_count": 0,
+   "no_new_items": true,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
@@ -274,8 +228,8 @@
      "subcategory": "Scientific research collaboration / existing product sales (circadian wheel-running & scalable dyadic social interaction hardware)",
      "date_published": "2026-12-26",
      "date_discovered": "2026-12-27",
-     "date_updated": "2026-12-27",
-     "is_new": true,
+     "date_updated": "2026-12-28",
+     "is_new": false,
      "link": "https://journals.sagepub.com/doi/10.1177/07487304261509652",
      "secondary_links": [
       "https://doi.org/10.1177/07487304261509652"
@@ -372,8 +326,8 @@
      "subcategory": "Existing product sales / scientific research collaboration (scalable two-bottle choice mouse opioid-intake monitoring)",
      "date_published": "2026-12-26",
      "date_discovered": "2026-12-27",
-     "date_updated": "2026-12-27",
-     "is_new": true,
+     "date_updated": "2026-12-28",
+     "is_new": false,
      "link": "https://doi.org/10.1111/adb.70214",
      "secondary_links": [],
      "confidence": "medium",
@@ -994,17 +948,111 @@
    "title": "Funded Research",
    "source": "Hub - Funding Scout",
    "cadence": "Weekly Mon 3:30 AM; monthly recheck 1st",
-   "last_refreshed": "2026-12-21T02:00:00-06:00",
+   "last_refreshed": "2026-12-28T02:03:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window Dec 11-21: 652 NIH notices (307 continuations, 14 WashU) and 65 NSF awards screened (word-boundary keywords; NIH award type from project prefix; full-window pull). 1 new opportunity added: OPP-022 Sharan Ram Srinivasan (K08NS134624, Univ of Michigan; SCA1 mouse 12-wk voluntary wheel-running corroborated in PMID 42310491 -> Hub Wheel with Hublink / BEAM3 / Treadmill). 10 evaluated awards added to Grants (rows 186-195). Atlas: 1 new request filed (REQ-FUN-OPP-022 with ORCID 0000-0003-2729-6625, OpenAlex A5014931443, NIH 10848307); OPP-021 (Shin Yamazaki) still pending/unmatched in Atlas (OpenAlex A5033142460 / ORCID 0000-0002-6691-1531 noted). No Decline/Closed rows re-surfaced; no active-row changes or existing-PI new awards in window. No source failures; Products sheet + Neurotech Hub site and store re-checked. Next opp id OPP-023.",
-   "next_run": "2026-12-28 2:00 AM CT",
-   "rows_added_last_run": 1,
+   "last_run_note": "Window Dec 18-28: 78 NIH notices (38 non-competing continuations, 30 new, 3 supplements; holiday posting lull) and 38 NSF awards (mostly CISE/conference/travel; no relevant BIO/neuro awards) screened with word-boundary keywords, NIH award type inferred from project-number prefix, full-window pull. WashU: 1 award (Ornitz R01HL176901, lung; no Hub match). 1 new opportunity: OPP-023 Kamal Rahmouni (5R01HL172944-03, Univ of Iowa; explicit mouse drinking/fluid-balance measures -> Two-bottle Sipper Hub / FlightCap; Sales 50, Collab 41, confidence Low-Medium; drinking-measurement method not confirmed in publications). 5 evaluated awards added to Grants (rows 196-200: Rahmouni R01HL172944, Giovanniello R00MH135177, Weber R01HL172283, Cummings R01HL176932, Hopp R01DK145541). Updated OPP-022: Atlas resolved ATL-000680 (Atlas ID and atlas_status filled; Relationships row already existed). Atlas: 1 new request REQ-FUN-OPP-023 (ORCID 0000-0001-5136-6748, OpenAlex A5007805428, NIH 8558934); OPP-021 (Yamazaki) still not_found in Atlas. No new notices on active rows (OPP-001 Pursue). Notes: Resolution Requests grid was full, so the request was added with append (row 1154); anonymous OpenAlex hit 429, retried with API key; direct store fetch failed but site/store page reachable via web fetch (Sipper Hub page live; Products sheet Last Verified 2026-12-28). Run finished after the ~2 AM target.",
+   "next_run": "2027-01-04 02:00 CT",
+   "rows_added_last_run": 6,
    "new_items_count": 0,
    "no_new_items": true,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "funding",
+     "item_id": "funding:OPP-023",
+     "visibility": "internal",
+     "title": "Neuronal Cilia in Hypertension",
+     "summary": "Explicit: abstract states the team will evaluate how conditional ablation of supraoptic-nucleus primary cilia (and AT1aR deficiency) affects blood pressure, drinking, urine volume, sodium, plasma osmolality and sympathetic traffic in hypertensive mice, i.e., repeated drinking/fluid-intake measurement across mouse cohorts. Not stated: how drinking is measured (could be metabolic cages or graduated bottles). Related PI work (Europe PMC: PMID 40744313, 38223458, 40560450) centers on BBSome/leptin regulation of energy balance and body weight in mice, so food intake is a plausible secondary measure (inferred).",
+     "category": "Funded Research",
+     "subcategory": "External",
+     "date_published": "2026-12-18",
+     "date_discovered": null,
+     "date_updated": "2026-12-28",
+     "is_new": false,
+     "link": "https://reporter.nih.gov/project-details/11494323",
+     "secondary_links": [],
+     "confidence": "low-medium",
+     "score": 50,
+     "score_original": {
+      "sales": "50",
+      "collab": "41",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)",
+      "sales_components": "18/13/10/0/9",
+      "collab_components": "14/12/5/0/10"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000694"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-007",
+       "name": "FlightCap Lick and Liquid Sensor",
+       "store_url": "https://neurotechhub.wustl.edu/items/flightcap-lick-and-liquid-sensor/",
+       "github_url": "https://github.com/Neurotech-Hub/FlightCap"
+      },
+      {
+       "product_id": "PRD-009",
+       "name": "Two-bottle Sipper Hub",
+       "store_url": "https://neurotechhub.wustl.edu/items/two-bottle-sipper-hub/",
+       "github_url": null
+      },
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      },
+      {
+       "product_id": "PRD-034",
+       "name": "Engineering and prototyping services",
+       "store_url": null,
+       "github_url": null
+      },
+      {
+       "product_id": "PRD-035",
+       "name": "FED3 (Feeding Experimentation Device 3)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED3"
+      }
+     ],
+     "people": [
+      {
+       "name": "KAMAL RAHMOUNI",
+       "institution": "UNIVERSITY OF IOWA",
+       "atlas_id": "ATL-000694",
+       "role_note": "PI"
+      }
+     ],
+     "details": {
+      "award_id": "R01HL172944",
+      "agency": "NIH (NHLBI)",
+      "award_type": "non-competing continuation (5R01HL172944-03)",
+      "award_amount_usd": 681375,
+      "amount_basis": "fiscal-year award amount",
+      "notice_date": "2026-12-18",
+      "project_end": "2028-11-30",
+      "is_deadline": false,
+      "need_basis": "explicit (mouse drinking / body-fluid balance measures in Aims); inferred (automated home-cage lick/volume logging; possible food-intake logging)",
+      "hub_match_raw": "Two-bottle Sipper Hub (Available, from $29) and FlightCap Lick and Liquid Sensor (Pre-order, from $99; mL-level and per-lick data, pairs with Hublink) for automated home-cage drinking measurement; Hublink for wireless logging. FED3 (Supported open-source) only if food intake is also tracked (inferred). No custom engineering need stated.",
+      "recommended_action": "No prior contact in Outreach Log. Before any outreach (only if Matt authorizes), check recent Rahmouni lab papers' methods for how water intake is measured (metabolic cages vs bottles); if manual bottles, Sipper Hub/FlightCap is a low-cost fit. Year 3 of 4 (ends 2028-11-30).",
+      "bot_review_status": "pending human review",
+      "atlas_status": "PENDING REQUEST"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
+      "tab": "Opportunities",
+      "row": 24,
+      "record_id": "OPP-023"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "funding",
      "item_id": "funding:OPP-022",
@@ -1015,7 +1063,7 @@
      "subcategory": "External",
      "date_published": "2026-12-11",
      "date_discovered": null,
-     "date_updated": "2026-12-21",
+     "date_updated": "2026-12-28",
      "is_new": false,
      "link": "https://reporter.nih.gov/project-details/11468421",
      "secondary_links": [],
@@ -1083,7 +1131,7 @@
       "hub_match_raw": "Hub Wheel with Hublink (Available) for >1-month/charge wireless wheel-turn and environmental logging across prolonged voluntary exercise cohorts; Body Event Analysis Module 3 (BEAM3) (Available) for continuous home-cage motor activity phenotyping; Motorized Rodent Treadmill (Available) optional if testing controlled forced exercise. No product capability claimed beyond store listings.",
       "recommended_action": "No prior contact in Outreach Log. Check PMC13482548 methods for the current running-wheel setup before any outreach (outreach only if Matt authorizes). Three full years remain on this K08 (ends 2029-11-30) as PI builds an independent translational ataxia lab.",
       "bot_review_status": "pending human review",
-      "atlas_status": "PENDING REQUEST"
+      "atlas_status": "RESOLVED ATL-000680"
      },
      "source_record": {
       "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
@@ -1588,76 +1636,6 @@
       "record_id": "OPP-004"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "funding",
-     "item_id": "funding:OPP-005",
-     "visibility": "internal",
-     "title": "Spatiotemporal control of transcutaneous spinal cord stimulation for motor function in SCI",
-     "summary": "Human tSCS parameter mapping with muscle recruitment/torque measurement",
-     "category": "Funded Research",
-     "subcategory": "WashU",
-     "date_published": "2026-08-07",
-     "date_discovered": null,
-     "date_updated": "2026-10-26",
-     "is_new": false,
-     "link": "https://reporter.nih.gov/project-details/11399161",
-     "secondary_links": [],
-     "confidence": "low-medium",
-     "score": 68,
-     "score_original": {
-      "sales": "54",
-      "collab": "68",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)",
-      "sales_components": "12/12/14/8/8",
-      "collab_components": "16/14/7/11/20"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000154"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-005",
-       "name": "Tensioned Rodent Unloading Support System (TRUSS)",
-       "store_url": "https://neurotechhub.wustl.edu/items/tensioned-rodent-unloading-support-system-truss/",
-       "github_url": "https://github.com/Neurotech-Hub/StepScreen-Arduino/tree/main/examples/Truss"
-      }
-     ],
-     "people": [
-      {
-       "name": "Ismael Seanez",
-       "institution": "WASHINGTON UNIVERSITY",
-       "atlas_id": "ATL-000154",
-       "role_note": "PI"
-      }
-     ],
-     "details": {
-      "award_id": "R01HD119104",
-      "agency": "NICHD",
-      "award_type": "non-competing continuation",
-      "award_amount_usd": 570718,
-      "amount_basis": "fiscal-year award amount",
-      "notice_date": "2026-08-07",
-      "project_end": "2030-08-31",
-      "is_deadline": false,
-      "need_basis": "explicit (stimulation + torque quantification); inferred (custom fixtures/electronics)",
-      "hub_match_raw": "Custom PCB/embedded, 3D-printed fixtures, bench testing (engineering services); TRUSS concept not human-scale",
-      "recommended_action": "Collaboration conversation on custom rigs/sensing; no catalog product fit",
-      "bot_review_status": "pending human review",
-      "atlas_status": "RESOLVED ATL-000154"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
-      "tab": "Opportunities",
-      "row": 6,
-      "record_id": "OPP-005"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -1666,11 +1644,11 @@
    "title": "Innovation Opportunities",
    "source": "Hub - Innovation Scout",
    "cadence": "Weekly Mon 3:30 AM",
-   "last_refreshed": "2026-12-14T02:00:00-06:00",
+   "last_refreshed": "2026-12-28T01:52:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Tracker: added INN-026 (NIH BBQS organismal U01, RFA-DA-28-014) and INN-027 (Droplet reward-delivery hypothesis); updated 13 rows (INN-001,003,004,005,007,009,010,011,012,013,014,021,023): hardware-priority re-scoring (INN-011 and INN-013 to High, INN-014 to Medium), lead-time flags, dead source link removed (INN-005). Products sheet: added PRD-038..041 (4 rows), refreshed Last Verified on 37 rows, notes on PRD-003/006/010. Dec 14 notes: PRD-006 Juxta Gen5 was set to Not for sale on Dec 7 (product page says sales on hold during 6th-gen development) and the behavioral-hardware scoring priority took effect. NIH watch list checked (INN-001, 006, 010, 019, 022): no changes. Digest Page updated in place after the run (executor could not write it). Errors/gaps: grants.nih.gov returned 404 for RFA-NS-27-001 and RFA-DA-28-014 pages (dates for INN-026 verified via GovTribe mirror + Simpler.Grants.gov); par.nsf.gov BoomBox paper link timed out; measuringbehavior.org DOME page 404 (removed). Teammate agents not consulted.",
-   "next_run": "Mon Dec 21, 2026 ~3:30 AM CT",
-   "rows_added_last_run": 2,
+   "last_run_note": "Tracker: 0 added, 7 updated (INN-005 Juxta6 UNC field test; INN-009 acoustic-risk review submitted; INN-011 new field evidence; INN-013 FED4 25-unit beta + FeederSim; INN-007/012/026 lead-time refresh). NIH watch list rechecked, no changes. Products: added PRD-044 FeederSim; Last Verified refreshed on 43 rows; store unchanged. GitHub REST API rate-limited, used GitHub connector search instead. NINDS/NIH webinar/GovTribe links 403 (bot block), not re-verified. Digest Page updated in place.",
+   "next_run": "2027-01-04 01:45 CT",
+   "rows_added_last_run": 1,
    "new_items_count": 0,
    "no_new_items": true,
    "visible_count": 8,
@@ -1682,12 +1660,12 @@
      "item_id": "innovation:INN-026",
      "visibility": "internal",
      "title": "NIH BRAIN BBQS 'Transformative Research on Behavior at the Organismal Level' U01 (RFA-DA-28-014): posted Dec 7, 2026; due Feb 9, 2027, Oct 13, 2027, Feb 9, 2028, Oct 13, 2028",
-     "summary": "Posted Dec 7, 2026 (v1) and open. The NOFO funds the development AND validation of new approaches for synchronized, real-time collection of high-resolution behavioral, physiological (including brain activity) and environmental data from freely behaving subjects in naturalistic settings, in human and/or non-human animals. It is a cooperative agreement; awardees join the BBQS Consortium and use the EMBER repository. Not responsive: applications aimed mainly at modeling a disease, lacking synchronized multimodal measurement, or relying only on restrictive lab settings. It complements INN-010 (sensor development U01, final round Jun 15, 2027). Hub fit: Hublink, Juxta, BEAM3/Hub Wheel and SFP could supply the behavior and environment channels and the synchronization, but a neuroscience PI who records neural/physiological data in freely moving animals is needed and the Hub would be the engineering partner. Universities are eligible. Timing: Feb 9, 2027 is ~8 weeks out, which clears 6 weeks of admin but not 3-6 months of development, so it is not realistic; Oct 13, 2027 (~43 weeks) is the target. Boosted on the behavioral-hardware scoring priority because it pays for validation of new behavior-measurement tools. Verification note: dates were read from the full announcement text as mirrored by GovTribe (Dec 7, 2026); simpler.grants.gov confirms posted Dec 7, 2026, closing Oct 13, 2028, $10M and 10 awards, and grants.nih.gov returned 404 from this box, so re-confirm dates on the NIH Guide before committing.",
+     "summary": "Posted Dec 7, 2026 (v1) and open. The NOFO funds the development AND validation of new approaches for synchronized, real-time collection of high-resolution behavioral, physiological (including brain activity) and environmental data from freely behaving subjects in naturalistic settings, in human and/or non-human animals. It is a cooperative agreement; awardees join the BBQS Consortium and use the EMBER repository. Not responsive: applications aimed mainly at modeling a disease, lacking synchronized multimodal measurement, or relying only on restrictive lab settings. It complements INN-010 (sensor development U01, final round Jun 15, 2027). Hub fit: Hublink, Juxta, BEAM3/Hub Wheel and SFP could supply the behavior and environment channels and the synchronization, but a neuroscience PI who records neural/physiological data in freely moving animals is needed and the Hub would be the engineering partner. Universities are eligible. Timing: Feb 9, 2027 is ~8 weeks out, which clears 6 weeks of admin but not 3-6 months of development, so it is not realistic; Oct 13, 2027 (~43 weeks) is the target. Boosted on the behavioral-hardware scoring priority because it pays for validation of new behavior-measurement tools. Verification note: dates were read from the full announcement text as mirrored by GovTribe (Dec 7, 2026); simpler.grants.gov confirms posted Dec 7, 2026, closing Oct 13, 2028, $10M and 10 awards, and grants.nih.gov returned 404 from this box, so re-confirm dates on the NIH Guide before committing. 2026-12-28: Simpler.Grants.gov re-checked (no change; last updated Dec 7, 2026). Feb 9, 2027 is now ~6 weeks out and no longer actionable; Oct 13, 2027 (~41 weeks) remains the target.",
      "category": "Innovation",
      "subcategory": "Funding",
      "date_published": null,
      "date_discovered": "2026-12-14",
-     "date_updated": "2026-12-21",
+     "date_updated": "2026-12-28",
      "is_new": false,
      "link": "https://simpler.grants.gov/opportunity/361205",
      "secondary_links": [
@@ -1741,7 +1719,7 @@
       "effort": "High",
       "priority": "High",
       "recommended_action": "Add to the NIH watch list. By spring 2027 identify a WashU behavioral-neuroscience PI who records neural/physiological data in freely moving animals, then choose between this (Oct 13, 2027) and INN-010 (Jun 15, 2027) for the same asset. Skip Feb 9, 2027. No outreach yet.",
-      "bot_status": "Open (posted Dec 7, 2026; Feb 9, 2027 not realistic (~7 weeks); target Oct 13, 2027; closes Oct 13, 2028)"
+      "bot_status": "Open (posted Dec 7, 2026; Feb 9, 2027 not actionable (~6 weeks); target Oct 13, 2027 (~41 weeks); closes Oct 13, 2028)"
      },
      "source_record": {
       "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
@@ -2040,16 +2018,17 @@
      "item_id": "innovation:INN-011",
      "visibility": "internal",
      "title": "NSF DBI Infrastructure Innovation for Biological Research (NSF 23-578), Instrumentation area: field-behavior instrumentation",
-     "summary": "The NSF BIO Innovation program funds new, significantly redesigned, or newly adapted instruments and methods with uses beyond one lab. Proposals are accepted anytime. ACORN (scheduled, logged, weatherproof playback) and Juxta (wearable social proximity logging) fit field ecology and animal-behavior research that NSF BIO supports and NIH usually doesn't. Matt's red squirrel and Kluane background gives a credible field-ecology use case. NSF BIO doesn't fund biomedical work, so the framing must be ecological and evolutionary. ACORN isn't shipping yet. 2026-12-14: Priority raised Medium to High. Boosted on the behavioral-hardware scoring priority. NSF BIO instrumentation funds new field-behavior instruments with uses beyond one lab, which can cover characterization and documentation, but ACORN is not shipping and has no published validation yet, so the case rests on a plan, not evidence.",
+     "summary": "The NSF BIO Innovation program funds new, significantly redesigned, or newly adapted instruments and methods with uses beyond one lab. Proposals are accepted anytime. ACORN (scheduled, logged, weatherproof playback) and Juxta (wearable social proximity logging) fit field ecology and animal-behavior research that NSF BIO supports and NIH usually doesn't. Matt's red squirrel and Kluane background gives a credible field-ecology use case. NSF BIO doesn't fund biomedical work, so the framing must be ecological and evolutionary. ACORN isn't shipping yet. 2026-12-14: Priority raised Medium to High. Boosted on the behavioral-hardware scoring priority. NSF BIO instrumentation funds new field-behavior instruments with uses beyond one lab, which can cover characterization and documentation, but ACORN is not shipping and has no published validation yet, so the case rests on a plan, not evidence. 2026-12-28: new field evidence from the December 2026 newsletter: Juxta6 field test with UNC's Petrullo Lab (20 tags, ~147,000 Bluetooth sightings, no session data gaps) ahead of a spring gray-squirrel deployment, and a submitted acoustic-risk review tied to ACORN. Both strengthen the ecological framing; still no published device validation.",
      "category": "Innovation",
      "subcategory": "Funding",
      "date_published": null,
      "date_discovered": "2026-11-02",
-     "date_updated": "2026-12-21",
+     "date_updated": "2026-12-28",
      "is_new": false,
      "link": "https://www.nsf.gov/funding/opportunities/innovation-infrastructure-innovation-biological-research",
      "secondary_links": [
-      "https://simpler.grants.gov/opportunity/4da9bd7f-6bf3-4b54-9a5c-b82ff115a92c"
+      "https://simpler.grants.gov/opportunity/4da9bd7f-6bf3-4b54-9a5c-b82ff115a92c",
+      "https://us5.campaign-archive.com/?u=6391f76836f7cfd6d42fd5c61&id=72d49fdf05"
      ],
      "confidence": "medium",
      "score": null,
@@ -2095,12 +2074,12 @@
      "item_id": "innovation:INN-012",
      "visibility": "internal",
      "title": "NSF I-Corps customer discovery: regional Great Lakes Hub course leading to National Teams (up to $50K)",
-     "summary": "Several tracker items (INN-003 bundle, INN-004 Juxta licensing, INN-005 group-housing gap) are held back by missing demand data. I-Corps pays for structured customer discovery (about 20+ interviews) and gives a defensible market read before OTM or licensing talks. WashU is a Great Lakes I-Corps Hub partner. National Teams (NSF 25-549) accepts proposals anytime, up to $50K, with Winter 2027 cohort orientations Jan 14, Feb 1, and Feb 22, 2027. Eligibility requires either an NSF research award in the last 5 years or completing a regional I-Corps course with a recommendation letter. Hub eligibility isn't verified, and a team needs an entrepreneurial lead plus an independent industry mentor. 2026-12-14 timing check: cohort dates re-verified on NSF (Winter #1 orientation Jan 14, #2 Feb 1, #3 Feb 22, 2027). Jan 14 and Feb 1 are inside ~7 weeks and not actionable; Feb 22 (~10 weeks) is only realistic if eligibility is already settled, otherwise plan for a later cohort whose dates NSF has not yet posted.",
+     "summary": "Several tracker items (INN-003 bundle, INN-004 Juxta licensing, INN-005 group-housing gap) are held back by missing demand data. I-Corps pays for structured customer discovery (about 20+ interviews) and gives a defensible market read before OTM or licensing talks. WashU is a Great Lakes I-Corps Hub partner. National Teams (NSF 25-549) accepts proposals anytime, up to $50K, with Winter 2027 cohort orientations Jan 14, Feb 1, and Feb 22, 2027. Eligibility requires either an NSF research award in the last 5 years or completing a regional I-Corps course with a recommendation letter. Hub eligibility isn't verified, and a team needs an entrepreneurial lead plus an independent industry mentor. 2026-12-14 timing check: cohort dates re-verified on NSF (Winter #1 orientation Jan 14, #2 Feb 1, #3 Feb 22, 2027). Jan 14 and Feb 1 are inside ~7 weeks and not actionable; Feb 22 (~10 weeks) is only realistic if eligibility is already settled, otherwise plan for a later cohort whose dates NSF has not yet posted. 2026-12-28: NSF cohorts page re-checked live: still Winter 2027 only (Jan 14, Feb 1, Feb 22 orientations); Feb 22 is ~8 weeks out and tight; no Spring 2027 dates posted yet.",
      "category": "Innovation",
      "subcategory": "Commercialization",
      "date_published": null,
      "date_discovered": "2026-11-02",
-     "date_updated": "2026-12-21",
+     "date_updated": "2026-12-28",
      "is_new": false,
      "link": "https://www.nsf.gov/funding/initiatives/i-corps/national-teams-applicants",
      "secondary_links": [
@@ -2155,7 +2134,7 @@
       "effort": "Medium",
       "priority": "Medium",
       "recommended_action": "Check whether any Hub-affiliated faculty hold a recent NSF award; otherwise ask Skandalaris about the next regional course open to WashU teams (Spring 2027 Great Lakes courses are listed as applications opening soon)",
-      "bot_status": "Open (rolling; Winter Cohort #1 Jan 14 & #2 Feb 1 inside 6 weeks; #3 Feb 22 tight; Spring 2027 realistic)"
+      "bot_status": "Open (rolling; Winter Cohort #1 Jan 14 & #2 Feb 1 inside 6 weeks; #3 Feb 22 (~8 weeks) tight; Spring 2027 dates not yet posted)"
      },
      "source_record": {
       "sheet_url": "https://docs.google.com/spreadsheets/d/11SELpAX8HMzIxqVV9LnLWHqowdQj1oH9HEhWG5qUKPE/edit",
