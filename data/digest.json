@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T03:23:39-06:00",
+ "generated_at": "2026-12-29T03:25:44-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-28",
+ "edition_date": "2026-12-29",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -17,7 +17,7 @@
   {
    "key": "news",
    "title": "News",
-   "count": 3
+   "count": 6
   },
   {
    "key": "opportunity",
@@ -51,17 +51,155 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-28T02:09:00-06:00",
+   "last_refreshed": "2026-12-29T02:11:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Added NN-20261228-001 (Sondo Medical seed funding for focused-ultrasound blood-brain barrier opening; 30). 37 candidates reviewed, 15 duplicates skipped; rest minor/stale/features/research during holiday lull. No sheet write failures; non-blocking source issues: GlobeNewswire, TechNode and Axion BioSystems 403; reccy Cortex direct fetch 429 (read via web fetch); Bruker returned a bot-check page. No scores >= 90.",
-   "next_run": "2026-12-29 2:00 AM CT",
-   "rows_added_last_run": 1,
-   "new_items_count": 1,
+   "last_run_note": "Added NN-20261229-001 China's NMPA three-year BCI device plan (46); NN-20261229-002 Hubei 2026-2030 BCI action plan (38); NN-20261229-003 Emotiv and Donut Robotics brain-controlled humanoid partnership (40). 45 candidates reviewed, 15 duplicates skipped; rest minor/stale/features/research during holiday week. No sheet write failures and no scores >= 90. Non-blocking source issues: some Google News RSS and reccy Cortex direct requests returned 429 (reccy read via web fetch); Fierce Biotech, MassDevice, MobiHealthNews, Endpoints and GlobeNewswire returned 403; Medgadget timed out.",
+   "next_run": "2026-12-30 2:00 AM CT",
+   "rows_added_last_run": 3,
+   "new_items_count": 3,
    "no_new_items": false,
-   "visible_count": 3,
+   "visible_count": 6,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20261229-001",
+     "visibility": "internal",
+     "title": "China's NMPA approves 'Juzhi Action', a three-year plan to refine BCI medical device review, standards and testing rules and curb unchecked market entry",
+     "summary": "China's National Medical Products Administration announced on Dec 28, 2026 that a meeting chaired by Commissioner Huang Guo on Dec 27 approved the 'Juzhi Action' plan for innovative, high-quality development of brain-computer interface medical devices. The three-year plan aims to improve full-chain services, review and monitoring rules, standards, testing capacity and product safety, while calling for better coordination to prevent a rush of companies into the sector.",
+     "category": "Other",
+     "subcategory": null,
+     "date_published": "2026-12-28",
+     "date_discovered": "2026-12-29T02:11-06:00",
+     "date_updated": "2026-12-29T02:11-06:00",
+     "is_new": true,
+     "link": "https://finance.sina.com.cn/roll/2026-12-28/doc-inkfsxec0186266.shtml",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 46,
+     "score_original": {
+      "value": "46",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Shanghai Securities News (上证报) via Sina Finance",
+      "hub_relevance": "Sets national regulatory expectations for BCI device developers in China, providing policy context for translating neural recording and stimulation prototypes into regulated medical devices; no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Policy (financial media report of NMPA announcement)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": "Verified via Sina Finance reproduction of Shanghai Securities News report; corroborated by Inside BCI. Distinct from MIIT EEG data format standard NN-20261227-001."
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 228,
+      "record_id": "NN-20261229-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261229-003",
+     "visibility": "internal",
+     "title": "Emotiv and Donut Robotics announce a partnership to debut EEG-controlled humanoid robot at CES 2027",
+     "summary": "Emotiv and Japanese humanoid maker Donut Robotics announced a partnership pairing Emotiv's non-invasive EEG technology with Donut Robotics' robots; at CES 2027, an operator wearing an Emotiv EPOC X headset is to direct the cinnamon 2 humanoid without voice commands, a joystick or a touchscreen. The companies are initially targeting loud worksites, followed by healthcare and assistive settings.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-28",
+     "date_discovered": "2026-12-29T02:11-06:00",
+     "date_updated": "2026-12-29T02:11-06:00",
+     "is_new": true,
+     "link": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 40,
+     "score_original": {
+      "value": "40",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Emotiv via PR Newswire",
+      "hub_relevance": "Shows a commercial EEG platform extending into real-time control of external robotic devices; industry context for closed-loop neural interfaces rather than a tool for Hub-supported labs.",
+      "related_assets_raw": null,
+      "evidence_type": "Company press release (partnership and planned demonstration)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": "New partnership announcement, distinct from routine CES exhibitor previews; demonstration has not yet occurred."
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 230,
+      "record_id": "NN-20261229-003"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20261229-002",
+     "visibility": "internal",
+     "title": "Hubei issues a 2026-2030 brain-computer interface action plan, with the province and Wuhan committing at least RMB 30 million annually",
+     "summary": "Hubei announced a 2026-2030 action plan and accompanying policy measures to build a national hub for translating medical-engineering BCI research, including four types of public platforms, clinical datasets covering more than 20 diseases and at least 30 demonstration application scenarios. Hubei and Wuhan will provide at least RMB 30 million per year in fiscal support, and the plan covers invasive and non-invasive BCIs, brain-controlled embodied intelligence and other neural interfaces.",
+     "category": "Other",
+     "subcategory": null,
+     "date_published": "2026-12-29",
+     "date_discovered": "2026-12-29T02:11-06:00",
+     "date_updated": "2026-12-29T02:11-06:00",
+     "is_new": true,
+     "link": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfumfq1347143.shtml",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 38,
+     "score_original": {
+      "value": "38",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "China News Service (中国新闻网) via Sina Finance",
+      "hub_relevance": "Hubei's planned public platforms and BCI translation program are comparable to the Hub's role in moving neuroscience tools toward practical use; policy context only, with no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Policy (news agency report of Hubei provincial government announcement)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": "Published date is the article's date in China (Dec 29, 2026); timestamp corresponds to Dec 28, 2026 22:28 CT. Distinct from Hubei DBS insurance coverage NN-20261109-004."
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 229,
+      "record_id": "NN-20261229-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261228-001",
@@ -73,7 +211,7 @@
      "date_published": "2026-12-28",
      "date_discovered": "2026-12-28T02:09-06:00",
      "date_updated": "2026-12-28T02:09-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.neurabc.com/focused-ultrasound-for-blood-brain-barrier-opening-sondo-medical-raises-tens-of-millions-of-yuan-in-seed-funding/",
      "secondary_links": [],
      "confidence": null,
@@ -207,17 +345,108 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-28T01:58:00-06:00",
+   "last_refreshed": "2026-12-29T02:04:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window 2026-12-21..12-28; OpenAlex (648 Atlas IDs + topics), Europe PMC, Crossref all ok, 0 errors. 353 works; 6 already in sheet, 322 screened on prior runs, 25 new screened, 2 deep-evaluated (Mendoza CNRS circadian METH 10.3389/fnins.2026.1991486; Ukrainian rat war-stress 10.15407/fz72.05.032), none met bar (>=50, medium+). No pending evaluations. No existing-relationship or Outreach Log hits. Backfilled Atlas ID for OPP-092 (ATL-000692) and OPP-093 (ATL-000693) from resolved requests; Relationships rows already present. No new Resolution Requests.",
-   "next_run": "2026-12-29 ~01:53 CT",
-   "rows_added_last_run": 0,
-   "new_items_count": 0,
-   "no_new_items": true,
+   "last_run_note": "Window 2026-12-22..2026-12-29; OpenAlex (644 Atlas IDs + 16 topics), Europe PMC, Crossref: 259 works, 0 errors; 5 dup sheet, 219 previously screened, 35 new screened. Added OPP-094 (Corlatti/Morocutti, Freiburg, BLE proximity loggers in marmots; Collab 75, Sales 33, medium). 2 Atlas resolution requests filed. Dougherty (existing relationship) eLife author response 10.7554/elife.111657 seen again; no sheet row. No pending evaluations; no resolved requests to backfill.",
+   "next_run": "2026-12-30 ~02:00 CT",
+   "rows_added_last_run": 1,
+   "new_items_count": 1,
+   "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-094",
+     "visibility": "internal",
+     "title": "Investigating Social and Spatial Behavior Using Miniaturized Animal-Borne Proximity Loggers",
+     "summary": "Better-validated, interpretable proximity-logger data for social-network and home-range estimates in free-living animals (authors state that alignment of automated logger records with visual observation is unclear and hampers interpretation and cross-study comparison).",
+     "category": "Research Lead",
+     "subcategory": "Scientific research collaboration (validation of animal-borne BLE proximity loggers for social and spatial behavior in free-living rodents)",
+     "date_published": "2026-12-28",
+     "date_discovered": "2026-12-29",
+     "date_updated": "2026-12-29",
+     "is_new": true,
+     "link": "https://doi.org/10.1002/ece3.74945",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 75,
+     "score_original": {
+      "sales": "33",
+      "collab": "75",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000695",
+      "ATL-000696"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-006",
+       "name": "Juxta Social Proximity Loggers (Gen5)",
+       "store_url": "https://neurotechhub.wustl.edu/items/juxta-social-proximity-loggers/",
+       "github_url": "https://github.com/Neurotech-Hub/Juxta5-nRF"
+      },
+      {
+       "product_id": "PRD-010",
+       "name": "Hublink",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
+      },
+      {
+       "product_id": "PRD-012",
+       "name": "Juxta6",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/Juxta6"
+      },
+      {
+       "product_id": "PRD-039",
+       "name": "Hublink Outpost (setup)",
+       "store_url": null,
+       "github_url": "https://github.com/Neurotech-Hub/Hublink-Outpost-Setup"
+      }
+     ],
+     "people": [
+      {
+       "name": "Luca Corlatti",
+       "institution": "Wildlife Ecology and Management, University of Freiburg, Germany",
+       "atlas_id": "ATL-000695",
+       "role_note": "last author"
+      },
+      {
+       "name": "Elena Morocutti",
+       "institution": "Wildlife Ecology and Management, University of Freiburg, Germany",
+       "atlas_id": "ATL-000696",
+       "role_note": "first author"
+      }
+     ],
+     "details": {
+      "washu": "No",
+      "preprint": "No",
+      "doi": "10.1002/ece3.74945",
+      "facts": "Peer-reviewed Ecology and Evolution article (CC-BY 4.0 per Crossref; abstract-only analysis because the Wiley full-text page blocked automated fetch and Europe PMC has not indexed it yet). Stated: Bluetooth Low Energy (BLE) proximity loggers recorded interactions among individuals and with stationary loggers in free-living Alpine marmots (Stelvio National Park, Italian Alps); compared against visual observations of social interactions and locations. Stated: social networks were only partly comparable between methods (lower consistency for weighted strength and for interaction-type-specific observation networks); logger-derived 95% MCP home ranges were ~9% larger than observation-based, with limits of agreement indicating overall comparability. Stated limitation (basis of scalable-equipment bonus): 'it remains unclear how automated records align with traditional data collection methods ... hampering interpretation and comparisons between studies', and no previous application of this technology to home range estimation.",
+      "inferences": "My inferences, not stated by the authors: Scalable-equipment priority +10 (stated) applied to Collab and Sales gap components because the authors frame logger validation as an open problem. The work sits squarely in the Juxta proximity-logger domain (BLE wearables logging proximity, temperature and movement) and Matt's own field background (proximity work in free-living red squirrels), so cross-validation datasets, logger characterization methods, or stationary-node/gateway approaches (Hublink, Hublink Outpost) could be a natural collaboration topic. Abstract does not name the logger make, battery life, or any dissatisfaction with it; no purchasing intent assumed. Juxta is not for sale, so this is collaboration-only.",
+      "product_matches_raw": "Juxta Social Proximity Loggers (Gen5); Juxta6; Hublink; Hublink Outpost (setup)",
+      "recommended_action": "Human review: Matt to decide whether a peer-to-peer research conversation on proximity-logger validation (Juxta field data vs observation) is worth it; verify logger hardware in Methods first. No outreach without approval.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +10 (stated). Collab = instr 25 + gap 12(+10) + topic 15 + proximity 3 + open 10 = 75; Sales = fit 5 + recurring 5 + organism 5 + access 5 + gap 3(+10) = 33 (Juxta not for sale, collaboration-only). Abstract-only; international (Germany); investigators not yet in Atlas (resolution requests filed). Not in Outreach Log.",
+      "bot_state": "New",
+      "analysis_date": "2026-12-29"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 59,
+      "record_id": "OPP-094"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-092",
@@ -848,96 +1077,6 @@
       "tab": "Opportunities",
       "row": 51,
       "record_id": "OPP-086"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-087",
-     "visibility": "internal",
-     "title": "Treadmill training is associated with motor improvement and immunoregulatory remodeling in a progressive Parkinson’s disease mouse model",
-     "summary": "Scalable home-cage voluntary running wheels, budget-friendly motorized treadmills, and home-cage activity loggers to scale cohort sizes and separate voluntary exercise from forced treadmill stress in Parkinson's disease mouse models.",
-     "category": "Research Lead",
-     "subcategory": "Existing product sales / scientific research collaboration (voluntary vs. forced exercise & home-cage motor monitoring)",
-     "date_published": "2026-12-21",
-     "date_discovered": "2026-12-23",
-     "date_updated": "2026-12-24",
-     "is_new": false,
-     "link": "https://doi.org/10.1038/s41531-026-01670-8",
-     "secondary_links": [],
-     "confidence": "high",
-     "score": 69,
-     "score_original": {
-      "sales": "69",
-      "collab": "50",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000686"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-003",
-       "name": "Hub Wheel with Hublink",
-       "store_url": "https://neurotechhub.wustl.edu/items/hub-wheel-with-hublink/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-004",
-       "name": "Motorized Rodent Treadmill",
-       "store_url": "https://neurotechhub.wustl.edu/items/rodent-treadmill/",
-       "github_url": "https://github.com/Neurotech-Hub/StepScreen-Arduino"
-      },
-      {
-       "product_id": "PRD-010",
-       "name": "Hublink",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/HubLink-Server"
-      }
-     ],
-     "people": [
-      {
-       "name": "Chi Wang Ip",
-       "institution": "Universitätsklinikum Würzburg",
-       "atlas_id": "ATL-000686",
-       "role_note": "last/corresponding author"
-      },
-      {
-       "name": "Alexander Grotemeyer",
-       "institution": "Universitätsklinikum Würzburg",
-       "atlas_id": null,
-       "role_note": "first author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "No",
-      "doi": "10.1038/s41531-026-01670-8",
-      "facts": "Verified from CC-BY 4.0 npj Parkinson's Disease full text (published 2026-12-21): N=80 male C57Bl/6J mice (40 AAV1/2-A53T-hαSYN, 40 empty vector) across 4 groups (run vs. non-run). Forced treadmill training ran 40 min/day, 5 days/week for 5 weeks on an Ugo Basile Treadmill NG (47300) with air-puff motivation, plus single-lane treadmill gait recording at 20 cm/s scored via DeepLabCut (PD-SSm); non-run mice remained in standard housing. Author-stated limitations (Discussion): 'The relatively small and outcome-dependent sample sizes limit precision... Larger cohorts and stereological methods are needed... extended intervention periods should be considered in future studies.' Authors also explicitly state: 'while treadmill training offers standardization, it differs from voluntary exercise in its physiological and psychological impact... The standard-housing controls do not separate physical exercise from repeated treadmill exposure and motivational procedures.'",
-      "inferences": "My inferences, not stated by the authors: The lab's forced treadmill paradigm on an expensive commercial unit (Ugo Basile 47300) limits cohort scaling, omits voluntary-exercise comparison, and leaves standard-housing controls unmonitored for spontaneous activity. Hub Wheel with Hublink ($229, Available) directly enables scalable voluntary home-cage exercise comparisons across larger cohorts and extended durations; Body Event Analysis Module 3 (BEAM3; $249, Available) tracks continuous home-cage activity in standard-housing controls; and Motorized Rodent Treadmill ($599, Available) provides a low-cost option if expanding forced-treadmill capacity. No purchasing intent is stated by the authors.",
-      "product_matches_raw": "Hub Wheel with Hublink; Motorized Rodent Treadmill; Body Event Analysis Module 3 (BEAM3)",
-      "recommended_action": "Human review for potential Hub Wheel with Hublink, BEAM3, and Motorized Rodent Treadmill sales lead (addressing author-stated need for larger cohorts, extended durations, and voluntary vs. forced exercise comparison). PI not in Atlas -> REQ-OPP-OPP-087 filed; not in Outreach Log. No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Scalable-equipment priority: +10 (stated). Full text read (npj Parkinson's Disease CC-BY 4.0). Sales 69 = fit22/recurring12/organism15/access5/gap15 (5+10 stated bonus). Collab 50 = instrumentation8/gap15 (5+10 stated bonus)/topic16/proximity3/openness8. Hub Wheel with Hublink ($229, Available) directly addresses author-stated forced-vs-voluntary exercise gap and larger-cohort scaling, complemented by BEAM3 ($249, Available) and Motorized Rodent Treadmill ($599, Available). External EU academic medical center (Würzburg, Germany); not in Outreach Log; no existing-relationship overlap. Key PI Chi Wang Ip (ORCID 0000-0003-0484-385X; OpenAlex A5061221445) not in Atlas -> REQ-OPP-OPP-087 filed.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-23"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 52,
-      "record_id": "OPP-087"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
