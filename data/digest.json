@@ -1,8 +1,8 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-31T03:20:37-06:00",
+ "generated_at": "2027-01-01T03:19:21-06:00",
  "timezone": "America/Chicago",
- "edition_date": "2026-12-31",
+ "edition_date": "2027-01-01",
  "visibility": "internal",
  "site": {
   "title": "Neurotech Hub Daily",
@@ -51,17 +51,247 @@
    "title": "News",
    "source": "Hub - News Scout",
    "cadence": "Daily 3:30 AM",
-   "last_refreshed": "2026-12-31T02:05:00-06:00",
+   "last_refreshed": "2027-01-01T02:06:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Added NN-20261231-001 Sabi unveils Nimbus-1, a custom chip designed to record EEG through hair without scalp contact or conductive gel (66); NN-20261231-002 Archean Sciences raises $4.3M oversubscribed pre-seed round for automated brain-on-a-chip systems (58); NN-20261231-003 Shanghai Ruijin Hospital launches incubated non-invasive brain stimulation platform Lixu Brain Science and a community brain-health center (45); NN-20261231-004 Nurotron's CS-30A cochlear implant enters European clinical trials with first implantations in Germany and the UK (44); NN-20261231-005 Shanghai Stock Exchange accepts STAR Market IPO application from neurointervention company Xinwei Medical, which is developing an endovascular BCI (42); NN-20261231-006 ClearOne and Vivani Medical extend deadline for Cortigent visual brain-computer interface merger to January 27, 2027 (37). 51 candidates reviewed, 17 duplicates skipped; rest minor/stale/features/research during holiday week. No sheet write failures and no scores >= 90. Non-blocking source issues: one initial Google News RSS request returned 429 (subsequent Google News requests succeeded); Fierce Biotech, MobiHealthNews, MassDevice, MedTech Dive homepage, NeuroNews International and Fierce Medtech returned 403; InsideBCI and BCI Briefing RSS returned 404; Medgadget had an SSL error. Run_Log row appended. Sources unchanged.",
-   "next_run": "2027-01-01 2:00 AM CT",
-   "rows_added_last_run": 6,
-   "new_items_count": 6,
+   "last_run_note": "Added NN-20270101-001 StimCardio enrolls first patient in 450-patient NeuroPulse pivotal study of wearable median nerve stimulation for atrial fibrillation (55); NN-20270101-002 Shenzhen's Weiling Medical completes GMP cleanroom for manufacturing high-density flexible brain-computer interface devices (54); NN-20270101-003 Nanjing opens hospital-led brain-computer interface application program covering cognitive, motor and cerebrovascular rehabilitation (43); NN-20270101-004 Jiangsu announces 60 selected brain-computer interface application scenarios for 2026, 80% of them in healthcare (35); NN-20270101-005 Nasdaq approves initial listing of combined ClearOne–Cortigent company under planned ticker CRGT (32). 49 candidates reviewed, 17 duplicates skipped; rest minor/stale/features/research during holiday period. No sheet write failures and no scores >= 90. Non-blocking source issues: two initial Google News RSS requests and one later request returned 429 (other Google News requests succeeded); BCI Briefing, GlobeNewswire (direct), Endpoints, RobotToday and BioWorld returned 403 or were unavailable to fetch; guessed IEEE Spectrum RSS feed returned 404; Zhejiang government page timed out on one attempt; Dealroom news timed out. Run_Log row appended. Sources unchanged.",
+   "next_run": "2027-01-02 2:00 AM CT",
+   "rows_added_last_run": 5,
+   "new_items_count": 5,
    "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "news",
+     "item_id": "news:NN-20270101-001",
+     "visibility": "internal",
+     "title": "StimCardio enrolls first patient in 450-patient NeuroPulse pivotal study of wearable median nerve stimulation for atrial fibrillation",
+     "summary": "StimCardio announced first patient enrollment in NeuroPulse, a multicenter, randomized, double-blind, sham-controlled pivotal study of its investigational Rhyvive wrist-worn median nerve stimulator after catheter ablation for atrial fibrillation. The study plans to enroll 450 patients at up to 25 sites.",
+     "category": "Neurotechnology Products",
+     "subcategory": null,
+     "date_published": "2026-12-30",
+     "date_discovered": "2027-01-01T02:06-06:00",
+     "date_updated": "2027-01-01T02:06-06:00",
+     "is_new": true,
+     "link": "https://www.biospace.com/press-releases/stimcardio-announces-first-patient-enrollment-in-neuropulse-pivotal-study-for-atrial-fibrillation",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 55,
+     "score_original": {
+      "value": "55",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "BioSpace (PR Newswire; StimCardio)",
+      "hub_relevance": "The pivotal trial is a clinical milestone for wearable peripheral neuromodulation used outside the hospital, an area adjacent to the Hub's closed-loop experimental instrumentation; no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Company press release (clinical trial milestone)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": "Distinct from StimCardio's Series A (NN-20261031-005). The company describes NeuroPulse as expected to be the largest sham-controlled study to date in the AF ablation setting; this claim is company-reported."
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 242,
+      "record_id": "NN-20270101-001"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20270101-002",
+     "visibility": "internal",
+     "title": "Shenzhen's Weiling Medical completes GMP cleanroom for manufacturing high-density flexible brain-computer interface devices",
+     "summary": "Shenzhen-based Weiling Medical (微灵医疗) completed a roughly 3,000-square-meter GMP facility in Shenzhen's Guangming district on December 30, 2026, including a Class 10,000 cleanroom for trial and future production of implantable BCI devices. The company develops flexible thin-film cortical electrodes and intraoperative monitoring equipment with Shenzhen Second People's Hospital.",
+     "category": "Engineering & Components",
+     "subcategory": null,
+     "date_published": "2026-12-31",
+     "date_discovered": "2027-01-01T02:06-06:00",
+     "date_updated": "2027-01-01T02:06-06:00",
+     "is_new": true,
+     "link": "https://www.sohu.com/a/1122290123_100116740",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 54,
+     "score_original": {
+      "value": "54",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Sohu (Nanfang Plus)",
+      "hub_relevance": "The facility illustrates the transition of flexible cortical electrodes from research prototypes to medical-grade manufacturing, relevant to the Hub's work translating custom neurotechnology hardware; no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "News report (manufacturing facility completion)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 243,
+      "record_id": "NN-20270101-002"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20270101-003",
+     "visibility": "internal",
+     "title": "Nanjing opens hospital-led brain-computer interface application program covering cognitive, motor and cerebrovascular rehabilitation",
+     "summary": "Led by Nanjing Gulou Hospital, Nanjing released a major BCI application program on December 28, 2026 that combines brain-computer interfaces with world models across six areas, including multimodal data collection, decoding and neuromodulation. Research platforms, including Nanjing University's BCI institute, also displayed technologies such as brain-controlled embodied systems, BCI ASICs and non-invasive closed-loop ultrasound.",
+     "category": "Other",
+     "subcategory": null,
+     "date_published": "2026-12-29",
+     "date_discovered": "2027-01-01T02:06-06:00",
+     "date_updated": "2027-01-01T02:06-06:00",
+     "is_new": true,
+     "link": "https://www.nanjing.gov.cn/njxx/202612/t20261229_6078733.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 43,
+     "score_original": {
+      "value": "43",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Nanjing Municipal People's Government",
+      "hub_relevance": "The program opens standardized clinical datasets and testing settings to developers, showing how hospitals and universities can jointly translate neurotechnology into clinical use; no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Policy (official municipal government report)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 244,
+      "record_id": "NN-20270101-003"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20270101-004",
+     "visibility": "internal",
+     "title": "Jiangsu announces 60 selected brain-computer interface application scenarios for 2026, 80% of them in healthcare",
+     "summary": "Jiangsu's Department of Industry and Information Technology and four other provincial agencies announced 60 selected BCI industry application scenarios for 2026. Eighty percent are medical, including 25 for motor function reconstruction and rehabilitation and 14 for precision treatment of neuropsychiatric disorders.",
+     "category": "Other",
+     "subcategory": null,
+     "date_published": "2026-12-30",
+     "date_discovered": "2027-01-01T02:06-06:00",
+     "date_updated": "2027-01-01T02:06-06:00",
+     "is_new": true,
+     "link": "https://news.mysteel.com/a/26123018/238905EEB1870788.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 35,
+     "score_original": {
+      "value": "35",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Mysteel (Jiangsu Department of Industry and Information Technology)",
+      "hub_relevance": "The list indicates where Jiangsu is prioritizing deployment and demonstration of BCI products, adding policy context for the Hub's monitoring of neurotechnology commercialization; no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Policy (provincial government notice, republished)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": null
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 245,
+      "record_id": "NN-20270101-004"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
+    {
+     "source": "news",
+     "item_id": "news:NN-20270101-005",
+     "visibility": "internal",
+     "title": "Nasdaq approves initial listing of combined ClearOne–Cortigent company under planned ticker CRGT",
+     "summary": "ClearOne and Vivani Medical announced that Nasdaq staff approved on December 30, 2026 the initial listing application for the company to be formed by ClearOne's pending merger with visual BCI developer Cortigent. The combined company's common stock is expected to trade on the Nasdaq Capital Market as CRGT after closing, which remains subject to customary conditions.",
+     "category": "Industry & Commercialization",
+     "subcategory": null,
+     "date_published": "2026-12-31",
+     "date_discovered": "2027-01-01T02:06-06:00",
+     "date_updated": "2027-01-01T02:06-06:00",
+     "is_new": true,
+     "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-approves-listing-combined-clearone-140000328.html",
+     "secondary_links": [],
+     "confidence": null,
+     "score": 32,
+     "score_original": {
+      "value": "32",
+      "scale": "0-100",
+      "label": "relevance"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [],
+     "related_items": [],
+     "product_matches": [],
+     "people": [],
+     "details": {
+      "publisher": "Yahoo Finance (Business Wire; ClearOne and Vivani Medical)",
+      "hub_relevance": "The approval advances the pending public-market transaction of a visual cortical implant developer, relevant to the Hub's monitoring of neurotechnology M&A; no direct Hub product tie-in.",
+      "related_assets_raw": null,
+      "evidence_type": "Company press release (Nasdaq listing approval)",
+      "doi": null,
+      "pmid": null,
+      "bot_status": "verified",
+      "review_notes": "Distinct follow-up to the merger deadline extension in NN-20261231-006. Approval also satisfied Nasdaq's December 31, 2026 deadline, allowing ClearOne's shares to continue trading on Nasdaq."
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
+      "tab": "News_Log",
+      "row": 246,
+      "record_id": "NN-20270101-005"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "news",
      "item_id": "news:NN-20261231-001",
@@ -73,7 +303,7 @@
      "date_published": "2026-12-30",
      "date_discovered": "2026-12-31T02:05-06:00",
      "date_updated": "2026-12-31T02:05-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://sabi.com/blog/nimbus-1",
      "secondary_links": [],
      "confidence": null,
@@ -119,7 +349,7 @@
      "date_published": "2026-12-29",
      "date_discovered": "2026-12-31T02:05-06:00",
      "date_updated": "2026-12-31T02:05-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://dealroom.co/news/185227-archean-sciences-raises-4-3m-oversubscribed-pre-seed-round/",
      "secondary_links": [],
      "confidence": null,
@@ -165,7 +395,7 @@
      "date_published": "2026-12-30",
      "date_discovered": "2026-12-31T02:05-06:00",
      "date_updated": "2026-12-31T02:05-06:00",
-     "is_new": true,
+     "is_new": false,
      "link": "https://www.163.com/dy/article/LFDUO853055040N3.html",
      "secondary_links": [],
      "confidence": null,
@@ -199,236 +429,6 @@
       "record_id": "NN-20261231-003"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261231-004",
-     "visibility": "internal",
-     "title": "Nurotron's CS-30A cochlear implant enters European clinical trials with first implantations in Germany and the UK",
-     "summary": "Hangzhou-based Nurotron Biotechnology completed the first implantation of its CS-30A cochlear implant in a European clinical study at Hannover Medical School in Germany, and the device was also implanted for the first time at St Thomas' Hospital in London. The company says its products have more than 30,000 users in 25 countries and regions.",
-     "category": "Neurotechnology Products",
-     "subcategory": null,
-     "date_published": "2026-12-28",
-     "date_discovered": "2026-12-31T02:05-06:00",
-     "date_updated": "2026-12-31T02:05-06:00",
-     "is_new": true,
-     "link": "https://chinaminutes.com/2026/12/28/chinese-cochlear-implant-clinical-trials-europe/",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 44,
-     "score_original": {
-      "value": "44",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "China Minutes",
-      "hub_relevance": "The trial marks an international clinical expansion by a Chinese auditory neural-implant manufacturer, adding context to the Hub's monitoring of global neurotechnology commercialization; no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "News report (clinical trial milestone)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 239,
-      "record_id": "NN-20261231-004"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261231-005",
-     "visibility": "internal",
-     "title": "Shanghai Stock Exchange accepts STAR Market IPO application from neurointervention company Xinwei Medical, which is developing an endovascular BCI",
-     "summary": "The Shanghai Stock Exchange accepted the STAR Market IPO application of Hong Kong-listed Xinwei Medical (心玮医疗), a neurointervention company seeking to raise RMB 508 million, partly for brain-science medical devices and neurovascular device development. Xinwei says its endovascular BCI, which uses stent-mounted electrodes, has completed animal testing and is about to begin human clinical trials.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-30",
-     "date_discovered": "2026-12-31T02:05-06:00",
-     "date_updated": "2026-12-31T02:05-06:00",
-     "is_new": true,
-     "link": "https://tech.ifeng.com/c/8zHPOfptl1z",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 42,
-     "score_original": {
-      "value": "42",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "Ifeng (STAR Market Daily)",
-      "hub_relevance": "The proposed listing adds a capital-markets example of an established device maker expanding into endovascular brain-computer interfaces; no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "News report (IPO application)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 240,
-      "record_id": "NN-20261231-005"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261231-006",
-     "visibility": "internal",
-     "title": "ClearOne and Vivani Medical extend deadline for Cortigent visual brain-computer interface merger to January 27, 2027",
-     "summary": "ClearOne and Vivani Medical announced that the outside date for their planned merger, under which Vivani subsidiary Cortigent would become part of ClearOne, was extended by 30 days from December 28, 2026 to January 27, 2027. Cortigent develops the Orion neurostimulation system intended to provide visual perception to people who are fully blind, and ClearOne expects to be renamed Cortigent Neurotech after the merger.",
-     "category": "Industry & Commercialization",
-     "subcategory": null,
-     "date_published": "2026-12-30",
-     "date_discovered": "2026-12-31T02:05-06:00",
-     "date_updated": "2026-12-31T02:05-06:00",
-     "is_new": true,
-     "link": "https://www.biospace.com/press-releases/clearone-and-vivani-medical-extend-merger-agreement-for-cortigent",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 37,
-     "score_original": {
-      "value": "37",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "BioSpace (Business Wire; ClearOne and Vivani Medical)",
-      "hub_relevance": "The update tracks the pending public-market transaction of a visual cortical implant developer, relevant to the Hub's monitoring of neurotechnology M&A; no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Company press release (merger extension)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 241,
-      "record_id": "NN-20261231-006"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261230-001",
-     "visibility": "internal",
-     "title": "FDA approves BIOTRONIK Neuro's Prospera RM+ spinal cord stimulator with automatic daily physical-activity monitoring",
-     "summary": "BIOTRONIK Neuro announced FDA approval of Prospera RM+, a spinal cord stimulator for chronic intractable pain whose integrated three-axis accelerometer automatically tracks and remotely transmits patients' daily physical activity. The company expects a limited commercial rollout in early 2027.",
-     "category": "Neurotechnology Products",
-     "subcategory": null,
-     "date_published": "2026-12-29",
-     "date_discovered": "2026-12-30T02:08-06:00",
-     "date_updated": "2026-12-30T02:08-06:00",
-     "is_new": false,
-     "link": "https://www.prnewswire.com/news-releases/fda-approves-biotronik-neuros-prospera-rm-a-spinal-cord-stimulator-scs-with-automatic-daily-activity-monitoring-302975541.html",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 55,
-     "score_original": {
-      "value": "55",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "PR Newswire (BIOTRONIK Neuro)",
-      "hub_relevance": "The approval adds continuous, sensor-based functional monitoring to an implanted neuromodulation device, relevant to the Hub's tracking of closed-loop and remotely monitored neurotechnology products; no direct Hub product tie-in.",
-      "related_assets_raw": null,
-      "evidence_type": "Company press release (FDA approval)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 231,
-      "record_id": "NN-20261230-001"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "news",
-     "item_id": "news:NN-20261230-002",
-     "visibility": "internal",
-     "title": "Shenwu Technology launches a commercial cross-regional EEG hyperscanning system for synchronized multisite group experiments",
-     "summary": "Shenwu Technology (神舞科技) has launched sales of a system that combines EEG acquisition hardware, cross-regional synchronization and its NeuroAI data platform to align EEG from participants in different locations with screen footage and audio-video recordings. An earlier November 2026 experiment used Shenwu EEG devices with participants across 22 regions of China.",
-     "category": "Scientific Hardware",
-     "subcategory": null,
-     "date_published": "2026-12-29",
-     "date_discovered": "2026-12-30T02:08-06:00",
-     "date_updated": "2026-12-30T02:08-06:00",
-     "is_new": false,
-     "link": "https://eu.36kr.com/en/p/4133140513679111",
-     "secondary_links": [],
-     "confidence": null,
-     "score": 48,
-     "score_original": {
-      "value": "48",
-      "scale": "0-100",
-      "label": "relevance"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [],
-     "related_items": [],
-     "product_matches": [],
-     "people": [],
-     "details": {
-      "publisher": "36Kr (English edition)",
-      "hub_relevance": "The product is a commercial example of synchronized multisite neural and behavioral data collection, an area comparable to the synchronization and data-management needs of neuroscience labs served by the Hub.",
-      "related_assets_raw": null,
-      "evidence_type": "Industry media (promotional-style product launch report)",
-      "doi": null,
-      "pmid": null,
-      "bot_status": "verified",
-      "review_notes": null
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/16n6jMn_t4l2zRZjES3BlAnXsIbXcZlHz-a8l4usQEdQ/edit",
-      "tab": "News_Log",
-      "row": 232,
-      "record_id": "NN-20261230-002"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -437,17 +437,89 @@
    "title": "Research Leads",
    "source": "Hub - Opportunity Scout",
    "cadence": "Daily 3:30 AM; weekly report Mon",
-   "last_refreshed": "2026-12-31T02:05:00-06:00",
+   "last_refreshed": "2027-01-01T02:20:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window 2026-12-24..2026-12-31; OpenAlex (668 Atlas IDs + 16 topics), Europe PMC, Crossref: 251 works, 0 errors; 5 dup sheet, 114 previously screened, 132 new screened, 18 evaluated, none qualified (all <50; closest: Kim lab mouse foraging-competition preprint, SFP topic, Collab ~49, abstract only). No pending evaluations; no resolved requests to backfill. Dougherty (existing relationship) Myt1l bioRxiv preprint seen; logged only, no sheet row. No outreach overlaps.",
-   "next_run": "2027-01-01 02:00 CT",
-   "rows_added_last_run": 0,
-   "new_items_count": 0,
-   "no_new_items": true,
+   "last_run_note": "Window 2026-12-25..2027-01-01; 344 works (OpenAlex/Europe PMC/Crossref, 0 errors); 180 new screened, 12 deep-evaluated; added OPP-095 (Castro, WashU ATL-000014, Collab 71 medium, FED4/FED3). 1 Dougherty co-authored preprint logged only. No pending evaluations; no Atlas backfills; 1 Relationships row.",
+   "next_run": "2027-01-02 ~01:55 CT (daily)",
+   "rows_added_last_run": 1,
+   "new_items_count": 1,
+   "no_new_items": false,
    "visible_count": 8,
    "unavailable": false,
    "unavailable_message": null,
    "items": [
+    {
+     "source": "opportunity",
+     "item_id": "opportunity:OPP-095",
+     "visibility": "internal",
+     "title": "Mu opioid receptors regulate glucose homeostasis and ingestive behavior in a sex-dependent manner in aged mice",
+     "summary": "Home-cage ad libitum feeding and meal-microstructure measurement in aged knockout mice; the lab currently uses Feeding Experimentation Devices with its own Arduino IR-beam add-ons and single housing for 72-h tests.",
+     "category": "Research Lead",
+     "subcategory": "Scientific research collaboration (home-cage feeding / meal microstructure, FED4 development)",
+     "date_published": "2026-12-30",
+     "date_discovered": "2027-01-01",
+     "date_updated": "2027-01-01",
+     "is_new": true,
+     "link": "https://doi.org/10.64898/2026.12.28.777151",
+     "secondary_links": [],
+     "confidence": "medium",
+     "score": 71,
+     "score_original": {
+      "sales": "48",
+      "collab": "71",
+      "scale": "0-100",
+      "normalized_as": "max(sales,collab)"
+     },
+     "disposition": "New",
+     "matt_feedback": null,
+     "next_review_date": null,
+     "atlas_ids": [
+      "ATL-000014"
+     ],
+     "related_items": [],
+     "product_matches": [
+      {
+       "product_id": "PRD-015",
+       "name": "FED4 (Feeding Experimentation Device 4)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED4"
+      },
+      {
+       "product_id": "PRD-035",
+       "name": "FED3 (Feeding Experimentation Device 3)",
+       "store_url": null,
+       "github_url": "https://github.com/KravitzLabDevices/FED3"
+      }
+     ],
+     "people": [
+      {
+       "name": "Daniel C. Castro",
+       "institution": "Washington University in St. Louis (Radiology / Castro lab)",
+       "atlas_id": "ATL-000014",
+       "role_note": "last/corresponding author"
+      }
+     ],
+     "details": {
+      "washu": "Yes",
+      "preprint": "Yes",
+      "doi": "10.64898/2026.12.28.777151",
+      "facts": "Verified from the bioRxiv preprint full text (CC-BY-NC-ND, posted 2026-12-30). Aged (50–56 wk) WT, global Oprm1 KO and Gcg-Cre x Oprm1 fl/fl mice of both sexes (n≈7–8/group). Mice were singly housed for 4 days (24-h habituation + 72-h test) and ad libitum intake was measured with Feeding Experimentation Devices (FEDs; cites Nguyen et al. 2016); 'Using an Arduino, each FED's magazine and nose ports were outfitted with IR beams to capture subsecond behavioral engagement.' Outputs: total pellets, number of meals, meal size, 4-h ZT bins. Authors chose a non-standard 1-min inter-pellet meal threshold (vs 3–15 min common in the field) because 'the FED paradigm delivers pellets in close temporal proximity.' No explicit equipment limitation is stated in the Discussion. PI is in Atlas (ATL-000014); not in the Outreach Log; no existing-relationship overlap.",
+      "inferences": "My inferences, not stated by the authors: The lab modifies FED hardware in-house (custom IR-beam add-ons) and has to adapt meal definitions to FED pellet-delivery behavior, which suggests a well-characterized, documented next-generation feeder with built-in port/magazine sensing (FED4) would fit their workflow; single housing and short 72-h sessions limit scale (scalable-equipment priority +5, inferred). A WashU lab already running FED-based feeding studies is a natural FED4 development/validation collaborator. No purchasing intent is stated.",
+      "product_matches_raw": "FED4 (Feeding Experimentation Device 4); FED3 (Feeding Experimentation Device 3)",
+      "recommended_action": "Human review for a FED4 development/validation collaboration with a WashU feeding/opioid lab already using FEDs with custom sensing. Not in Outreach Log. No outreach from Scout.",
+      "needs_human_review": "Yes",
+      "review_note": "Scalable-equipment priority: +5 (inferred). Full text read (bioRxiv CC-BY-NC-ND). Collab 71 = instrumentation13/gap11 (6+5 inferred bonus)/topic24/proximity14/openness9. Sales 48 = fit8/recurring8/organism15/access10/gap7 (2+5 inferred bonus); FED4/FED3 are collaboration-only, not sales. Key PI Daniel C. Castro matched in Atlas by OpenAlex ID A5040553406 (ORCID 0000-0001-8036-1313) -> ATL-000014.",
+      "bot_state": "New",
+      "analysis_date": "2027-01-01"
+     },
+     "source_record": {
+      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
+      "tab": "Opportunities",
+      "row": 60,
+      "record_id": "OPP-095"
+     },
+     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
+    },
     {
      "source": "opportunity",
      "item_id": "opportunity:OPP-094",
@@ -1081,96 +1153,6 @@
       "record_id": "OPP-088"
      },
      "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
-    },
-    {
-     "source": "opportunity",
-     "item_id": "opportunity:OPP-086",
-     "visibility": "internal",
-     "title": "A computational ethology toolkit reveals fasting and recovery reorganize behavioral units of naturalistic foraging",
-     "summary": "Programmable longitudinal home-cage foraging and continuous feeding/activity instrumentation to track within-mouse metabolic recovery across repeated sessions without cross-sectional manual sand-patch assays.",
-     "category": "Research Lead",
-     "subcategory": "Scientific research collaboration / existing product sales (naturalistic foraging & longitudinal home-cage monitoring)",
-     "date_published": "2026-12-19",
-     "date_discovered": "2026-12-23",
-     "date_updated": "2026-12-24",
-     "is_new": false,
-     "link": "https://doi.org/10.64898/2026.12.12.773570",
-     "secondary_links": [],
-     "confidence": "high",
-     "score": 74,
-     "score_original": {
-      "sales": "57",
-      "collab": "74",
-      "scale": "0-100",
-      "normalized_as": "max(sales,collab)"
-     },
-     "disposition": "New",
-     "matt_feedback": null,
-     "next_review_date": null,
-     "atlas_ids": [
-      "ATL-000685"
-     ],
-     "related_items": [],
-     "product_matches": [
-      {
-       "product_id": "PRD-002",
-       "name": "Body Event Analysis Module 3 (BEAM3)",
-       "store_url": "https://neurotechhub.wustl.edu/items/body-event-analysis-module-3-beam3/",
-       "github_url": "https://github.com/Neurotech-Hub/Hublink-Node-Raven"
-      },
-      {
-       "product_id": "PRD-014",
-       "name": "Spatial Foraging Platform (SFP)",
-       "store_url": null,
-       "github_url": "https://github.com/Neurotech-Hub/SpatialForagingPlatform-ProjectManager"
-      },
-      {
-       "product_id": "PRD-015",
-       "name": "FED4 (Feeding Experimentation Device 4)",
-       "store_url": null,
-       "github_url": "https://github.com/KravitzLabDevices/FED4"
-      },
-      {
-       "product_id": "PRD-035",
-       "name": "FED3 (Feeding Experimentation Device 3)",
-       "store_url": null,
-       "github_url": "https://github.com/KravitzLabDevices/FED3"
-      }
-     ],
-     "people": [
-      {
-       "name": "Christopher J. Gregg",
-       "institution": "University of Utah",
-       "atlas_id": "ATL-000685",
-       "role_note": "last/corresponding author"
-      },
-      {
-       "name": "Jared Emery",
-       "institution": "University of Utah",
-       "atlas_id": null,
-       "role_note": "first author"
-      }
-     ],
-     "details": {
-      "washu": "No",
-      "preprint": "Yes",
-      "doi": "10.64898/2026.12.12.773570",
-      "facts": "Verified from CC-BY-ND 4.0 bioRxiv preprint full text (posted 2026-12-19): N=94 male and female C57BL/6J mice across five metabolic states (Fed=20, 24-h fasted=20, 72-h fasted=19, 12-h refed=18, 1-week refed=17), single-housed in testing cages for 24 h before testing. Central-place foraging assay uses a manual arena with four sand patches (manually scattered/buried millet seeds) connected to a home cage by a tunnel, recorded in two 30-min phases (94 h video total) and analyzed with their open-source EthoTools/TRACE-net computational ethology toolkit. Author-stated limitations (Discussion, p. 22): 'Each state was tested in a separate cohort, so recovery was inferred across groups rather than tracked within mice... Longitudinal recordings in a design suited to repeated testing would confirm that individual mice follow this trajectory.' Authors also note refeeding was sampled only at 12 h and 1 week and per-sex sample sizes (~9/sex/state) were too small to test sex-specific effects.",
-      "inferences": "My inferences, not stated by the authors: The lab's manual sand-patch arena restricts foraging to short 30-min cross-sectional snapshots and prevents longitudinal within-mouse tracking across fasting and refeeding. The Hub's Spatial Foraging Platform (SFP; PRD-014, In development) directly matches their naturalistic home-anchored foraging paradigm and explicitly stated need for longitudinal repeated-testing recordings, while FED4 (PRD-015, In development) / FED3 (PRD-035, Supported) could pair with longitudinal home-cage feeding/food-intake tracking (collaboration-only, not for sale). Body Event Analysis Module 3 (BEAM3; $249, Available) offers a low-cost home-cage activity complement during recovery windows. No purchasing intent is stated by the authors.",
-      "product_matches_raw": "Spatial Foraging Platform (SFP); Body Event Analysis Module 3 (BEAM3); FED4 (Feeding Experimentation Device 4); FED3 (Feeding Experimentation Device 3)",
-      "recommended_action": "Human review for potential Spatial Foraging Platform (SFP) and FED4/FED3 collaboration (plus optional BEAM3 home-cage monitoring), directly aligned with their author-stated need for longitudinal repeated-testing foraging recordings. PI not in Atlas -> REQ-OPP-OPP-086 filed; not in Outreach Log. No outreach from Scout.",
-      "needs_human_review": "Yes",
-      "review_note": "Scalable-equipment priority: +10 (stated). Full text read (bioRxiv CC-BY-ND 4.0). Collab 74 = instrumentation15/gap18 (8+10 stated bonus)/topic25/proximity6/openness10. Sales 57 = fit14/recurring10/organism15/access8/gap10 (5+5 inferred for BEAM3 activity; SFP/FED4/FED3 count toward collaboration only, not sales). Strong naturalistic foraging ethology lab (94 mice, open-source EthoTools/TRACE-net) at US R1 university (Univ. of Utah); not in Outreach Log; no existing-relationship overlap. Key PI Christopher J. Gregg (ORCID 0000-0003-0819-1174; OpenAlex A5073673406) not in Atlas -> REQ-OPP-OPP-086 filed.",
-      "bot_state": "New",
-      "analysis_date": "2026-12-23"
-     },
-     "source_record": {
-      "sheet_url": "https://docs.google.com/spreadsheets/d/1UgfaDhW7y-aN45cE_icF5YFP3re7C0Qvh0zUbSb7rZw/edit",
-      "tab": "Opportunities",
-      "row": 51,
-      "record_id": "OPP-086"
-     },
-     "feedback_instructions": "Read-only. To set a disposition (Pursue / Investigate / Monitor / Decline / Closed) or leave feedback, tell Hub - The Daily and quote the item_id."
     }
    ]
   },
@@ -1179,11 +1161,11 @@
    "title": "Funded Research",
    "source": "Hub - Funding Scout",
    "cadence": "Weekly Mon 3:30 AM; monthly recheck 1st",
-   "last_refreshed": "2026-12-28T02:03:00-06:00",
+   "last_refreshed": "2027-01-01T02:03:00-06:00",
    "last_run_status": "ok",
-   "last_run_note": "Window Dec 18-28: 78 NIH notices (38 non-competing continuations, 30 new, 3 supplements; holiday posting lull) and 38 NSF awards (mostly CISE/conference/travel; no relevant BIO/neuro awards) screened with word-boundary keywords, NIH award type inferred from project-number prefix, full-window pull. WashU: 1 award (Ornitz R01HL176901, lung; no Hub match). 1 new opportunity: OPP-023 Kamal Rahmouni (5R01HL172944-03, Univ of Iowa; explicit mouse drinking/fluid-balance measures -> Two-bottle Sipper Hub / FlightCap; Sales 50, Collab 41, confidence Low-Medium; drinking-measurement method not confirmed in publications). 5 evaluated awards added to Grants (rows 196-200: Rahmouni R01HL172944, Giovanniello R00MH135177, Weber R01HL172283, Cummings R01HL176932, Hopp R01DK145541). Updated OPP-022: Atlas resolved ATL-000680 (Atlas ID and atlas_status filled; Relationships row already existed). Atlas: 1 new request REQ-FUN-OPP-023 (ORCID 0000-0001-5136-6748, OpenAlex A5007805428, NIH 8558934); OPP-021 (Yamazaki) still not_found in Atlas. No new notices on active rows (OPP-001 Pursue). Notes: Resolution Requests grid was full, so the request was added with append (row 1154); anonymous OpenAlex hit 429, retried with API key; direct store fetch failed but site/store page reachable via web fetch (Sipper Hub page live; Products sheet Last Verified 2026-12-28). Run finished after the ~2 AM target.",
-   "next_run": "2027-01-04 02:00 CT",
-   "rows_added_last_run": 6,
+   "last_run_note": "Rechecked 9 rows (OPP-001, 003, 004, 006, 007, 012, 013, 014, 017; OPP-002 skipped as Closed). NIH RePORTER and NSF Awards reachable: no change in amount, project dates, award type, supplements, continuation funding, or active/termination status on the tracked awards, so no re-scores. Related awards: 0 new NIH awards by PI profile ID since 2026-11-01 (Lloyd's 253 profile records fully paged) and 0 new NSF awards for Shizuka; NSF 2608132 unchanged (estimated total $873,777, expires 2029-08-31, latest amendment 2026-06-26). Publications: RePORTER-linked publications for the 8 NIH awards had none dated on or after 2026-11-01. OpenAlex by ORCID/OpenAlex ID plus PubMed by author, since the 2026-12-01 follow-up: new related item noted on OPP-014 only — Radke last-author Behavioral Neuroscience 2026-12-14 PMID 43185464 (activity-based anorexia wheel running; supported by R15 DA058910, not R01AA031463; logging method not stated; no re-score). Other new items not material: Brestoff bioRxiv 2026-12-07 (neutrophils and brown adipose tissue); Creed appears as a middle author on a 2026-12-23 eLife author response to an April 2026 home-cage decision-making paper, not a new study. Hub site/store rechecked live (9 catalog items) against the canonical Products sheet (Last Verified 2026-12-28): ACORN Pre-order from $799; BEAM3 Available $249; Hub Wheel Available $229 (product page still says two months per charge; store card says over a month); treadmill Available $599; FlightCap Pre-order from $99; ToneTTL Available $89; Sipper Hub Available $29; TRUSS contact for pricing; Juxta page still says device sales are on hold and Products lists Juxta as Not for sale. No product change affecting a match. Atlas IDs resolved: 1 (OPP-023 -> ATL-000694; Relationships row already existed, not duplicated). OPP-021 remains PENDING REQUEST; request REQ-FUN-OPP-021 is not_found, so no duplicate request was filed. Outreach Log checked: Brestoff (OPP-001) and Lloyd (OPP-017) still Contacted 2026-10-26 awaiting reply; Shizuka contacted 2026-10-26 about ACORN (ACN-019). No outreach sent. Matt Feedback and Disposition not written. Rows updated: OPP-014 (publication note) and OPP-023 (Atlas ID).",
+   "next_run": "2027-02-01 02:00 CT",
+   "rows_added_last_run": 0,
    "new_items_count": 0,
    "no_new_items": true,
    "visible_count": 8,
@@ -1200,7 +1182,7 @@
      "subcategory": "External",
      "date_published": "2026-12-18",
      "date_discovered": null,
-     "date_updated": "2026-12-28",
+     "date_updated": "2027-01-01",
      "is_new": false,
      "link": "https://reporter.nih.gov/project-details/11494323",
      "secondary_links": [],
@@ -1274,7 +1256,7 @@
       "hub_match_raw": "Two-bottle Sipper Hub (Available, from $29) and FlightCap Lick and Liquid Sensor (Pre-order, from $99; mL-level and per-lick data, pairs with Hublink) for automated home-cage drinking measurement; Hublink for wireless logging. FED3 (Supported open-source) only if food intake is also tracked (inferred). No custom engineering need stated.",
       "recommended_action": "No prior contact in Outreach Log. Before any outreach (only if Matt authorizes), check recent Rahmouni lab papers' methods for how water intake is measured (metabolic cages vs bottles); if manual bottles, Sipper Hub/FlightCap is a low-cost fit. Year 3 of 4 (ends 2028-11-30).",
       "bot_review_status": "pending human review",
-      "atlas_status": "PENDING REQUEST"
+      "atlas_status": "RESOLVED ATL-000694"
      },
      "source_record": {
       "sheet_url": "https://docs.google.com/spreadsheets/d/1WJ4iJ3f9qTO6TkRNGrzbf-thPEsVMcxKJvS1YkDqguo/edit",
